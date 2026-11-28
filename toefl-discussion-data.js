@@ -4133,4 +4133,38 @@ window.TOEFL_DISCUSSIONS = [
       ] },
     ]
   },
+  {
+    no: 122, cat: "Work & economy",
+    title: "Is Advertising Good for Society?", zh: "廣告對社會有益嗎？",
+    question: "Does advertising do more good than harm to society?", questionZh: "廣告對社會是利大於弊嗎？",
+    professor: "This week we are looking at the role of advertising in the economy. Companies around the world spend hundreds of billions of dollars on advertisements every year, and the average person sees a huge number of them every day on screens, buses and buildings. Some economists describe advertising as the engine of a healthy market, while critics call it a waste of money that pushes people to buy things they do not need. In your opinion, does advertising do more good than harm to society? Why or why not?",
+    david: "I think it does more good. Advertising gives consumers information. Without it, we would not know that a new product exists, what it can do or how much it costs. It also helps people compare brands, so companies have to compete by offering better quality and lower prices.",
+    mary: "I disagree. Most advertisements do not inform people; they persuade them. They show happy, beautiful people and suggest that we will be like them if we buy the product. As a result, people spend money on things they do not need, and many end up in debt or simply feel dissatisfied with what they already have.",
+    essays: [
+      { side: "David", label: "Essay A — Agree with David", zh: "廣告對社會利大於弊", rows: [
+        { role: "Position", zh: "表明立場", hints: "I agree with David that 我同意 David 所說的 / advertising 廣告（總稱） / do more good than harm 利大於弊 / society 社會",
+          sample: "[[I agree with David that]] **advertising** [[does more good than harm to]] society." },
+        { role: "New reason", zh: "補充新理由", hints: "Apart from …, which David mentioned, I would add that 除了 David 提到的…之外，我想補充 / inform 告知 / consumer 消費者 / pay for 為…付費 / for free 免費地 / search engine 搜尋引擎 / platform 平台 / earn income from 從…賺取收入 / Without …, S would have to + V 要是沒有…，就得… / on a low income 低收入的 / lose access to 失去取得…的管道",
+          sample: "[[Apart from]] informing **consumers**, [[which David mentioned, I would add that]] **advertising** pays for many services that people enjoy for free. Search engines, video platforms and news websites earn most of their income from **advertisements**. [[Without]] this money, users [[would have to]] pay for each of them, and people on low incomes would lose access to them." },
+        { role: "Example", zh: "舉例", hints: "For example 舉例來說 / online video lesson 線上教學影片 / can afford to + V 負擔得起、有能力… / only because 只因為 / advertiser 廣告主 / advertisement 廣告（可數）",
+          sample: "[[For example,]] my classmates and I learn English and maths from free online video lessons. The teachers who make them can afford to do so [[only because]] **advertisers** pay for the **advertisements** shown before each lesson." },
+        { role: "Respond to Mary", zh: "回應對方", hints: "Mary argues that Mary 主張 / persuade + O + to V 說服…去… / However, I believe that 然而我認為 / be responsible for 對…負責 / decision 決定 / be forced to + V 被迫…",
+          sample: "[[Mary argues that]] advertisements **persuade** people to buy things they do not need. [[However, I believe that]] adults are responsible for their own decisions. Nobody is forced to buy anything." },
+        { role: "Conclusion", zh: "結論", hints: "For these reasons, I believe that 基於這些理由，我認為 / the benefits of … far outweigh its drawbacks …的好處遠大於壞處",
+          sample: "[[For these reasons, I believe that]] [[the benefits of]] **advertising** [[far outweigh its drawbacks.]]" },
+      ] },
+      { side: "Mary", label: "Essay B — Agree with Mary", zh: "廣告對社會弊大於利", rows: [
+        { role: "Position", zh: "表明立場", hints: "Although … can be useful 雖然…可能有用 / I agree with Mary that 我同意 Mary 所說的 / do more harm than good 弊大於利",
+          sample: "[[Although]] **advertising** [[can be useful,]] [[I agree with Mary that]] it [[does more harm than good to]] society." },
+        { role: "New reason", zh: "補充新理由", hints: "One point Mary did not mention is that Mary 沒有提到的一點是 / in the end 到頭來 / brand 品牌 / huge sums 巨額金錢 / marketing 行銷 / be added to 被加到… / In addition 此外 / campaign（廣告）宣傳活動 / be pushed out of the market 被擠出市場 / even when 即使 / just as good 一樣好",
+          sample: "[[One point Mary did not mention is that]] **consumers** pay for advertising in the end. Big **brands** spend huge sums on **marketing**, and this cost is added to the price of every product. [[In addition,]] small businesses that cannot afford expensive **campaigns** are pushed out of the market, [[even when]] their products are just as good." },
+        { role: "Example", zh: "舉例", hints: "For instance 舉例來說 / a pair of 一雙 / cost three times as much as 價格是…的三倍 / similar 類似的 / celebrity 名人 / material 材料 / A large part of … pays for A, not for B …的一大部分是花在 A，而不是 B",
+          sample: "[[For instance,]] a pair of famous-brand sports shoes can cost [[three times as much as]] a similar pair from an unknown company. A large part of the difference pays for **celebrity** advertisements, [[not for]] better materials." },
+        { role: "Respond to David", zh: "回應對方", hints: "David points out that David 指出 / I understand his point, but 我理解他的觀點，但 / tell one side of the story 只講事情的一面 / independent review 獨立的評論、評測 / learn far more from 從…學到的多得多",
+          sample: "[[David points out that]] advertising gives consumers information. [[I understand his point, but]] an advertisement only tells one side of the story., so people learn far more from independent **reviews**." },
+        { role: "Conclusion", zh: "結論", hints: "In conclusion 總之 / S would be better off if + 過去式 要是…，…會過得更好 / spend A on B 把 A 花在 B 上 / improve 改善",
+          sample: "[[In conclusion,]] society [[would be better off if]] companies spent less on **advertising** and more on improving their products." },
+      ] },
+    ]
+  },
 ];
