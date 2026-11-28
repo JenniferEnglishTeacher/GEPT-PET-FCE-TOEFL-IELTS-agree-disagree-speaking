@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (153)
+## Discussion (158)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -231,6 +231,11 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 151 | Discussion | Environment | Should popular natural attractions limit the number of visitors allowed each day? 熱門的自然景點應該限制每天可入場的遊客人數嗎？ (學測講義 Unit 27) | toefl-master/discussion-environment.html
 152 | Discussion | Education | Should high schools limit the amount of homework so that students have more time for sleep, sports, and part-time jobs? 高中是否應限制作業量，讓學生有更多時間睡覺、運動和打工？ (學測講義 Unit 28) | toefl-master/discussion-education.html
 153 | Discussion | Government & society | Should city governments rely mainly on tall apartment blocks to provide enough homes in large cities? 市政府應該主要靠興建高樓公寓，來為大城市提供足夠的住宅嗎？ | toefl-master/discussion-government-society.html
+154 | Discussion | Education | Should universities require all first-year students to live in on-campus dormitories? 大學是否應該規定所有大一新生都住在校內宿舍？ (學測講義 Unit 29) | toefl-master/discussion-education.html
+155 | Discussion | Education | Should universities require all students to spend at least one semester studying in another country? 大學是否應該要求所有學生至少在國外就讀一個學期？ (學測講義 Unit 30) | toefl-master/discussion-education.html
+156 | Discussion | Education | Do teenagers benefit more from attending a boarding school than from living at home and attending a day school? 比起住在家裡、就讀走讀學校，青少年就讀寄宿學校是否獲益更多？ (學測講義 Unit 31) | toefl-master/discussion-education.html
+157 | Discussion | Technology & AI | Should film and television studios be allowed to replace human actors with AI-generated performers? 電影與電視製作公司是否應被允許以 AI 生成的表演者取代真人演員？ (學測講義 Unit 32) | toefl-master/discussion-technology-ai.html
+158 | Discussion | Work & economy | Should parents pay their children pocket money for doing household chores? 父母應該因為孩子做家事而付零用錢嗎？ | toefl-master/discussion-work-economy.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
