@@ -1,0 +1,87 @@
+{
+ "category": "Work & economy",
+ "title": "Is Content Creation a Wise Career Choice?",
+ "zh": "成為全職內容創作者是明智的職涯選擇嗎？",
+ "question": "Is becoming a full-time online content creator, such as a YouTuber, a wise career choice for young people today? Why or why not?",
+ "questionZh": "對現在的年輕人來說，成為全職的網路內容創作者（例如 YouTuber）是明智的職涯選擇嗎？為什麼？",
+ "professor": "Surveys in several countries show that a large number of children now say they want to be YouTubers or streamers when they grow up. Supporters point out that the creator economy is growing fast and that creators can build a business with very little money. Critics reply that only a small fraction of creators earn a stable income, and that the job comes with intense pressure and little privacy. As we discuss career planning this week, I'd like to hear your opinion: is full-time content creation a wise career choice for young people?",
+ "david": "Yes, I think it can be a smart choice. The creator economy is growing every year, and young people understand online audiences better than anyone. Starting a channel costs almost nothing, and even if it doesn't succeed, you learn filming, editing, and marketing skills that companies value. It is also a way to turn a hobby into work.",
+ "mary": "I don't think it's wise as a full-time plan. Only a tiny percentage of creators make enough to live on, and one change in an algorithm can destroy their income. Young people should first build a stable career and keep content creation as a side project until it really proves successful.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "成為全職內容創作者是明智的選擇",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / creator economy 創作者經濟 / opportunity 機會",
+     "sample": "[[I side with David that]] full-time content creation can be a wise choice, because the **creator economy** offers real **opportunity** to young people."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / income sources 收入來源 / memberships 會員 / courses 課程",
+     "sample": "[[What is more,]] successful creators today do not depend only on ads. They can earn money from several **income sources**, such as **memberships**, online **courses**, and their own products. This variety makes the job much more stable than many people think."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / cooking channel 料理頻道 / cookbook 食譜書 / workshops 工作坊",
+     "sample": "[[For instance,]] a young woman in my city started a **cooking channel** in college. Within three years, she had published a **cookbook** and was running paid **workshops** every weekend, earning more than her friends in office jobs."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary is right that 雖然 Mary 說得對 / risky 有風險的 / plan 計畫 / savings 存款",
+     "sample": "[[Although Mary is right that]] the career is **risky**, careful young people can reduce the risk with a business **plan** and enough **savings** to cover a year of living costs."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Overall, 整體而言 / skills 技能 / pay off 有回報",
+     "sample": "[[Overall,]] with the right **skills** and planning, choosing content creation can truly **pay off** for young people who are passionate and disciplined."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "全職內容創作不是明智的選擇",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / full-time 全職 / side project 副業",
+     "sample": "[[I agree with Mary that]] content creation is not a wise **full-time** plan and works better as a **side project** at first."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / benefits 福利 / health insurance 健保 / retirement 退休",
+     "sample": "[[On top of that,]] full-time creators usually have no employer to provide **benefits**. They must pay for their own **health insurance** and save for **retirement** themselves, which is difficult when their income changes from month to month."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / gaming channel 遊戲頻道 / views 觀看數 / dropped 下降",
+     "sample": "[[For example,]] my cousin quit his job to run a **gaming channel**. After the platform changed its rules, his **views** **dropped** by sixty percent in two months, and he had to borrow money from his parents to pay the rent."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 說得有道理 / valuable 有價值的 / part-time 兼職",
+     "sample": "[[While David has a point that]] creator skills are **valuable**, young people can learn them just as well by making videos **part-time** while studying or working another job."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / stable 穩定的 / foundation 基礎",
+     "sample": "[[For these reasons,]] young people should build a **stable** **foundation** before they turn creation into a full-time career and risk everything on it."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 51 — 學測模擬｜選擇做某事（受歡迎的原因＋我的選擇與做法＋影響）｜成為 YouTuber"
+}

@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Should Media Literacy Be a Required Course in High School?",
+ "zh": "媒體識讀應該成為高中必修課嗎？",
+ "question": "Should high schools require every student to take a course in media literacy, or should it remain an optional elective? Why?",
+ "questionZh": "高中應該要求每位學生都修媒體識讀課，還是讓它維持選修？為什麼？",
+ "professor": "Teenagers today receive most of their news from social media, where fake stories and AI-generated images can spread to millions of people within hours. In response, some education experts argue that media literacy, the ability to evaluate sources and recognize false information, should become a required course for every high school student. Others believe that the timetable is already packed and that these skills can be taught inside existing subjects or offered as an elective for interested students. What do you think? Should media literacy be a required course? Why or why not?",
+ "david": "I believe it should be required. Fake news affects everyone, not just students who happen to be interested in the topic. If only a few students take the course, most young people will still share rumors and fall for scams. A required course makes sure that every future voter has these basic skills.",
+ "mary": "I don't think it needs to be a separate required course. Students already have too many classes and too much homework. Teachers can include media literacy in subjects like Chinese, English, and social studies by analyzing real articles. That way, students learn the skills without adding another hour to their busy schedule.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "媒體識讀應該是必修課",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 的看法 / required course 必修課 / every student 每位學生",
+     "sample": "[[I agree with David that]] media literacy should be a **required course**, because it is a skill that **every student** will need for the rest of their life."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another important point is that 另一個重點是 / systematic 有系統的 / step by step 一步一步 / practice 練習",
+     "sample": "[[Another important point is that]] a separate course allows teachers to teach these skills in a **systematic** way. Students can learn **step by step** how to check a source, recognize edited photos, and test AI answers, and they get enough **practice** to turn these skills into habits."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 舉例來說 / fact-checking 事實查核 / viral 爆紅的 / forward 轉傳",
+     "sample": "[[For example,]] after a two-week **fact-checking** unit last year, my classmates and I stopped **forwarding viral** health tips to our family group. We had learned to search for the original source first, and most of the tips turned out to be false."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "While Mary has a point that 雖然 Mary 說得有道理 / busy 忙碌的 / priority 優先",
+     "sample": "[[While Mary has a point that]] students are **busy**, protecting them from false information should be a **priority**."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / essential 必要的",
+     "sample": "[[For these reasons,]] a required media literacy course is **essential** for every high school student today."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "應融入現有科目，不必另設必修",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with Mary because 我支持 Mary，因為 / existing subjects 現有科目 / effective 有效的",
+     "sample": "[[I side with Mary because]] teaching media literacy inside **existing subjects** is a more **effective** solution than adding another required course."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / real context 真實情境 / connect 連結 / every day 每天",
+     "sample": "[[On top of that,]] students learn skills better when they use them in a **real context**. If teachers analyze news in history class or check sources in science reports, students **connect** media literacy to everything they study, instead of treating it as one more subject to pass."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "To illustrate, 舉例說明 / English teacher 英文老師 / headlines 標題 / compare 比較",
+     "sample": "[[To illustrate,]] my **English teacher** often asks us to **compare** two **headlines** about the same event and explain which words show bias. We improve our English and our critical thinking at the same time, without any extra class hours."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that 雖然 David 說得對 / everyone 每個人 / guarantee 保證",
+     "sample": "[[Although David is right that]] **everyone** needs these skills, a new course alone does not **guarantee** that students will actually use them in daily life."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / integrating 融入",
+     "sample": "[[Therefore,]] **integrating** media literacy into existing subjects is the smarter and more practical choice for schools and students alike."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 58 — 110年北模｜文字提示＋提案與理由｜建議學校開設的選修課程"
+}

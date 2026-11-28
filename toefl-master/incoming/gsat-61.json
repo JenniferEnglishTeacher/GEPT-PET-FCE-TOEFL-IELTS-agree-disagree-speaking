@@ -1,0 +1,87 @@
+{
+ "category": "Social media & influencers",
+ "title": "Should Schools Punish Cyberbullying That Happens Outside School?",
+ "zh": "學校該懲處發生在校外的網路霸凌嗎？",
+ "question": "Should schools have the right to punish students for cyberbullying that happens outside school hours, such as posts made at home on weekends? Why or why not?",
+ "questionZh": "學校是否有權懲處學生在校外時間（例如週末在家發文）所做的網路霸凌？為什麼？",
+ "professor": "Cyberbullying has become one of the biggest problems facing teenagers. Unlike traditional bullying, it doesn't stop when the school bell rings: a hurtful post made at midnight can be seen by the whole class before breakfast. As a result, some schools now punish students for online behavior even when it happens at home. Critics, however, argue that what students do in their free time is the responsibility of parents, not schools. What's your view? Should schools be allowed to punish students for cyberbullying outside school hours?",
+ "david": "Yes, schools should step in. Even if a post is written at home, the victim has to face the bully in the classroom the next morning. That directly affects learning and safety at school. Schools also know the students involved and can respond much faster than parents or the police. Waiting for someone else to act only lets the harm grow.",
+ "mary": "I disagree. Schools aren't the internet police, and punishing students for what they do at home goes too far. Parents should be responsible for their children's online behavior. Instead of punishing, schools should focus on teaching digital citizenship so that students learn to behave well everywhere. That lesson lasts far longer than any punishment.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "學校應懲處校外網路霸凌",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 的看法 / step in 介入 / cyberbullying 網路霸凌",
+     "sample": "[[I agree with David that]] schools should **step in** when **cyberbullying** happens outside school, because its effects follow students straight into the classroom."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another key point is that 另一個重點是 / consequences 後果 / deter 嚇阻 / bystanders 旁觀者",
+     "sample": "[[Another key point is that]] clear **consequences** can **deter** bullying before it spreads. When students know that the school takes online behavior seriously, both bullies and **bystanders** think twice before posting or sharing hurtful content."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / screenshot 截圖 / suspended 被停課 / within days 幾天之內",
+     "sample": "[[For example,]] at my school, a student shared an edited **screenshot** mocking a classmate's appearance. After he was **suspended** for two days, the posts stopped **within days**, and other students reported similar cases more quickly."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "While Mary has a point that 雖然 Mary 說得有道理 / parents 家長 / unaware 不知情的",
+     "sample": "[[While Mary has a point that]] **parents** play an important role, many parents are completely **unaware** of what their children post in group chats late at night, so they often discover the problem only after serious damage has been done."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / safe 安全的 / environment 環境",
+     "sample": "[[For these reasons,]] I believe schools must be allowed to act, so that every student can learn in a **safe environment**."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "應由家長負責，學校重教育",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with Mary because 我支持 Mary，因為 / private life 私生活 / education 教育",
+     "sample": "[[I side with Mary because]] punishing students for their **private life** gives schools too much power, while **education** solves the real problem."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / underground 轉入地下 / private accounts 私人帳號 / trust 信任",
+     "sample": "[[On top of that,]] harsh punishment often pushes bullying **underground**. Students simply move to **private accounts** that teachers cannot see, and victims lose **trust** in adults because they fear that reporting will only make the bully angrier."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "To illustrate, 舉例說明 / workshop 工作坊 / role-play 角色扮演 / empathy 同理心",
+     "sample": "[[To illustrate,]] my school held a digital citizenship **workshop** in which we did a **role-play** as victims of online rumors. Many classmates said it taught them **empathy**, and the number of rude comments in our group chats clearly dropped afterward."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that 雖然 David 說得對 / affects 影響 / fair 公平的",
+     "sample": "[[Although David is right that]] online bullying **affects** school life, it is not **fair** for schools to judge evidence from students' homes, especially when screenshots can easily be edited or taken out of context."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / prevention 預防 / families 家庭",
+     "sample": "[[Therefore,]] I believe **prevention** through teaching, together with support from **families**, is the wiser and longer-lasting approach."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 61 — 書信寫作｜勸戒／鼓勵信（事件經過＋情感支持＋具體建議）｜網路霸凌"
+}

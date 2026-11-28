@@ -1,0 +1,87 @@
+{
+ "category": "Social media & influencers",
+ "title": "Online Reviews: Helpful Guide or Misleading Noise?",
+ "zh": "網路評論：實用指南還是誤導的雜音？",
+ "question": "Do online reviews help people make better decisions about where to eat, what to buy, and what to watch?",
+ "questionZh": "網路評論能幫助人們在吃什麼、買什麼、看什麼上做出更好的決定嗎？",
+ "professor": "Today we are looking at how the internet has changed consumer behavior. Before choosing a restaurant, a product, or even a movie, most people now check star ratings and read comments written by strangers. Some researchers believe this has made consumers smarter, because information that was once hidden is now available to everyone. Others point out that reviews can be faked, bought, or written in anger, and that people may stop trusting their own judgment. In your opinion, do online reviews help people make better decisions? Why or why not?",
+ "david": "I think they definitely help. Before online reviews, customers had to rely on advertisements, which only show the good side of a product. Now thousands of ordinary buyers share honest experiences, including problems the company would never mention. If a hotel room is dirty, someone will post a photo of it. That makes businesses more careful, too.",
+ "mary": "I'm not so sure. Many reviews are not honest at all. Some shops pay people to write five-star comments, and some customers post one-star reviews just because they had a bad mood. Also, when everyone follows the same ratings, small new businesses never get a chance. I trust recommendations from people I know much more.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "網路評論讓消費者做出更好的決定",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 所說的 / online reviews 網路評論 / better decisions 更好的決定",
+     "sample": "[[I agree with David that]] **online reviews** generally help consumers make **better decisions**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / detailed 詳細的 / practical 實用的 / portion 份量 / accessibility 無障礙設施",
+     "sample": "[[What is more,]] reviews provide **practical** details that no advertisement includes. Customers describe the **portion** sizes, the waiting time, the noise level, and even the **accessibility** of a building, which helps each person decide whether a place truly suits their own needs."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 例如 / wheelchair 輪椅 / ramp 坡道 / step 台階 / embarrassment 難堪",
+     "sample": "[[For instance,]] when my family planned a birthday dinner for my grandmother, who uses a **wheelchair**, we read the reviews of five restaurants. One comment mentioned a steep **step** at the entrance, so we chose another place with a **ramp** and avoided a lot of **embarrassment**."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary has a point that …; however, 雖然 Mary 說…有道理，然而 / fake reviews 假評論 / patterns 模式 / spot 察覺",
+     "sample": "[[Mary has a point that]] **fake reviews** exist; [[however,]] careful readers can **spot** suspicious **patterns**, such as dozens of identical comments posted on the same day."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Overall, 總體而言 / used wisely 明智使用 / valuable tool 寶貴工具",
+     "sample": "[[Overall,]] when they are **used wisely**, online reviews are a **valuable tool** for ordinary consumers who want to spend their time and money well."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "網路評論常常誤導人",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with Mary because 我站在 Mary 這邊，因為 / misleading 誤導的 / ratings 評分",
+     "sample": "[[I side with Mary because]] online **ratings** are often more **misleading** than helpful, even for careful readers."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another problem is that 另一個問題是 / herd mentality 從眾心理 / queue 排隊 / curiosity 好奇心",
+     "sample": "[[Another problem is that]] reviews encourage **herd mentality**. People **queue** for an hour at the same famous shop simply because it has many stars, and they gradually lose the **curiosity** to explore and trust their own taste."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A good example is 一個好例子是 / shaved ice 剉冰 / overpriced 過貴的 / hidden gem 隱藏好店",
+     "sample": "[[A good example is]] my trip to Tainan last summer. A **shaved ice** shop with two thousand five-star ratings was crowded and **overpriced**, while a tiny noodle shop with only three reviews turned out to be a **hidden gem** that I still talk about with my friends."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "David argues that …, but 雖然 David 主張…，但 / honest experiences 真實經驗 / bought 被收買 / tell them apart 分辨",
+     "sample": "[[David argues that]] reviews share **honest experiences**, [[but]] when ratings can be **bought**, ordinary customers simply cannot **tell them apart**, especially when the fake comments are cleverly written."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For this reason, 因此 / people we know 認識的人 / reliable guide 可靠的指引",
+     "sample": "[[For this reason,]] advice from **people we know**, who understand our tastes and have nothing to sell, remains a more **reliable guide**."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 13 — 113年第四次北模｜文字提示＋優缺點分析＋個人經驗｜看網路評價決定餐廳或電影"
+}

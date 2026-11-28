@@ -1,0 +1,87 @@
+{
+ "category": "Ethics & culture",
+ "title": "Social Media Addiction: The User's Fault or the App's Design?",
+ "zh": "社群媒體成癮：該怪使用者自己，還是 App 的設計？",
+ "question": "Who should be mainly responsible for preventing social media addiction: the users themselves, or the companies that design the apps? Why?",
+ "questionZh": "防止社群媒體成癮，主要應該由誰負責：使用者自己，還是設計 App 的公司？為什麼？",
+ "professor": "Studies show that many teenagers spend more than four hours a day on social media, and a growing number say they feel unable to stop. Some people believe that, like any habit, social media use is a matter of personal choice, so users must learn self-control. Others point out that features such as infinite scroll and autoplay are deliberately designed to keep people hooked, so companies should change their products. Who should be mainly responsible for preventing social media addiction, and why?",
+ "david": "I think users are responsible. Nobody forces us to open an app, and every phone now has tools to limit screen time. If we blame companies, we are teaching young people that they have no control over their lives. Learning self-discipline is part of growing up, and it is a skill we will need in every area of life.",
+ "mary": "I believe the companies should be mainly responsible. They hire experts to make their apps as addictive as possible, because more time on the app means more money from ads. It is not a fair fight between a fifteen-year-old and a team of engineers. Companies should remove harmful features, especially for young users.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "防止成癮主要是使用者自己的責任",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / responsibility 責任 / users themselves 使用者自己",
+     "sample": "[[I side with David that]] the main **responsibility** for preventing social media addiction lies with the **users themselves**, because only we decide how we spend our time."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / change their designs 改變設計 / new apps 新的 App / always 永遠",
+     "sample": "[[What is more,]] even if companies **change their designs**, **new apps** with fresh tricks will **always** appear. Only the habit of controlling our own attention protects us from all of them, so it is the solution that lasts."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / my classmate 我的同學 / screen time 螢幕時間 / alarm clock 鬧鐘",
+     "sample": "[[A case in point is]] **my classmate** Kevin, whose **screen time** was over six hours a day. He deleted two video apps, bought an **alarm clock**, and left his phone in the living room at night. Within a month, his grades improved."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Admittedly, Mary is right that 誠然 Mary 說得對 / engineers 工程師 / give up 放棄 / skills 能力",
+     "sample": "[[Admittedly, Mary is right that]] apps are built by clever **engineers**, but that is why young people need strong self-control **skills**, not a reason to **give up**."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "All things considered, 綜合考量 / take charge of 掌控 / attention 注意力",
+     "sample": "[[All things considered,]] users must **take charge of** their own **attention**, because no company will ever care about our time as much as we do."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "防止成癮主要是設計 App 的公司的責任",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / tech companies 科技公司 / harmful features 有害的功能",
+     "sample": "[[I agree with Mary that]] **tech companies** should be mainly responsible, because they create the **harmful features** that make it so hard for people to stop scrolling."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / product safety 產品安全 / toys 玩具 / cars 汽車",
+     "sample": "[[On top of that,]] we already expect other industries to follow **product safety** rules. **Toys** cannot contain dangerous chemicals, and **cars** must have seatbelts. Since millions of children use apps every day, apps should be held to the same standard."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / autoplay 自動播放 / turned off 關掉 / bedtime 就寢時間",
+     "sample": "[[For instance,]] when one popular video app **turned off** **autoplay** and sent reminders at **bedtime** for teen accounts, many young users spent noticeably less time on it at night. A single change in design helped far more people than a thousand lectures about willpower ever could."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 有道理 / self-discipline 自律 / unfair 不公平的",
+     "sample": "[[While David has a point that]] **self-discipline** matters, it is **unfair** to expect teenagers to resist products designed by experts to beat their self-control."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / design 設計 / protect 保護",
+     "sample": "[[For these reasons,]] companies must change their **design** to **protect** users, especially young ones."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 41 — 議論文 Essay｜優缺點分析＋解決方法｜社群媒體成癮"
+}

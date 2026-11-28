@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Should Every High School Student Have to Join a Club?",
+ "zh": "每位高中生都應該被要求參加社團嗎？",
+ "question": "Should high schools require every student to join at least one club or after-school activity? Why or why not?",
+ "questionZh": "高中是否應該要求每位學生至少參加一個社團或課後活動？為什麼？",
+ "professor": "Research suggests that students who take part in clubs and other extracurricular activities tend to have better social skills, higher motivation, and a stronger sense of belonging at school. Because of this, some high schools now require every student to join at least one club each year, while others leave the decision entirely to students and their families. Supporters of the requirement say it helps shy students find their place. Opponents say it adds pressure to already busy schedules. What do you think? Should high schools require students to join at least one club?",
+ "david": "Yes, I think it should be required. Many students, especially shy ones, would never try a club on their own, but once they join, they often discover a new passion and make friends. A requirement simply gives them the push they need. It's like a required class that turns out to be your favorite.",
+ "mary": "I'd say no. Many students already have heavy workloads, part-time jobs, or family duties after school. Forcing them to join a club could make them more stressed, and students who are there only because they have to may not participate actively. Clubs should be a choice, not another requirement.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "應要求每位學生參加社團",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / require 要求 / at least one 至少一個",
+     "sample": "[[I side with David that]] schools should **require** every student to join **at least one** club, because the benefits are too important to leave to chance."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / skills 技能 / teamwork 團隊合作 / classroom 教室",
+     "sample": "[[What is more,]] clubs teach **skills** that regular lessons cannot. In a club, students plan events, solve problems together, and take responsibility for real results. This kind of **teamwork** is hard to practice in a **classroom**, where students mostly work alone for grades."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / quiet 安靜的 / cycling club 自行車社 / confidence 自信",
+     "sample": "[[For instance,]] a **quiet** classmate of mine joined the **cycling club** only because our school required it. A year later, he was leading weekend rides, and his **confidence** had grown so much that he even gave a speech at our graduation."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary is right that 雖然 Mary 說得對 / busy 忙碌的 / flexible 有彈性的 / once a week 一週一次",
+     "sample": "[[Although Mary is right that]] some students are **busy**, schools can keep the requirement **flexible**, such as meeting **once a week** during school hours."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "All in all, 總而言之 / every student 每位學生 / chance 機會",
+     "sample": "[[All in all,]] a requirement gives **every student**, not just the outgoing ones, a fair **chance** to grow."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "社團應自由選擇",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / voluntary 自願的 / meaningful 有意義的",
+     "sample": "[[I agree with Mary that]] clubs should remain **voluntary**, because they are only **meaningful** when students truly want to be there."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / outside school 校外 / count 算數 / unfair 不公平",
+     "sample": "[[On top of that,]] many students already develop their talents **outside school**, such as playing in a community orchestra or volunteering at a temple. A school requirement would ignore these valuable activities, which seems **unfair** to students whose real passions simply do not **count**."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / family restaurant 家裡的餐廳 / evenings 晚上 / exhausted 精疲力盡",
+     "sample": "[[For example,]] my friend helps at her **family restaurant** every afternoon. When our school required a club, she had to stay late on Fridays and worked until midnight. She was so **exhausted** that her grades dropped."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 有道理 / shy students 害羞的學生 / encourage 鼓勵 / force 強迫",
+     "sample": "[[While David has a point that]] **shy students** need a push, schools can **encourage** them with club fairs and free trial sessions instead of **forcing** everyone. A friendly invitation works better than a rule."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / choice 選擇 / respect 尊重",
+     "sample": "[[For these reasons,]] schools should **respect** each student's **choice** and treat clubs as an opportunity, not a duty."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 47 — 學測模擬｜長條圖（男女比較）描述＋個人社團選擇與理由｜美國高中社團參與人數"
+}

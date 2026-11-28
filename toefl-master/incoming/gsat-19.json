@@ -1,0 +1,87 @@
+{
+ "category": "Technology & AI",
+ "title": "Technology and Family Ties",
+ "zh": "科技讓家人更親近還是更疏遠？",
+ "question": "Has modern technology brought family members closer together or pushed them further apart?",
+ "questionZh": "現代科技讓家人更親近，還是更疏遠？",
+ "professor": "Today we are discussing how technology affects family life. Thirty years ago, many families gathered around one television in the evening. Today, it is common to see parents and children in the same room, each looking at a different screen. At the same time, video calls and messaging apps allow relatives who live in different cities or countries to talk every day. Overall, has modern technology brought family members closer together or pushed them further apart? Explain your opinion.",
+ "david": "I think technology has brought families closer. My grandparents live in the countryside, but we have a video call every weekend, and they can see how much I've grown. Our family group chat also lets us share news and photos instantly. Without these tools, we would hardly be in touch at all.",
+ "mary": "I believe it has pushed families apart. In my home, everyone stays in their own room with a phone or laptop after dinner, and we rarely have real conversations. Sending emojis is not the same as spending time together. Families need to talk face-to-face to truly understand one another and notice each other's feelings.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "科技讓家人更親近",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I share David's view that 我認同 David 的看法 / technology 科技 / closer 更親近",
+     "sample": "[[I share David's view that]] **technology** has, on the whole, brought family members **closer** together."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "It is also worth noting that 也值得注意的是 / shared interests 共同興趣 / generations 世代 / online games 線上遊戲 / streaming 串流",
+     "sample": "[[It is also worth noting that]] technology creates **shared interests** between **generations**. Parents and teenagers can now watch the same series on **streaming** platforms, follow the same sports teams online, or even team up in **online games**, so they have more things to talk about than ever before."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "To illustrate, 為了說明 / uncle 叔叔 / overseas 海外 / livestream 直播 / ceremony 典禮",
+     "sample": "[[To illustrate,]] my **uncle** works **overseas** and could not fly home for my graduation **ceremony**. However, my mother set up a **livestream**, so he watched the whole event in real time and called me right afterwards to congratulate me, which made me feel that he was truly there."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary may be right that …; still, 也許 Mary 說…沒錯；儘管如此 / habits 習慣 / choices 選擇 / blame 責怪",
+     "sample": "[[Mary may be right that]] some families rarely talk; [[still,]] that comes from personal **habits** and **choices**, and we should not **blame** the devices themselves."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Ultimately, 最終 / used wisely 明智地使用 / strengthen 加強 / bonds 連結",
+     "sample": "[[Ultimately,]] when **used wisely**, technology can **strengthen** family **bonds** in ways our grandparents never imagined."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "科技讓家人更疏遠",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 所說的 / pushed … apart 使…疏遠 / households 家庭",
+     "sample": "[[I agree with Mary that]] technology has **pushed** many family members **apart**, especially in modern **households**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another problem is that 另一個問題是 / notice 察覺 / struggles 困難 / mood 情緒 / screen 螢幕",
+     "sample": "[[Another problem is that]] screens make it harder for parents to **notice** their children's **struggles**. When everyone is staring at a **screen**, nobody sees a sad face or hears a worried voice, so changes in a teenager's **mood** can go unnoticed for weeks until a small problem becomes a serious one."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / classmate 同學 / bullied 被霸凌 / headphones 耳機 / discovered 發現",
+     "sample": "[[For example,]] a **classmate** of mine was **bullied** online for months. At home, she always wore **headphones** and stayed in her room, and her parents only **discovered** the problem when her teacher called them. They later admitted they had simply been too busy with their own phones."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David makes a fair point about …, 雖然 David 對…的觀點合理 / video calls 視訊 / relatives 親戚 / under the same roof 同住一個屋簷下",
+     "sample": "[[Although David makes a fair point about]] **video calls**, they mainly help distant **relatives**, not people living **under the same roof**."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / put down 放下 / devices 裝置 / reconnect 重新連結",
+     "sample": "[[Therefore,]] families should **put down** their **devices** and **reconnect** in person at least once every day."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 19 — 115年第一次北模｜雙圖對比（過去 vs. 現在）＋原因與看法｜科技與家庭互動"
+}

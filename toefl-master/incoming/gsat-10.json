@@ -1,0 +1,87 @@
+{
+ "category": "Social media & influencers",
+ "title": "Should Platforms Hide Like Counts?",
+ "zh": "社群平台該隱藏按讚數嗎？",
+ "question": "Should social media platforms hide the number of likes on posts?",
+ "questionZh": "社群媒體平台應該隱藏貼文的按讚數嗎？",
+ "professor": "Today we turn to the design of social media platforms. Every day, millions of teenagers post photos and videos, and the number of likes each post receives is displayed for everyone to see. Some researchers believe that public like counts encourage unhealthy comparison and anxiety, and they suggest that platforms should hide them. Others say that likes are useful feedback, especially for artists and small businesses, and that users can simply choose to ignore them. Should social media platforms hide like counts by default? Explain your position.",
+ "david": "I think platforms should hide like counts. Teenagers often judge their own worth by how many likes they receive, and they compare themselves with friends constantly. Hiding the numbers would remove that pressure and let people post what they genuinely enjoy instead of what they think will be popular. The content itself would matter more.",
+ "mary": "I disagree. Likes give creators valuable feedback about what their audience enjoys. A young artist or a small shop owner can use these numbers to improve their work and grow. If people feel stressed, they can already turn the counts off themselves. Forcing everyone to hide them punishes those who rely on them.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "平台應預設隱藏按讚數",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 所說的 / like counts 按讚數 / by default 預設",
+     "sample": "[[I agree with David that]] platforms should hide **like counts** **by default**, especially for young users."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another point worth considering is that 另一個值得考慮的點是 / algorithms 演算法 / sensational 聳動的 / quality 品質",
+     "sample": "[[Another point worth considering is that]] visible likes push users toward **sensational** content. Because people copy whatever gets the most likes, posts become louder and more extreme, while thoughtful, high-**quality** posts are quickly ignored."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / cousin 表妹 / deleted 刪除 / trial 試用 / relieved 鬆一口氣",
+     "sample": "[[For example,]] my **cousin** used to **delete** any photo that got fewer than fifty likes. When her app ran a **trial** that hid the numbers, she said she felt **relieved** and started posting her drawings again, simply because she was proud of them, not because others approved."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary is concerned that …, but 雖然 Mary 擔心…，但 / creators 創作者 / private statistics 私人數據 / still 仍然",
+     "sample": "[[Mary is concerned that]] **creators** need feedback, [[but]] platforms can **still** show them **private statistics**. Only the public display, which fuels unhealthy competition among teenagers, needs to disappear from everyone's screens."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Ultimately, 最終 / healthier 更健康的 / focus on 專注於",
+     "sample": "[[Ultimately,]] hiding like counts would create a **healthier** online space where people **focus on** sharing rather than competing."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "按讚數應保留，由使用者自行選擇",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I share Mary's view that 我和 Mary 看法相同 / visible 可見的 / personal choice 個人選擇",
+     "sample": "[[I share Mary's view that]] like counts should stay **visible**, and hiding them should remain a **personal choice**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "In addition to …, I would add that 除了…之外，我想補充 / signal 訊號 / trustworthy 值得信賴的 / scroll past 滑過",
+     "sample": "[[In addition to]] helping creators, [[I would add that]] likes are a useful **signal** for ordinary users. When I search for a study tip or a restaurant review, a post with thousands of likes is usually more **trustworthy**, so I know which posts to read and which to **scroll past**."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … for instance 以…為例 / bakery 麵包店 / flavors 口味 / best-selling 最暢銷的",
+     "sample": "[[Take]] a small **bakery** near my school [[for instance.]] The owner posts new **flavors** online and checks which ones get the most likes. Her matcha bun, which received the most attention, is now her **best-selling** item."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that …, he overlooks 雖然 David 說…沒錯，但他忽略了 / comparison 比較 / root 根源 / media literacy 媒體素養",
+     "sample": "[[Although David is right that]] teenagers suffer from **comparison**, [[he overlooks]] its **root**. Teens would still compare followers, looks, and comments, so **media literacy** education solves more."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / options 選項 / remove 移除",
+     "sample": "[[For these reasons,]] platforms should offer clear **options** to users instead of **removing** a feature that many people find valuable."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 10 — 113年第一次北模｜三圖比較＋三選一偏好｜最常用的手機應用程式"
+}

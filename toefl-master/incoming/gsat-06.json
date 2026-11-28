@@ -1,0 +1,87 @@
+{
+ "category": "Health & lifestyle",
+ "title": "Should Schools Ban Lunch Delivery?",
+ "zh": "學校該禁止午餐外送嗎？",
+ "question": "Should high schools ban students from ordering food delivery to campus at lunchtime?",
+ "questionZh": "高中應該禁止學生在午餐時間叫外送到校嗎？",
+ "professor": "Food delivery apps have changed how young people eat. At many high schools, students now order meals on their phones and collect them at the school gate, instead of eating the set lunch or using the cafeteria. Some principals have banned delivery orders, pointing to health, safety, and waste problems. Others believe students are old enough to decide what they eat. Should high schools ban lunchtime food delivery, or should students be free to order what they want? Explain your view and support it with reasons or examples.",
+ "david": "I think schools should ban delivery. Most delivery meals are fried, salty, and sweet, and students will choose them every day if they can. On top of that, dozens of scooters stopping at the school gate at noon create a real traffic risk for everyone. Schools have a duty to protect students' health, even when students complain.",
+ "mary": "I disagree. High school students are almost adults, and choosing their own food is part of becoming independent. Some students have allergies or simply cannot eat the school meal. A total ban treats everyone like a child instead of teaching them to make good choices. Schools should offer guidance, not prohibitions.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "應該禁止午餐外送",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 所說的 / ban 禁止 / delivery 外送 / lunchtime 午餐時間",
+     "sample": "[[I agree with David that]] high schools should **ban** food **delivery** at **lunchtime**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another point worth considering is that 另一個值得考慮的點是 / plastic 塑膠 / container 容器 / waste 垃圾 / environmental education 環境教育",
+     "sample": "[[Another point worth considering is that]] every delivery meal comes in **plastic containers** and bags. Schools spend a lot of effort on **environmental education**, so it makes no sense to let hundreds of boxes of **waste** pile up on campus every day. A ban sends a clear and consistent message."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / recycling bins 回收桶 / overflow 滿出來 / student council 學生會 / survey 調查",
+     "sample": "[[For example,]] at my school the **recycling bins** used to **overflow** with greasy boxes every afternoon. After the **student council** supported a ban last year, the amount of trash fell sharply, and the cafeteria became busier."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary is concerned that …, but 雖然 Mary 擔心…，但 / special diets 特殊飲食 / exception 例外 / apply 申請",
+     "sample": "[[Mary is concerned that]] students with allergies will suffer, [[but]] schools can allow **exceptions** for **special diets**. Students who need them can simply **apply**, so a ban does not have to be unfair."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Ultimately, 最終 / healthier 更健康 / safer 更安全 / campus 校園",
+     "sample": "[[Ultimately,]] a ban makes the **campus** **healthier**, **safer**, and cleaner for everyone, including the students who complain about it."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "不該全面禁止外送",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I share Mary's view that 我和 Mary 看法相同 / freedom 自由 / responsible choices 負責任的選擇",
+     "sample": "[[I share Mary's view that]] students should keep the **freedom** to order lunch, because school is where they learn to make **responsible choices**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "In addition to …, I would add that 除了…之外，我想補充 / improve 改善 / competition 競爭 / menu 菜單",
+     "sample": "[[In addition to]] independence, [[I would add that]] delivery creates healthy **competition**. When students can eat elsewhere, school kitchens have a reason to **improve** their **menus** instead of serving the same dishes for years."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … for instance 以…為例 / complaint 抱怨 / salad bar 沙拉吧 / fewer orders 訂單變少",
+     "sample": "[[Take]] my school [[for instance.]] After many **complaints**, the cafeteria added a **salad bar** and a noodle station. Soon there were far **fewer** delivery **orders**, because students preferred the cheaper, fresher food on campus. A ban would never have pushed the kitchen to change."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that …, he overlooks 雖然 David 說…沒錯，但他忽略了 / pickup area 取餐區 / time limit 時段限制 / solve 解決",
+     "sample": "[[Although David is right that]] scooters at the gate can be dangerous, [[he overlooks]] simple solutions. A side **pickup area** and a **time limit** would **solve** the traffic problem without a total ban."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / rules 規範 / rather than 而非 / prohibition 禁令",
+     "sample": "[[For these reasons,]] schools should manage delivery with clear **rules** **rather than** a complete **prohibition**, and trust students a little more."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 06 — 112年第一次北模｜三圖比較＋三選一偏好｜學校午餐的三種形式"
+}

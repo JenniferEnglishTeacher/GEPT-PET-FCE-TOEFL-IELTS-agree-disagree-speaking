@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Study Near Home or Far Away?",
+ "zh": "大學該離家近還是離家遠？",
+ "question": "Is it better for students to attend a university far from home rather than one close to their family?",
+ "questionZh": "學生就讀離家遠的大學，是否比就讀離家近的大學更好？",
+ "professor": "As graduation approaches, many high school seniors face an important decision: where to go to university. Some students choose a school in another city or even another country, believing that living away from home will make them more independent. Others prefer a university close to their family, where they can save money and keep their support network. Is it better for students to attend a university far from home rather than one close to their family? Explain your view.",
+ "david": "I think moving far away is better. When you live on your own, you have to cook, manage money, and solve problems without your parents stepping in. Those experiences make you grow up quickly. You also meet people from different backgrounds, which broadens your view of the world and prepares you for any workplace.",
+ "mary": "I disagree. University is already stressful, and having family nearby gives students emotional support when they face difficulties. Living at home or close to home also saves a lot of money on rent and travel. Independence comes from taking responsibility, not from distance, so students can grow up anywhere, even in their own bedrooms.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "就讀離家遠的大學比較好",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "From my perspective, 從我的觀點來看 / far from home 離家遠的 / valuable 有價值的",
+     "sample": "[[From my perspective,]] attending a university **far from home** is the more **valuable** choice for most students."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "In addition to …, 除了…之外 / opportunities 機會 / internships 實習 / industries 產業 / hometown 家鄉",
+     "sample": "[[In addition to]] personal growth, studying in another city opens up more **opportunities**. Major cities often have more **internships**, clubs, and companies in different **industries**, so students can explore careers that simply do not exist in their **hometown** and build connections that may lead to their first job."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / cousin 表哥 / Hualien 花蓮 / tech start-up 科技新創 / full-time position 正職",
+     "sample": "[[For instance,]] my **cousin** grew up in **Hualien** but chose a university in Taipei. In his second year, he joined an internship at a **tech start-up**, and after graduation the company offered him a **full-time position**, something he says would never have happened at home."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "I understand Mary's point, but 我理解 Mary 的觀點，但 / video calls 視訊通話 / support 支持 / distance 距離",
+     "sample": "[[I understand Mary's point, but]] **video calls** let students receive family **support** whatever the **distance**, and trains make visiting home easy."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "In conclusion, 總之 / step out of 走出 / comfort zone 舒適圈 / brighter future 更光明的未來",
+     "sample": "[[In conclusion,]] students should **step out of** their **comfort zone** to build a **brighter future** of their own."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "就讀離家近的大學比較好",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I'm on Mary's side because 我站在 Mary 這邊，因為 / close to home 離家近 / wiser 更明智的",
+     "sample": "[[I'm on Mary's side because]] studying **close to home** is often the **wiser** decision for young people."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Beyond that, 除此之外 / focus on 專注於 / studies 學業 / chores 家事 / homesickness 想家",
+     "sample": "[[Beyond that,]] students who live near their families can **focus on** their **studies** instead of struggling with daily **chores** and **homesickness**. In their first year, many freshmen who move far away spend so much energy adjusting to a new city that their grades suffer before they ever feel settled."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Consider … 想想… / sister 姊姊 / commutes 通勤 / scholarship 獎學金 / savings 存款",
+     "sample": "[[Consider]] my older **sister**. She chose a university thirty minutes from our house and **commutes** by MRT every day. Because she pays no rent, she was able to save money from a part-time job, and she later won a **scholarship** to study abroad, using her **savings** to cover living costs."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "David argues that …, yet 雖然 David 主張…，但 / independence 獨立 / budget 預算 / responsibilities 責任",
+     "sample": "[[David argues that]] distance builds **independence**, [[yet]] students at home can still manage a **budget** and take on **responsibilities**."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "To sum up, 總結來說 / support 支持 / save 節省 / succeed 成功",
+     "sample": "[[To sum up,]] staying near family helps students **save** money and **succeed** with strong **support**."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 18 — 115年中模｜文字提示＋經驗敘述與心願｜畢業：難忘經驗與畢業前想完成的事"
+}

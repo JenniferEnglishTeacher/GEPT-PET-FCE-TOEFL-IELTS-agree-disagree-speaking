@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Printed Books in School Libraries",
+ "zh": "學校圖書館還要花錢買紙本書嗎？",
+ "question": "Should schools continue to spend money on printed library books, or should they invest mainly in digital resources?",
+ "questionZh": "學校應繼續花錢購買圖書館紙本書，還是主要投資數位資源？",
+ "professor": "This week we are looking at how students find information. Today, search engines and AI chatbots can answer most questions in seconds, and many students rarely visit the school library. At the same time, school budgets are limited, and printed books are expensive to buy and store. Some educators believe libraries should replace most of their shelves with computers, e-books, and online databases. Should schools continue to spend money on printed library books, or should they invest mainly in digital resources? Why?",
+ "david": "Schools should keep buying printed books. Research shows that people often understand and remember more when they read on paper. Books are also checked by editors, so they are more reliable than random websites. A library full of real books encourages students to read deeply instead of skimming short pieces of text on a screen.",
+ "mary": "I think schools should focus on digital resources. E-books and databases are updated constantly, while printed books quickly become outdated, especially in science and technology. Digital resources are also available anytime, anywhere, so students don't need to visit the library during its limited opening hours. That is a much better use of a limited budget.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "學校應繼續購買紙本書",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I firmly believe, as David does, that 我和 David 一樣堅信 / printed books 紙本書 / investment 投資",
+     "sample": "[[I firmly believe, as David does, that]] **printed books** remain a worthwhile **investment** for every school library."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Equally important is the fact that 同樣重要的是 / equal access 平等取得 / devices 裝置 / Wi-Fi 無線網路 / disadvantaged 弱勢的",
+     "sample": "[[Equally important is the fact that]] printed books guarantee **equal access** to knowledge. Not every student has a reliable **device** or fast **Wi-Fi** at home, so **disadvantaged** students depend on library books to finish assignments, while their wealthier classmates can easily download whatever they need within seconds from their own bedrooms."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A clear example is 一個明顯的例子是 / reading corner 閱讀角 / borrowing 借閱 / tripled 增為三倍 / novels 小說",
+     "sample": "[[A clear example is]] my school's new **reading corner**. After the librarian displayed fresh **novels** near the entrance, **borrowing** almost **tripled** in one semester, and several classmates who never read before started recommending books to one another in our class group chat."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary claims that …, but 雖然 Mary 認為…，但 / outdated 過時的 / literature 文學 / history 歷史 / timeless 不過時的",
+     "sample": "[[Mary claims that]] books become **outdated**, [[but]] works of **literature** and **history** are largely **timeless** and stay useful for decades."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Thus, 因此 / balance 平衡 / shelves 書架",
+     "sample": "[[Thus,]] schools should keep their **shelves** full while finding a sensible **balance** with useful digital tools for research."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "學校應主要投資數位資源",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I lean toward Mary's position because 我傾向 Mary 的立場，因為 / digital resources 數位資源 / smarter 更聰明的",
+     "sample": "[[I lean toward Mary's position because]] **digital resources** are a **smarter** use of a school's limited budget."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "One more advantage is that 另一個優點是 / unlimited 無限的 / simultaneously 同時地 / copies 複本 / waiting list 等候名單",
+     "sample": "[[One more advantage is that]] a single digital license can serve **unlimited** readers **simultaneously**. When a teacher assigns a novel to three classes, the library would have to buy dozens of **copies**, but with e-books, every student can start reading immediately instead of joining a long **waiting list**."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 例如 / database 資料庫 / journal articles 期刊文章 / science fair 科展 / award 獎項",
+     "sample": "[[For instance,]] last year my school subscribed to an online **database**. While preparing for the **science fair**, my partner and I read recent **journal articles** at home late at night, something our small library could never offer, and our project eventually won an **award**."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "David is correct that …; nevertheless, David 說…沒錯；然而 / paper 紙本 / e-readers 電子閱讀器 / glare 眩光 / annotate 註記",
+     "sample": "[[David is correct that]] many people prefer **paper**; [[nevertheless,]] modern **e-readers** reduce screen **glare** and let readers **annotate** easily."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "In the end, 最後 / future 未來 / invest 投資",
+     "sample": "[[In the end,]] schools should **invest** in digital resources to prepare students for a **future** in which most reading happens online."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 20 — 115年第二次南一模｜三圖描述＋三選一偏好＋缺點與解決｜資料搜尋方式：圖書館、搜尋引擎、AI"
+}

@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Homework over Long Holidays?",
+ "zh": "連假該不該出作業？",
+ "question": "Should teachers give students homework during long holidays?",
+ "questionZh": "老師應該在連假期間出作業給學生嗎？",
+ "professor": "Next week we will discuss students' well-being. In many countries, high school students receive large amounts of homework even during long weekends and festival holidays. Some teachers believe that regular practice prevents students from forgetting what they have learned and keeps them on track for important exams. Others argue that holidays should be a true break, because rest, family time, and new experiences are also part of a healthy education. Should teachers assign homework during long holidays? Explain your opinion and give reasons or examples to support it.",
+ "david": "I think teachers should assign some homework. Students forget a surprising amount after just a few days without practice, especially in math and languages. Even a small, manageable assignment keeps their skills fresh, and it prevents the panic of having to relearn everything when school starts again. Ten minutes a day is enough.",
+ "mary": "I disagree. Students are already exhausted from long school days and cram schools. Holidays are one of the few chances they get to sleep properly, see their families, and explore their own interests. Homework turns the break into just another school week at home. Students would return much happier and more focused.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "連假應有少量作業",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 所說的 / manageable 可負荷的 / assignment 作業 / long holidays 連假",
+     "sample": "[[I agree with David that]] teachers should give a small, **manageable assignment** during **long holidays**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another point worth considering is that 另一個值得考慮的點是 / routine 作息 / structure 規律 / drift 鬆散",
+     "sample": "[[Another point worth considering is that]] homework gives students a basic **routine**. Without any **structure**, many teenagers **drift** into staying up until dawn and sleeping until noon, which makes returning to school even harder."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / reading log 閱讀紀錄 / one chapter 一章 / actually 其實 / enjoy 享受",
+     "sample": "[[For example,]] during the Lunar New Year break, my English teacher asked us to keep a short **reading log**, reading just **one chapter** a day. It took only twenty minutes, and many of us **actually** **enjoyed** it, because we could choose any book we liked."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary is concerned that …, but 雖然 Mary 擔心…，但 / exhausted 精疲力盡 / amount 份量 / reasonable 合理的",
+     "sample": "[[Mary is concerned that]] students are **exhausted**, [[but]] the real problem is the **amount** of homework, not homework itself. A **reasonable** task still leaves plenty of time for rest and family."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Ultimately, 最終 / light 輕量的 / balance 平衡",
+     "sample": "[[Ultimately,]] **light** holiday homework helps students keep a healthy **balance** between rest and learning, so the first week back feels much less stressful."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "連假應是真正的休息",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I share Mary's view that 我和 Mary 看法相同 / homework-free 無作業的 / genuine break 真正的休息",
+     "sample": "[[I share Mary's view that]] long holidays should be **homework-free** so that students can enjoy a **genuine break**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "In addition to …, I would add that 除了…之外，我想補充 / learn outside the classroom 課堂外學習 / curiosity 好奇心 / experience 經驗",
+     "sample": "[[In addition to]] rest, [[I would add that]] students **learn outside the classroom** too. Visiting a museum, helping with a family business, or reading for fun builds **curiosity** and real-world **experience** that worksheets cannot provide."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … for instance 以…為例 / last winter 去年冬天 / volunteer 擔任志工 / animal shelter 動物收容所 / career 職涯",
+     "sample": "[[Take]] my own experience [[for instance.]] **Last winter**, because I had no homework, I **volunteered** at an **animal shelter** for four days. That experience made me seriously consider a **career** in veterinary medicine."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that …, he overlooks 雖然 David 說…沒錯，但他忽略了 / forget 遺忘 / quickly 很快地 / well-rested 休息充足的 / review 複習",
+     "sample": "[[Although David is right that]] students may **forget** some material, [[he overlooks]] how **quickly** **well-rested** students can **review** it. A tired student learns far less than a refreshed one. In fact, after a real break, most of my classmates catch up within a day or two."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / recharge 充電 / come back 回來 / motivated 有動力的",
+     "sample": "[[For these reasons,]] letting students **recharge** during holidays helps them **come back** to school more **motivated** to learn."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 08 — 112年第三次北模｜三圖比較＋三選一偏好｜連假度假方式"
+}

@@ -14789,6 +14789,3372 @@ window.IELTS_PART2 = [
     "a": "**Nowadays,** most people use LINE, **which** is by far the most popular messaging app in Taiwan. **For example,** friends usually create a group chat for each event **and** send a reminder the day before. **In addition,** many clinics and restaurants send automatic text messages, so fewer people forget their appointments."
    }
   ]
+ },
+ {
+  "id": "gsat1-1",
+  "theme": "GSAT Essay Topics 1",
+  "themeZh": "學測作文主題 1",
+  "setLabel": "Set 1",
+  "title": "Describe a school event that you enjoyed taking part in.",
+  "cues": [
+   "what the event was",
+   "when and where it took place",
+   "what you did at the event",
+   "and explain why you enjoyed it so much."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "school anniversary fair 校慶園遊會 – last Dec – sports field – highlight of Grade 11"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "a.m. relay race; every class runs a booth; p.m. guest singers on a stage; parents + alumni come"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "my class = sandwich stall; 2 wks: budget, menu, who cooks; me = cash box → queue of 30, giving change = stressful; sold out in 3 hrs → donated part to children's home"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "class finally pulled together; quiet classmates joking while slicing tomatoes; learned responsibility > a semester of lessons"
+   }
+  ],
+  "sample": [
+   "**Okay, so** I'd like to talk about my school's anniversary fair last December, **which** was honestly the highlight of my second year in senior high.",
+   "**Basically,** it took place on our sports field on a Saturday, **and** the whole school turned into a kind of outdoor carnival. There was a relay race in the morning, rows of booths run by every class, **and** in the afternoon the school even invited a couple of singers to perform on a stage.",
+   "**As for what I did,** my class ran a sandwich stall. **In the two weeks before the fair,** we had to work out a budget, design a menu **and** decide who would cook and who would handle the money. I was in charge of the cash box, **which** sounds simple, **but** when there's a queue of thirty hungry people, giving the right change quickly is surprisingly stressful. **In the end,** we sold out within three hours **and** donated part of the profit to a local children's home.",
+   "**The main reason I enjoyed it** is that it was the first time our class really pulled together. Classmates who hardly spoke in lessons were suddenly joking around while slicing tomatoes. **Looking back,** I think I learned more about responsibility that day than in a whole semester of lessons."
+  ],
+  "followUps": [
+   {
+    "q": "Why do schools organize events like fairs and sports days?",
+    "a": "**I think** the main purpose is to build a sense of community. **For example,** students spend most of their time competing for grades, **so** events like these give them a chance to cooperate instead. **On top of that,** parents get to see a different side of school life."
+   },
+   {
+    "q": "Should students be allowed to sell food at school events?",
+    "a": "**It depends on** how well it is supervised. **On the one hand,** it teaches practical skills such as budgeting and customer service. **On the other hand,** food safety is a real concern, **so** I'd say teachers should check the hygiene **and** keep the menu simple."
+   },
+   {
+    "q": "Are practical experiences more valuable than classroom learning?",
+    "a": "**Personally,** I think they complement each other. **For instance,** I knew basic maths, **but** only when I had to give change to customers did I realize how important mental calculation is. **So** theory and practice work best together."
+   }
+  ]
+ },
+ {
+  "id": "gsat1-2",
+  "theme": "GSAT Essay Topics 1",
+  "themeZh": "學測作文主題 1",
+  "setLabel": "Set 2",
+  "title": "Describe something you bought with your own money that you were happy with.",
+  "cues": [
+   "what it was",
+   "when and where you bought it",
+   "how long you saved for it",
+   "and explain why you were happy with this purchase."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "second-hand electric keyboard 電子琴 – last spring – online marketplace, seller 2 MRT stops away"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "not new but excellent condition; half the original price; picked it up in person"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "saved 5 months; allowance NT$2,000/month → kept 1/3; cut back on bubble tea, skipped movie nights → harder than expected"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "1st big purchase w/o parents → independence; play 20 min after homework = best way to unwind; music feels more rewarding"
+   }
+  ],
+  "sample": [
+   "**Alright, so** I'd like to talk about a second-hand electric keyboard **that** I bought last spring with my own pocket money.",
+   "**Actually,** I found it on an online marketplace, **and** the seller lived only two MRT stops away, **so** I picked it up in person. It wasn't brand new, **but** it was in excellent condition **and** cost about half the original price.",
+   "**To be honest,** it took me nearly five months to save up for it. I get around two thousand dollars a month from my parents, **and** I made a rule to put aside a third of it. **That meant** cutting back on bubble tea **and** skipping a few movie nights with friends, **which** was harder than I expected.",
+   "**I was really happy with it for two reasons.** **First,** it was the first expensive thing I had ever bought without asking my parents, **so** it gave me a real sense of independence. **Second,** I actually use it almost every day — playing for twenty minutes after homework is the best way I know to unwind. **Whenever I sit down at it,** I remember those months of saving, **and** that makes the music feel even more rewarding."
+  ],
+  "followUps": [
+   {
+    "q": "Should parents give children pocket money?",
+    "a": "**I think so,** as long as it comes with some guidance. **For example,** pocket money gives children a low-risk way to practise making financial decisions. **If** they waste it, the consequences are small, **but** the lesson is valuable."
+   },
+   {
+    "q": "Why do many teenagers spend most of their money on social activities?",
+    "a": "**Mainly because** friendship is so central at that age. **For instance,** eating out or going to concerts with friends costs money. **On top of that,** social media constantly shows them what their friends are buying and doing."
+   },
+   {
+    "q": "How can schools help students manage money better?",
+    "a": "**Well,** schools could include practical financial lessons, **like** how to make a budget or how interest works. **Even simple projects,** such as running a class stall with a fixed budget, **would help** students connect theory with practice."
+   }
+  ]
+ },
+ {
+  "id": "gsat1-3",
+  "theme": "GSAT Essay Topics 1",
+  "themeZh": "學測作文主題 1",
+  "setLabel": "Set 3",
+  "title": "Describe an app on your phone that you find very useful.",
+  "cues": [
+   "what the app is",
+   "when you started using it",
+   "how often you use it and what you use it for",
+   "and explain why you find it so useful."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "flashcard app 單字卡 App – for GSAT vocabulary – teacher recommended in Grade 10"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "word on one side, example sentence on other; app decides when to show it again → forgotten words come back more often"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "used to scroll social media on crowded MRT; now 10 min x2 a day → ~100 new words a week; progress graph"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "turns dead time into study time; graph keeps me motivated; more useful than any thick word book"
+   }
+  ],
+  "sample": [
+   "**Okay, so** the app I'd like to talk about is a flashcard app **that** I use to learn English vocabulary.",
+   "**I started using it** in my first year of senior high, **when** our English teacher recommended it, **because** the GSAT requires such a large vocabulary. **At first,** I only opened it before quizzes, **but** now it's part of my daily routine.",
+   "**These days,** I use it at least twice a day — once on the MRT in the morning **and** once before bed. Each card shows a word on one side **and** an example sentence on the other, **and** the app decides when to show it again based on how well I remember it. **So** words I keep forgetting come back more often, **which** is surprisingly effective.",
+   "**I find it useful mainly because** it turns dead time into study time. Ten minutes on a crowded train used to mean scrolling through social media, **but** now those minutes add up to around a hundred new words a week. **On top of that,** it tracks my progress with a little graph, **and** watching that line go up keeps me motivated. **Honestly,** it has done more for my vocabulary than any thick word book."
+  ],
+  "followUps": [
+   {
+    "q": "At what age should children be allowed to have their own smartphones?",
+    "a": "**I'd say** around the start of junior high, about twelve or thirteen. **By then,** children usually need to stay in touch with their parents after school. **However,** parents should still set some rules about screen time **at first.**"
+   },
+   {
+    "q": "Do smartphones make people less sociable?",
+    "a": "**In some ways, yes.** **For example,** people often check their phones during meals, **which** cuts conversations short. **On the other hand,** phones help people keep friendships alive across long distances, **so** the real problem is how we use them."
+   },
+   {
+    "q": "Should schools ban phones during the school day?",
+    "a": "**Personally,** I think a complete ban is unrealistic, **because** phones can be useful learning tools. **A better policy** would be to collect phones during lessons **unless** the teacher needs them, **and** allow them during breaks."
+   }
+  ]
+ },
+ {
+  "id": "gsat1-4",
+  "theme": "GSAT Essay Topics 1",
+  "themeZh": "學測作文主題 1",
+  "setLabel": "Set 4",
+  "title": "Describe a time when technology helped you learn something.",
+  "cues": [
+   "what you learned",
+   "what technology you used",
+   "how you used it",
+   "and explain how it helped you."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "chemical equilibrium 化學平衡 – last semester – AI chatbot"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "teacher explained twice, read textbook 3x → still didn't click; reaction goes forwards + backwards at once??"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "asked AI: explain like I'm 12 → busy shop, customers in & out, number inside stays same; then asked it to quiz me w/ 5 Qs + explain mistakes"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "patient + at my level, could ask 'why?' many times; quiz 85 = best that year; AI best for deeper understanding, not skipping thinking"
+   }
+  ],
+  "sample": [
+   "**Right, so** I'd like to describe how an AI chatbot helped me finally understand chemical equilibrium last semester.",
+   "**Basically,** equilibrium was the first topic in chemistry that I just couldn't grasp. My teacher explained it twice, **and** I read the textbook chapter three times, **but** the idea that a reaction could go forwards and backwards at the same time still didn't click.",
+   "**So one evening,** I opened an AI chatbot. **However,** instead of asking for homework answers, I asked it to explain the concept as if I were twelve years old. It compared equilibrium to a busy shop **where** customers keep walking in and out, **so** the number of people inside stays the same even though people are constantly moving. **After that,** I asked it to quiz me with five short questions, **and** it explained each of my mistakes.",
+   "**It helped me because** it was patient **and** tailored to my level. I could ask 'why?' as many times as I wanted without feeling embarrassed. **The following week,** I got eighty-five on the chemistry quiz, my best score that year. **More importantly,** I learned that AI is most useful when you use it to deepen your understanding rather than to skip the thinking."
+  ],
+  "followUps": [
+   {
+    "q": "Will AI replace teachers in the future?",
+    "a": "**I doubt it.** **Of course,** AI can deliver information and correct exercises. **However,** teachers do much more than that — they motivate students **and** notice when someone is struggling emotionally. **So** I think AI will become an assistant **rather than** a replacement."
+   },
+   {
+    "q": "Should students be allowed to use AI for homework?",
+    "a": "**Yes, but** with clear rules. **For example,** using it to explain concepts or check grammar is fine, **whereas** letting it write whole assignments defeats the purpose of homework. **So** schools should teach students where the line is."
+   },
+   {
+    "q": "What skills will young people need most in an age of AI?",
+    "a": "**I'd say** critical thinking above all, **because** AI often sounds confident even when it's wrong. **In addition,** people need to ask good questions **and** combine ideas creatively, **which** machines still can't do as well as humans."
+   }
+  ]
+ },
+ {
+  "id": "gsat1-5",
+  "theme": "GSAT Essay Topics 1",
+  "themeZh": "學測作文主題 1",
+  "setLabel": "Set 5",
+  "title": "Describe an elderly person you admire.",
+  "cues": [
+   "who this person is",
+   "how you know him or her",
+   "what he or she does",
+   "and explain why you admire this person."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "grandma, 76 – lives 10 min from us – 'busiest person in family'"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "retired primary teacher; widowed 5 yrs ago → didn't stay home; volunteers @ community care center 3 mornings/wk"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "age 74 learned smartphone (I taught her LINE, video calls) → now runs a phone class for other seniors; spots scam msgs, warns friends"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "curious + never too old to learn; aging ≠ decline; makes me less afraid of getting old; want to be like her"
+   }
+  ],
+  "sample": [
+   "**Well,** the elderly person I admire most is my grandmother. She's seventy-six, **and** she lives about ten minutes from our apartment, **so** I see her almost every weekend. My family jokes that she's the busiest person among us.",
+   "She used to be a primary school teacher. **When** my grandfather passed away five years ago, we were worried that she'd feel lonely at home. **Instead,** she started volunteering at a community care center three mornings a week, **where** she reads newspapers aloud and leads simple exercises for older residents.",
+   "**What impressed me most happened** two years ago. She asked me to teach her how to use a smartphone. **At first** she kept pressing the wrong buttons, **but** she practiced every day **and** wrote notes in a little notebook. **Now** she actually runs a small phone class for other seniors **and** warns her friends whenever she spots a scam message on LINE.",
+   "**I admire her because** she proves that you're never too old to learn. **To me,** she shows that getting older doesn't have to mean slowing down. **Honestly, she's made me** much less afraid of aging, **and** I hope I'll be as curious as she is when I'm her age."
+  ],
+  "followUps": [
+   {
+    "q": "Should older people continue working after retirement age?",
+    "a": "**I think** it should be their choice. **For** healthy people who enjoy their jobs, part-time work keeps them active **and** gives them a sense of purpose. **However,** nobody should be forced to keep working **just because** the pension isn't enough."
+   },
+   {
+    "q": "What can young people learn from the elderly?",
+    "a": "**Quite a lot, actually.** Older people have lived through hard times, **so** they're often more patient **and** better at handling problems calmly. **On top of that,** they remember family history **and** traditions **that** young people would otherwise lose."
+   },
+   {
+    "q": "Who should be mainly responsible for caring for the elderly — families or the government?",
+    "a": "**Ideally, both.** Families provide love **and** daily companionship, **whereas** the government should provide professional care **and** financial support. **Otherwise,** one family member, usually a woman, ends up quitting her job to care for an elderly parent."
+   }
+  ]
+ },
+ {
+  "id": "gsat1-6",
+  "theme": "GSAT Essay Topics 1",
+  "themeZh": "學測作文主題 1",
+  "setLabel": "Set 6",
+  "title": "Describe a meal you enjoyed with other people.",
+  "cues": [
+   "when and where you had it",
+   "who you ate with",
+   "what you ate",
+   "and explain why you enjoyed it so much."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "class potluck lunch – last day before winter break – our classroom"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "whole class (34) + homeroom teacher; idea from class leader; desks pushed together = 1 long table"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "each brought 1 dish: dumplings, fried rice, my mom's braised pork; teacher → huge pot of hot pot; 'taste test' game, voted best dish; I tried stinky tofu for 1st time"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "not the food, the atmosphere; quiet classmates chatting, laughing; felt like family; photo still on my desk"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a potluck lunch my class had in our classroom on the last school day before winter break.",
+   "**Basically,** our class leader suggested that instead of eating the usual set lunch, everyone should bring one dish from home. **So** all thirty-four of us, **plus** our homeroom teacher, pushed our desks together to make one long table.",
+   "**The food was amazing.** Someone brought homemade dumplings, someone else brought fried rice, **and** I brought my mom's braised pork, **which** disappeared in about five minutes. Our teacher **even** carried in a huge pot of hot pot. **Then** we played a taste-test game **and** voted for the best dish. **To be honest,** I also tried stinky tofu for the first time **and**, surprisingly, I loved it.",
+   "**But what I enjoyed most wasn't really the food; it was the atmosphere.** Classmates who hardly ever talked were chatting **and** laughing together, **and** for an hour we felt like one big family. **In fact,** I still keep a photo of that long table on my desk, **because** it reminds me how much a shared meal can bring people closer."
+  ],
+  "followUps": [
+   {
+    "q": "Is it important for families to eat together?",
+    "a": "**Definitely.** Family meals are often the only time **when** everyone is in the same place without screens. **For example,** my parents find out what's going on at school **mainly** during dinner. **So** I think even three family dinners a week can make a big difference."
+   },
+   {
+    "q": "Why do many young people prefer fast food or delivery meals?",
+    "a": "**Mainly because of** convenience. Students **and** office workers are busy, **and** delivery apps bring food in minutes. **Besides,** fast food tastes good **and** is everywhere. **The problem is that** it's usually high in salt **and** fat, **so** eating it every day isn't healthy."
+   },
+   {
+    "q": "Should schools be responsible for teaching students healthy eating habits?",
+    "a": "**I believe so, at least partly.** Students eat lunch at school almost every day, **so** schools have a real influence. **For instance,** they can serve balanced meals **and** teach basic nutrition. **However,** parents play an even bigger role, **since** habits really start at home."
+   }
+  ]
+ },
+ {
+  "id": "gsat1-7",
+  "theme": "GSAT Essay Topics 1",
+  "themeZh": "學測作文主題 1",
+  "setLabel": "Set 7",
+  "title": "Describe an app or AI tool that you find useful.",
+  "cues": [
+   "what it is",
+   "how you found out about it",
+   "what you use it for",
+   "and explain why you find it useful."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "AI flashcard / vocab app – use daily – esp. before GSAT"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "cousin (uni student) recommended 1 yr ago; type/photo a word list → AI makes cards, example sentences, audio"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "10 min on MRT every morning; app 'remembers' words I forget → shows them again; last mock exam vocab section ↑ 6 points"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "turns dead time into study time; personalized; but still check sentences w/ teacher – AI not always right"
+   }
+  ],
+  "sample": [
+   "**The tool I'd like to talk about** is an AI flashcard app **that** I use almost every day to learn English vocabulary.",
+   "**I first heard about it** from my cousin, who's a university student, about a year ago. **The idea is simple:** you type in a word list or **just** take a photo of one, **and** the AI turns it into flashcards with example sentences **and** audio.",
+   "**I mainly use it** on the MRT on my way to school. **Every morning** I spend about ten minutes on it, **and** the clever part is that it **keeps track of** the words I get wrong **and** shows them to me again a few days later. **As a result,** I don't waste time on words I already know. **In fact,** my score in the vocabulary section of the last mock exam went up by six points.",
+   "**I find it useful because** it turns dead time into study time, **and** it's personalized to my weaknesses. **That said,** I still ask my teacher to check some of the example sentences, **since** the AI isn't always right. **So for me,** it's a great assistant, **but** not a replacement for real learning."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think people rely too much on apps in daily life?",
+    "a": "**In some ways, yes.** **For example,** many people can't find their way without a map app **or** remember phone numbers anymore. **On the other hand,** apps free up our memory for more important things. **So** the key is to keep some basic skills just in case."
+   },
+   {
+    "q": "Should AI-generated videos be clearly labeled?",
+    "a": "**Absolutely.** Viewers have a right to know **whether** the person speaking is real. **Otherwise,** deepfakes can easily spread false information **or** be used in scams. **I think** platforms should be required to add a clear label, **just like** advertisements have to be marked."
+   },
+   {
+    "q": "How might AI agents change the way people shop in the future?",
+    "a": "**I imagine** shopping will become much more automatic. Agents will compare prices **and** reorder things like toilet paper **before** we run out. **However,** this could also make people spend more without thinking, **so** consumers will need to set clear limits."
+   }
+  ]
+ },
+ {
+  "id": "gsat1-8",
+  "theme": "GSAT Essay Topics 1",
+  "themeZh": "學測作文主題 1",
+  "setLabel": "Set 8",
+  "title": "Describe a holiday or long weekend that you enjoyed.",
+  "cues": [
+   "when it was",
+   "where you went or stayed",
+   "what you did",
+   "and explain why you enjoyed it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Dragon Boat Festival long weekend – last June – stayed in Hualien w/ grandparents"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "train 2.5 hrs; grandparents' house near the sea; no plan, no cram school, no alarm clock"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "made zongzi w/ grandma (mine fell apart → laughed); cycled along coast; watched dragon boat race in town"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "slow pace, no phone most of the time; felt truly rested; reconnected w/ grandparents; best 'trip' w/o a tour"
+   }
+  ],
+  "sample": [
+   "**I'd like to tell you about** the Dragon Boat Festival long weekend last June, **when** my family and I stayed with my grandparents in Hualien.",
+   "**We took the train,** which took about two and a half hours. My grandparents live in an old house near the sea, **and** for once there was no plan, no cram school, **and** no alarm clock.",
+   "**On the first day,** my grandmother taught me how to wrap zongzi. **To be honest,** mine kept falling apart, **and** we couldn't stop laughing. **The next morning,** my cousin and I cycled along the coast **while** the sun was rising, **and** **in the afternoon** we watched a dragon boat race in town. The drums were so loud that I could feel them in my chest.",
+   "**I enjoyed it so much because** everything moved at a slow pace. I hardly touched my phone, **yet** I never felt bored. **More importantly,** I spent real time with my grandparents, **which** I rarely do during the school year. **So for me,** it was the best holiday I've had, **even though** it wasn't a fancy trip at all."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people prefer staying at home during holidays?",
+    "a": "**Mainly because** they're exhausted. **For** students **and** office workers, holidays may be the only chance to rest. **On top of that,** popular places are crowded **and** expensive during long weekends, **so** staying home can actually be more relaxing."
+   },
+   {
+    "q": "What are the advantages of group tours compared with traveling independently?",
+    "a": "**The biggest advantage is** convenience. **Everything** is arranged for you, **so** you don't have to worry about transport **or** language problems. **That said,** independent travel gives you much more freedom **and** a chance to explore places at your own pace."
+   },
+   {
+    "q": "Do you think people today know how to relax properly?",
+    "a": "**Not really.** **Many people** think scrolling on their phones is relaxing, **but** it often leaves them more tired. **In my opinion,** real relaxation means doing something offline, **like** taking a walk **or** cooking, **that** lets your mind slow down."
+   }
+  ]
+ },
+ {
+  "id": "gsat1-9",
+  "theme": "GSAT Essay Topics 1",
+  "themeZh": "學測作文主題 1",
+  "setLabel": "Set 9",
+  "title": "Describe a time when you helped someone.",
+  "cues": [
+   "who you helped",
+   "when and where it happened",
+   "what you did to help",
+   "and explain how you felt about helping this person."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "helped a 2nd grader learn to read – library volunteer – last summer vacation"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "Xiao-Yu, 8 y/o, shy; parents work late → came to library every afternoon; couldn't read longer sentences"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "3 x / week, 30 min; picture books → read aloud together; she hid her face at first → wk 4 read a whole page alone → clapped"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "proud + moved; small effort, big change; learned patience; maybe → teacher in future?"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a time **when** I helped a little girl learn to read. It happened last summer, **while** I was volunteering at the public library near my home.",
+   "Her name was Xiao-Yu, **and** she was about eight years old. **Because** her parents worked late, she came to the library every afternoon **and** waited there until dinner time. She was very shy, **and** **to be honest,** she struggled with anything longer than a short sentence.",
+   "**So** the librarian asked me to read with her three times a week for half an hour. **At first,** she hid her face behind the book **whenever** she made a mistake. **Gradually, though,** she became more confident, **and** **in the fourth week** she read a whole page by herself. I was so excited that I actually clapped, **and** the people around us turned to look!",
+   "**Looking back,** I felt incredibly proud **and** a little moved. **It showed me that** a small effort can make a real difference in someone's life. **On top of that,** I learned to be much more patient, **and** it **even** made me think that I might become a teacher one day."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people enjoy helping others?",
+    "a": "**I think it's mainly because** helping others makes people feel useful. **When** you see someone's problem solved because of you, you get a sense of purpose. **Besides,** helping often builds friendships, **so** people receive something back, **even if** it isn't money. **On top of that,** many people simply remember how others once helped them **and** want to pass that kindness on."
+   },
+   {
+    "q": "Should schools require students to do volunteer work?",
+    "a": "**To some extent, yes.** **Without** a requirement, many students would never try it. **However,** if it becomes just a number of hours to collect, it loses its meaning. **So** schools should **also** let students choose causes they really care about. A student who loves animals, **for instance,** will learn far more at a shelter **than** at a random desk job."
+   },
+   {
+    "q": "How has the way people help their communities changed in recent years?",
+    "a": "**One big change is that** a lot of help now happens online. People raise money through crowdfunding **or** share information during disasters. **That said,** face-to-face help, **like** visiting the elderly, is still irreplaceable, **because** it offers real human contact. **Ideally,** communities should combine both kinds of help, **because** each reaches people the other can't."
+   }
+  ]
+ },
+ {
+  "id": "gsat1-10",
+  "theme": "GSAT Essay Topics 1",
+  "themeZh": "學測作文主題 1",
+  "setLabel": "Set 10",
+  "title": "Describe a time when you saw something interesting on social media.",
+  "cues": [
+   "what it was",
+   "when and where you saw it",
+   "what it was about",
+   "and explain why you found it interesting."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "short video – old man in Tainan, 80 y/o, still makes hand-pulled noodles – saw it last month on the bus"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "1-min clip, shared in class group; quiet shop, no sign; 50 yrs same recipe; grandson filmed it"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "video went viral → 2M views → long queues; weekend trip w/ family → waited 1 hr → tasted it; met the grandson"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "social media → can save small businesses; real-life action > just liking; a bit worried: too crowded for the old man?"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** a short video I came across on social media last month **while** I was on the bus home from school.",
+   "It was a one-minute clip about an eighty-year-old man in Tainan **who** still makes hand-pulled noodles every morning. His tiny shop doesn't even have a sign, **and** he has used the same recipe for fifty years. **Apparently,** his grandson, **who** is a university student, filmed it **because** business had become really slow.",
+   "**What happened next** was amazing. The video went viral **and** got around two million views in a week. **A few weeks later,** my family **and** I happened to be in Tainan, **so** we decided to find the shop. We queued for almost an hour, **but** the noodles were absolutely worth it, **and** we even chatted with the grandson.",
+   "**I found it interesting because** it showed me how powerful social media can be. **Instead of** just making people compare themselves, it helped save a small family business. **That said,** I was a little worried that the crowds might be too much for the old man, **so** I hope people are visiting politely. **All in all,** it's one of the few videos I've actually remembered."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some videos go viral while others don't?",
+    "a": "**Usually,** viral videos trigger a strong emotion, **whether** it's laughter, surprise **or** sympathy. They're **also** short **and** easy to share. **On top of that,** timing matters a lot: a video that matches what people are talking about that week spreads much faster **than** one posted at a random moment."
+   },
+   {
+    "q": "Do you think social media has made people more or less sociable?",
+    "a": "**It's a mixed picture.** **On the one hand,** it helps people find friends with similar interests **and** stay in touch over long distances. **On the other hand,** some people spend so much time online that they forget to talk to the people sitting right next to them, **which** is quite ironic."
+   },
+   {
+    "q": "Should there be age limits for using social media?",
+    "a": "**I think some limits make sense.** Young children can't always tell what's real **or** dangerous online. **However,** a strict ban is hard to enforce **and** may push kids to lie about their age. **So** education about safe use, **together with** parental settings, is probably more effective **than** banning it completely."
+   }
+  ]
+ },
+ {
+  "id": "gsat2-1",
+  "theme": "GSAT Essay Topics 2",
+  "themeZh": "學測作文主題 2",
+  "setLabel": "Set 1",
+  "title": "Describe a goal you would like to achieve after you finish school.",
+  "cues": [
+   "what the goal is",
+   "when you hope to achieve it",
+   "how you plan to achieve it",
+   "and explain why this goal is important to you."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "goal: climb Jade Mountain (3,952 m, highest in Taiwan) – summer after graduation – w/ dad"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "idea from dad's old photo (age 20, on summit); permit needed → apply 2 months ahead; 2-day hike, stay at Paiyun Lodge"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "plan: jog 3 x / week from now; weekend hikes (Hehuan, Xueshan trail?); buy boots, practice packing; watch for altitude sickness"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "symbol: end of school → new start; test perseverance; time w/ dad before university; same photo on summit 30 yrs later"
+   }
+  ],
+  "sample": [
+   "**One goal I'd really like to achieve** after I graduate is climbing Jade Mountain, **which** is the highest peak in Taiwan, **and** I'm hoping to do it with my father next summer.",
+   "**The idea actually came from** an old photo in our living room. In it, my dad is twenty **and** standing on the summit, looking exhausted **but** proud. **Because** it's a protected area, we'll need to apply for a permit about two months in advance, **and** the hike usually takes two days, with a night at a mountain lodge.",
+   "**To prepare,** I've started jogging three times a week, **and** I'm planning some weekend hikes on easier mountains first. **I also need to** buy proper hiking boots **and** learn how to pack light. **Most importantly,** we'll have to watch out for altitude sickness, **so** we won't rush.",
+   "**The reason this matters to me is that** it marks the end of school **and** the start of a new chapter. **It's also** a test of my perseverance. **On top of that,** I'll be leaving for university soon, **so** this is a special chance to spend time with my dad. I'd love to take the same photo he did, thirty years later."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people find it hard to achieve their goals?",
+    "a": "**Often, it's because** their goals are too vague **or** too big. **If** someone just says, \"I want to be fit,\" they don't know where to start. **Breaking** a goal **into** small steps **and** tracking progress makes it much easier, **because** each small success keeps you motivated."
+   },
+   {
+    "q": "Is it important for young people to set long-term goals?",
+    "a": "**Yes, but they should stay flexible.** Long-term goals give young people direction **and** help them make better daily choices. **However,** their interests may change a lot in their twenties, **so** they shouldn't feel like failures **if** they adjust their plans along the way."
+   },
+   {
+    "q": "How do traditions that mark becoming an adult differ between cultures?",
+    "a": "**They vary a lot.** **In** Japan, for example, there's a Coming-of-Age Day with formal ceremonies, **while** in Taiwan some temples hold a ceremony for sixteen-year-olds. **In many** Western countries, **though,** the milestones are more practical, **like** getting a driver's license **or** leaving home for university."
+   }
+  ]
+ },
+ {
+  "id": "gsat2-2",
+  "theme": "GSAT Essay Topics 2",
+  "themeZh": "學測作文主題 2",
+  "setLabel": "Set 2",
+  "title": "Describe a festival or public event in your city that you attended.",
+  "cues": [
+   "what the event was",
+   "when and where it took place",
+   "what you did there",
+   "and explain how you felt about it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Taiwan Lantern Festival – Feb, 2 yrs ago – held in my hometown → huge deal"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "riverside park; main lantern = 20 m dragon, music + light show every 30 min; 100s of smaller lanterns by schools"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "went w/ classmates after school; found our class's lantern (paper turtle!); crowd → lost each other → met at food stall"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "proud of hometown; city looked brand new; tourists everywhere → shops busy; downside: trash + traffic → but worth it"
+   }
+  ],
+  "sample": [
+   "**I'm going to talk about** the Lantern Festival, **which** was held in my hometown two years ago, **and** it was honestly the biggest event our city had ever hosted.",
+   "**It took place** in a riverside park in February, right after Lunar New Year. **The highlight was** a twenty-meter dragon lantern **that** came to life every thirty minutes with music **and** lights. **Around it,** there were hundreds of smaller lanterns, many of them made by local schools.",
+   "I went with a group of classmates after school, **and** **first of all,** we went looking for our own class's lantern, a slightly clumsy paper turtle. **Because** the park was so crowded, we lost each other twice, **so** **in the end** we agreed to meet at a grilled-squid stall, **which** turned out to be a delicious plan.",
+   "**What I remember most is** feeling proud of my city. **For once,** tourists from all over Taiwan were taking photos of streets I walk down every day, **and** the local shops were packed. **Admittedly,** there was a lot of trash **and** the traffic was terrible, **but overall,** it was definitely worth it."
+  ],
+  "followUps": [
+   {
+    "q": "Why do cities spend so much money on festivals and events?",
+    "a": "**Mainly to** attract tourists **and** improve their image. A successful festival brings money to hotels, restaurants **and** shops, **and** the photos shared online work as free advertising. **Beyond the economy,** events **also** make residents feel proud of where they live, **which** is hard to measure **but** important."
+   },
+   {
+    "q": "What problems can large public events cause for local residents?",
+    "a": "**The most obvious ones are** noise, traffic **and** garbage. People living near the venue may not be able to park **or** sleep properly. **What's more,** prices at nearby restaurants sometimes rise during the event. **That's why** organizers should talk with residents **and** offer solutions **like** shuttle buses."
+   },
+   {
+    "q": "Are traditional festivals still important to young people today?",
+    "a": "**I'd say yes, though in a different way.** Young people may not know every custom, **but** they still enjoy festivals as chances to meet family **and** friends. **Interestingly,** social media has **actually** made some traditions more popular, **because** people love sharing photos of lanterns, zongzi **or** mooncakes."
+   }
+  ]
+ },
+ {
+  "id": "gsat2-3",
+  "theme": "GSAT Essay Topics 2",
+  "themeZh": "學測作文主題 2",
+  "setLabel": "Set 3",
+  "title": "Describe a restaurant or café you visited because of online reviews.",
+  "cues": [
+   "where it was",
+   "what the reviews said about it",
+   "what happened when you went there",
+   "and explain whether the reviews were accurate."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "ramen shop – Taichung – last winter → 4.7 stars, 3,000+ reviews on Google Maps"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "reviews: rich pork broth, handmade noodles, BUT 1-hr queue; small, 12 seats, open kitchen"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "went w/ 2 friends, rainy Sat; queued 50 min → tired + hungry; broth = amazing; egg perfect; noodles a bit salty"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "reviews mostly accurate – food + queue = accurate; missed: tiny seats, rushed → lesson: read recent + negative reviews too"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a ramen shop in Taichung **that** I visited last winter. **To be honest,** I only went there **because** it had a rating of 4.7 stars **and** more than three thousand reviews on Google Maps.",
+   "**Most of the reviews said** the pork broth was incredibly rich **and** the noodles were made by hand every morning. **However,** almost everyone **also** warned that you had to queue for about an hour, **since** the shop has only twelve seats around an open kitchen.",
+   "I went there with two friends on a rainy Saturday, **and sure enough,** we waited for fifty minutes in the cold. **By the time** we sat down, we were starving **and** a bit grumpy. **But then** the ramen arrived, **and honestly,** the broth was amazing **and** the soft-boiled egg was perfect, **although** the noodles were slightly too salty for me.",
+   "**Looking back,** I'd say the reviews were **mostly** accurate – the food **and** the queue were exactly as described. **What they didn't mention was** how rushed we felt, **because** the staff wanted us to leave quickly. **So the lesson I learned is** to read recent **and** negative reviews too, not just the star rating."
+  ],
+  "followUps": [
+   {
+    "q": "Why do so many people trust reviews written by strangers?",
+    "a": "**Mainly because** there are so many of them. **When** thousands of people say the same thing, it feels safer than one friend's opinion. **On top of that,** reviews often include photos, **so** people feel they can see the truth for themselves, **even though** photos can be edited."
+   },
+   {
+    "q": "Should businesses be allowed to offer gifts to customers who write reviews?",
+    "a": "**I don't think so.** **Once** a customer receives a free drink, the review is no longer independent. **As a result,** the rating becomes a kind of advertisement. **If** shops want honest feedback, they should **simply** ask for it **and** accept both praise **and** criticism."
+   },
+   {
+    "q": "How has the internet changed the way people choose films and restaurants?",
+    "a": "**In the past,** people mostly relied on newspapers **or** word of mouth. **Nowadays,** we can check ratings in seconds **before** we leave home. **The upside is** convenience, **but the downside is that** we take fewer risks, **so** small new places find it harder to attract customers."
+   }
+  ]
+ },
+ {
+  "id": "gsat2-4",
+  "theme": "GSAT Essay Topics 2",
+  "themeZh": "學測作文主題 2",
+  "setLabel": "Set 4",
+  "title": "Describe a family tradition during a festival that you enjoy.",
+  "cues": [
+   "what the tradition is",
+   "when and where your family does it",
+   "who takes part in it",
+   "and explain why it is important to you."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Lunar NY Eve → reunion dinner at grandparents' + firecrackers at midnight"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "countryside, Changhua; 20+ relatives; hot pot, fish (年年有餘), red envelopes; open field behind house"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "grandpa lights string; kids cover ears, scream + laugh; last yr: my 1st time lighting it → hands shaking, cousins cheering"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "only time all 3 generations together; feels like a reset; we follow safety rules + clean up → want to keep it for my kids"
+   }
+  ],
+  "sample": [
+   "**The tradition I'd like to describe is** our Lunar New Year's Eve celebration, **which** always ends with firecrackers at midnight. **For my family,** it's the most important night of the year.",
+   "**Every year** we gather at my grandparents' house in the countryside in Changhua – usually more than twenty relatives. **First,** we have a huge reunion dinner with hot pot **and** a whole fish, **because** fish symbolizes having more than enough in the coming year. **After that,** the adults hand out red envelopes to the kids.",
+   "**Then, just before midnight,** we all walk to the open field behind the house. **Traditionally,** my grandfather lights a long string of firecrackers **while** the children cover their ears, screaming **and** laughing at the same time. **Last year, though,** he let me light it for the first time. **To be honest,** my hands were shaking, **but** my cousins were cheering, **and** it felt like a kind of graduation.",
+   "**The reason it matters to me is that** it's the only time all three generations are in one place. **Somehow,** the noise feels like pressing a reset button on the year. **Of course,** we keep a bucket of water nearby **and** clean up the next morning, **so** I really hope we can keep this tradition going for many years."
+  ],
+  "followUps": [
+   {
+    "q": "Why are traditional festivals important for a society?",
+    "a": "**I think** they give people a shared identity. **When** everyone eats the same food **or** follows the same customs on the same day, it reminds us that we belong to one community. **Besides,** festivals pass stories **and** values from older generations to younger ones **in a way that** textbooks cannot."
+   },
+   {
+    "q": "Should governments ban fireworks and firecrackers for safety reasons?",
+    "a": "**Not completely, in my view.** A total ban would **probably** just push people to use them secretly, **which** is even more dangerous. **A better idea would be** to set clear rules, **such as** fixed areas **and** times, **and** to fine people who break them. **That way,** safety **and** tradition can coexist."
+   },
+   {
+    "q": "How are young people's attitudes to traditional customs changing?",
+    "a": "**On the whole,** young people are more selective. They keep the parts they enjoy, **like** family dinners **and** red envelopes, **but** they question customs that seem wasteful **or** harmful to the environment. **Interestingly,** many replace old practices with new versions, **for example** electronic firecrackers **or** digital red envelopes."
+   }
+  ]
+ },
+ {
+  "id": "gsat2-5",
+  "theme": "GSAT Essay Topics 2",
+  "themeZh": "學測作文主題 2",
+  "setLabel": "Set 5",
+  "title": "Describe a place where you like to study or read.",
+  "cues": [
+   "where it is",
+   "what it looks like",
+   "how often you go there and what you do there",
+   "and explain why you like studying there."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "small café, 5 min from school → my 'second classroom' since Gr 10"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "wooden tables, big window, plants; soft jazz; owner = retired teacher → students welcome, no time limit on weekdays"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "2–3×/week after school; before midterm: 3 history chapters in 1 afternoon; phone in bag; 1 cup of tea"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "home = bed + phone → lazy; here = others working → motivated; noise = just right; cost → budget: 1 drink"
+   }
+  ],
+  "sample": [
+   "**The place I'd like to talk about is** a small café about five minutes' walk from my school. **Since** tenth grade, it has become a kind of second classroom for me.",
+   "**It's not a fancy place at all.** There are a few wooden tables, a big window facing the street **and** lots of plants. **In the background,** there's always soft jazz playing. **What's special is that** the owner is a retired teacher, **so** he welcomes students **and** doesn't set a time limit on weekdays.",
+   "I usually go there two or three times a week after school. **For example,** before my midterm exams last semester, I put my phone in my bag, ordered one cup of tea **and** reviewed three whole chapters of history in a single afternoon – **which** is more than I normally manage at home in two days.",
+   "**The main reason I like it is that** at home I get lazy; my bed **and** my phone are always calling me. **In the café, on the other hand,** everyone around me is working, **so** I feel motivated. **On top of that,** the noise level is just right. **The only downside is** the cost, **but** I limit myself to one drink per visit."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think libraries are still important now that information is online?",
+    "a": "**Definitely.** **Apart from** books, libraries offer something the internet can't: a free, quiet space where anyone can study. **This matters a lot** for students who share a small apartment with their family. **Many libraries also** run workshops **and** reading clubs, **so** they're community centers as well."
+   },
+   {
+    "q": "Is it better for students to study alone or in groups?",
+    "a": "**It depends on the task.** **For** memorizing vocabulary **or** reviewing notes, studying alone is more efficient, **because** there are no distractions. **However,** for solving difficult problems **or** preparing presentations, groups are better, **since** classmates can explain things to each other **and** share ideas."
+   },
+   {
+    "q": "How might study spaces change in the future?",
+    "a": "**I imagine** they'll become more flexible. **Instead of** rows of desks, there may be quiet booths for individual work **and** open areas for group projects. **What's more,** with online classes **and** AI tutors, students might study anywhere, **so** schools could focus more on discussion **and** teamwork."
+   }
+  ]
+ },
+ {
+  "id": "gsat2-6",
+  "theme": "GSAT Essay Topics 2",
+  "themeZh": "學測作文主題 2",
+  "setLabel": "Set 6",
+  "title": "Describe a video or online channel that taught you something useful.",
+  "cues": [
+   "what the video or channel is about",
+   "how you found it",
+   "what you learned from it",
+   "and explain why it was useful to you."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "cooking channel – young chef → 15-min home meals; found it Gr 11 when parents worked late"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "simple, cheap ingredients; clear steps, subtitles; no fancy tools; tips: knife skills, timing, leftovers"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "1st try: tomato egg + fried rice → burned rice; 2nd try = success; now cook dinner 2×/week for little sister"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "saves money vs. takeout; healthier; confidence + independence → ready for uni life; shows good videos = real skills"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** a cooking channel run by a young chef **who** teaches people how to make healthy meals at home in about fifteen minutes.",
+   "**I came across it** in eleventh grade, **when** my parents often worked late **and** I was tired of eating takeout. **What I like about it is that** the recipes use cheap, simple ingredients, **and** every step is explained clearly with subtitles. **On top of that,** he shares practical tips, **like** how to hold a knife safely **and** how to use leftovers.",
+   "**The first time** I tried one of his recipes – tomato with scrambled eggs **and** fried rice – I **actually** burned the rice. **But** I watched the video again, noticed that my heat was too high, **and** the second attempt was a success. **These days,** I cook dinner for my little sister about twice a week.",
+   "**It's been useful in several ways.** **First,** it saves my family money. **Second,** we eat more vegetables **than** we used to. **But most importantly,** it has given me confidence **and** independence, **which** I'll need when I move away for university. **It also shows me that** online videos can teach real-life skills, not just entertain us."
+  ],
+  "followUps": [
+   {
+    "q": "Why do so many young people want to become YouTubers?",
+    "a": "**I think** it looks like a dream job: you're your own boss, you can be creative **and** you might become famous. **Also,** young people see successful creators every day, **so** the career feels close **and** achievable. **What they often don't see is** the long hours **and** the pressure behind each video."
+   },
+   {
+    "q": "Can online videos replace teachers in the future?",
+    "a": "**Only partly, in my view.** Videos are great for explaining facts **and** skills, **because** you can pause **and** replay them. **However,** teachers do much more: they notice when a student is confused, give feedback **and** motivate us. **So** I think videos will support teachers rather than replace them."
+   },
+   {
+    "q": "Should social media platforms do more to control harmful content?",
+    "a": "**Yes, definitely.** Platforms make huge profits from their users, **so** they have a responsibility to protect them, **especially** children. **For instance,** they could hire more human reviewers **and** label misleading videos. **At the same time,** the rules need to be clear, **so that** honest creators aren't punished by mistake."
+   }
+  ]
+ },
+ {
+  "id": "gsat2-7",
+  "theme": "GSAT Essay Topics 2",
+  "themeZh": "學測作文主題 2",
+  "setLabel": "Set 7",
+  "title": "Describe a school trip you went on.",
+  "cues": [
+   "where you went",
+   "who you went with",
+   "what you did there",
+   "and explain how you felt about the trip."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Gr 10 trip → National Museum of Natural Science, Taichung; whole class + 2 teachers; 2-hr bus ride"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "huge dinosaur skeletons; hands-on science area; group worksheet: find 5 fossils; lunch in park outside"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "my group got lost in the space hall → missed meeting time; teacher worried → we apologised; later laughed about it"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "excited + a bit embarrassed; learned more than in class; got closer to groupmates; lesson = check time + plan route"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a school trip I went on in tenth grade, **when** my whole class visited the National Museum of Natural Science in Taichung, **along with** two of our teachers.",
+   "**The first thing that impressed me was** the dinosaur hall, **where** huge skeletons stood right above our heads. **After that,** we explored a hands-on science area, **and** each group had a worksheet asking us to find five different fossils. **At lunchtime,** we sat on the grass in the park outside **and** shared snacks.",
+   "**The most memorable part, though,** was a small disaster. My group was so absorbed in the space exhibition **that** we completely lost track of time **and** missed the meeting point by twenty minutes. Our teacher was really worried, **so** we apologised again and again. **Looking back,** it's a funny story **that** we still laugh about.",
+   "**Overall,** I felt excited **and** a little embarrassed. **What I appreciate most is that** I learned far more in one day **than** I usually do in a week of lessons, **and** I became much closer to my groupmates. **I also learned** to keep an eye on the time!"
+  ],
+  "followUps": [
+   {
+    "q": "Do you think school trips are a waste of study time?",
+    "a": "**Not at all, in my view.** **Although** students miss a day of lessons, they gain real-life experience **that** textbooks can't offer. **For instance,** seeing a fossil in person makes a biology chapter much more memorable. **As long as** the trip has a clear purpose, it's time well spent."
+   },
+   {
+    "q": "Should museums be free for students?",
+    "a": "**I'd say yes.** Free entry encourages young people to visit more often, **especially** those from low-income families. **In the long run,** it creates a more educated public. **On the other hand,** museums need money to survive, **so** the government should cover the cost rather than the museums themselves."
+   },
+   {
+    "q": "How has technology changed the way people visit museums?",
+    "a": "**Quite a lot, actually.** **Nowadays,** many museums offer audio-guide apps **and** interactive screens, **so** visitors can learn at their own pace. **Some** even have virtual tours online. **However,** I believe nothing can fully replace the feeling of standing in front of a real object."
+   }
+  ]
+ },
+ {
+  "id": "gsat2-8",
+  "theme": "GSAT Essay Topics 2",
+  "themeZh": "學測作文主題 2",
+  "setLabel": "Set 8",
+  "title": "Describe an achievement you are proud of.",
+  "cues": [
+   "what you achieved",
+   "when and where it happened",
+   "how you achieved it",
+   "and explain why you are proud of it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "passed GEPT High-Intermediate (中高級) → Gr 11; 1st try; school's English club helped"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "speaking = weakest part; plan: 3 months, 20 min/day; recorded myself; news podcasts on bus"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "mock test → froze, 2 mins silence; teacher: “talk to the mirror”; practised daily → real test calm"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "proud = effort, not luck; beat fear of speaking; now volunteer guide for exchange students; confidence for uni interviews"
+   }
+  ],
+  "sample": [
+   "**The achievement I'm proudest of** is passing the GEPT High-Intermediate test in eleventh grade, **and** I did it on my very first attempt.",
+   "**To be honest,** speaking was always my weakest skill, **so** I made a three-month plan. I practised for twenty minutes every day, recorded my answers on my phone **and** listened to English news podcasts on the bus to school. **On top of that,** I joined our school's English club, **where** I could chat with other students.",
+   "**The turning point came** during a mock test. **As soon as** the examiner asked me a question, my mind went blank **and** I stayed silent for nearly two minutes. **Afterwards,** my teacher suggested **that** I talk to the mirror every night. It sounded silly, **but** it worked – **by the time** I took the real test, I felt surprisingly calm.",
+   "**I'm proud of it** **not because** of the certificate itself, **but because** it was the result of hard work rather than luck. **What's more,** I overcame my fear of speaking. **These days,** I even volunteer as a guide for exchange students, **which** I could never have imagined two years ago."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people give up on their goals easily?",
+    "a": "**I think** many people expect quick results. **When** progress is slow, they feel disappointed **and** lose motivation. **Another reason is that** their goals are too big **or** too vague. **If** they broke them into small, clear steps, they would see progress **and** be more likely to keep going."
+   },
+   {
+    "q": "Should schools give prizes to students who achieve good results?",
+    "a": "**Yes, but in moderation.** Prizes can motivate students **and** recognise their effort. **However,** if schools only reward top scores, weaker students may feel ignored. **So** I'd suggest rewarding improvement as well, **for example,** a prize for the student who has made the most progress."
+   },
+   {
+    "q": "Is personal achievement more important than teamwork?",
+    "a": "**Not necessarily, in my view.** **In most jobs,** success depends on people working together, **so** teamwork is essential. **That said,** each team member still needs strong individual skills. **I'd say** the two go hand in hand: personal growth makes a team stronger, **and** a good team helps individuals grow."
+   }
+  ]
+ },
+ {
+  "id": "gsat2-9",
+  "theme": "GSAT Essay Topics 2",
+  "themeZh": "學測作文主題 2",
+  "setLabel": "Set 9",
+  "title": "Describe an activity you enjoy doing with your family.",
+  "cues": [
+   "what the activity is",
+   "how often you do it",
+   "who usually takes part",
+   "and explain why you enjoy doing it with your family."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Sunday hot-pot night → since I was small; whole family + grandma; brother joins by video call"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "everyone brings 1 ingredient; Dad = soup base; rule: phones in basket; board game after dinner"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "last winter power cut → candles, cold dumplings, Grandma told stories of her childhood → best night ever"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "relaxing after busy week; only time all together; learn family history; keeps us close despite screens"
+   }
+  ],
+  "sample": [
+   "**One activity I really enjoy doing with my family** is our Sunday hot-pot night, **which** we've had **ever since** I was small. My parents, my grandmother **and** I sit around the table, **and** my older brother, **who** studies in another city, usually joins us by video call.",
+   "**The way it works is simple.** Everyone brings one ingredient, **while** my dad is in charge of the soup base. **There's also one important rule:** all phones go into a basket by the door. **After dinner,** we often play a board game **or** just chat.",
+   "**One night I'll never forget** was last winter, **when** there was a power cut in our neighbourhood. **Instead of** cancelling, we lit some candles **and** ate dumplings that were only half cooked. **Then** my grandmother told us stories about her childhood in the countryside, **and** we stayed up laughing until midnight.",
+   "**The main reason I enjoy it is that** it's the only time in the week **when** we're all together. **Besides,** I've learned a lot about my family's history. **In a world where** everyone is busy with their screens, **this little tradition keeps us close.**"
+  ],
+  "followUps": [
+   {
+    "q": "Do families spend less time together than in the past?",
+    "a": "**In many ways, yes.** Parents work longer hours **and** children have more after-school classes, **so** shared time is limited. **On top of that,** each person has a personal device. **However,** technology also lets families stay in touch during the day, **so** the type of contact has changed rather than disappeared."
+   },
+   {
+    "q": "Should parents limit their children's screen time?",
+    "a": "**I believe they should, especially for young children.** Too much screen time can affect sleep **and** concentration. **That said,** strict bans often lead to arguments. **A better approach** is to agree on rules together **and** for parents to set a good example by putting their own phones away."
+   },
+   {
+    "q": "How can technology help older people stay connected with their families?",
+    "a": "**There are lots of ways.** Video calls let grandparents see their grandchildren grow up, **even if** they live far away. **Also,** group chats make it easy to share photos **and** news. **The key is** to teach older people how to use these tools patiently, **because** many of them are eager to learn."
+   }
+  ]
+ },
+ {
+  "id": "gsat2-10",
+  "theme": "GSAT Essay Topics 2",
+  "themeZh": "學測作文主題 2",
+  "setLabel": "Set 10",
+  "title": "Describe a time when you had to find information for a school project.",
+  "cues": [
+   "what the project was about",
+   "where you looked for the information",
+   "what difficulties you had",
+   "and explain how you felt about the result."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Gr 11 geography project → plastic pollution on Taiwan's beaches; group of 4; 2 weeks"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "started w/ search engine → too many results; city library → books + gov't reports; AI chatbot → summary of long report"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "chatbot gave a statistic → couldn't find source → checked gov't website → number was wrong!; changed slide night before"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "proud: teacher praised our sources; lesson = always verify; mix of methods works best"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** a geography project I did in eleventh grade. My group of four had two weeks to present on plastic pollution along Taiwan's beaches.",
+   "**At first,** we simply typed keywords into a search engine, **but** there were so many results **that** we didn't know which ones to trust. **So** we went to the city library, **where** a librarian helped us find several books **and** government reports. **To save time,** we also asked an AI chatbot to summarise one of the longer reports.",
+   "**The biggest problem came** the night before the presentation. One of the statistics from the chatbot looked surprisingly high, **so** I tried to find where it came from. **After checking** the government's official website, I realised the number was completely wrong! **In the end,** we had to redo two slides at midnight.",
+   "**Even so,** I felt really proud of the result. Our teacher praised us for using reliable sources, **and** we got the highest mark in the class. **The main lesson I learned is that** no single tool is perfect, **so** it's always worth checking information **before** you share it."
+  ],
+  "followUps": [
+   {
+    "q": "Are libraries still important in the digital age?",
+    "a": "**Absolutely, in my opinion.** Libraries offer books **and** databases **that** aren't freely available online, **as well as** quiet places to study. **Moreover,** librarians can teach people how to judge whether information is reliable. **In fact,** many libraries have become community centres with workshops **and** activities for all ages."
+   },
+   {
+    "q": "How can people tell whether information online is true?",
+    "a": "**The first step is** to check who wrote it **and** when it was published. **Then** people should compare it with at least one other trustworthy source, **such as** a government website **or** a well-known newspaper. **Also,** if a headline seems shocking, that's a good reason to be extra careful."
+   },
+   {
+    "q": "Will AI chatbots replace search engines in the future?",
+    "a": "**Partly, I think.** Chatbots are more convenient **because** they give direct answers instead of a list of links. **However,** they sometimes make mistakes, **so** people will still need search engines to check original sources. **Most likely,** the two will merge into one tool."
+   }
+  ]
+ },
+ {
+  "id": "gsat3-1",
+  "theme": "GSAT Essay Topics 3",
+  "themeZh": "學測作文主題 3",
+  "setLabel": "Set 1",
+  "title": "Describe a teacher who has had a great influence on you.",
+  "cues": [
+   "who this teacher is",
+   "what subject he or she taught you",
+   "what this teacher did that was special",
+   "and explain why this teacher influenced you so much."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Ms. Lin → Eng teacher, Gr 10; calm, funny, always smiling"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "no long lectures → debates, role-plays, short videos; knew every student's name in 1 wk; wrote notes on our essays"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "Eng speech contest → v. nervous, wanted to quit; she stayed after school 3×, practised w/ me; 'mistakes = proof you're trying'"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "got 2nd place!; now not afraid to speak up; want to be like her → patient, believe in others; AI can't do this"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** Ms. Lin, **who** taught me English in my first year of senior high school. She was calm **and** funny, **and** she seemed to smile all the time, **even when** we were noisy.",
+   "**What made her special was** the way she taught. **Instead of** giving long lectures, she organised debates, role-plays **and** short video discussions. **Within a week,** she knew every student's name, **and** she always wrote personal comments on our essays, **so** we felt that someone was really reading our work.",
+   "**The moment I remember most** was before an English speech contest. I was so nervous **that** I wanted to quit. **However,** Ms. Lin stayed after school three times to practise with me. **She kept telling me that** mistakes were simply proof that I was trying. **In the end,** I won second place, **which** I could never have imagined.",
+   "**Looking back,** she changed the way I see myself. **Now** I'm not afraid to speak up in class, **and** I'd love to become as patient **and** encouraging as she was. **To be honest,** I don't think any AI program could ever replace a teacher like her, **because** she believed in me **before** I believed in myself."
+  ],
+  "followUps": [
+   {
+    "q": "What qualities make a good teacher?",
+    "a": "**In my view,** patience is the most important quality, **because** students learn at different speeds. **Besides that,** a good teacher should be able to explain difficult ideas in simple ways **and** make lessons interesting. **Above all,** they should care about students as people, **not just** as test scores."
+   },
+   {
+    "q": "Could AI replace teachers in the future?",
+    "a": "**Partly, perhaps.** AI can already mark homework **and** explain grammar rules very quickly. **However,** teaching involves much more than giving information. Teachers notice when a student is upset **and** know how to motivate a class. **So** I think AI will become a powerful assistant **rather than** a replacement."
+   },
+   {
+    "q": "Is it better for students to learn independently or with a teacher's guidance?",
+    "a": "**It depends on** the student's age **and** self-discipline. Younger students usually need clear guidance **and** regular feedback. **On the other hand,** older students benefit from choosing their own projects, **as** it teaches them time management. **Ideally,** schools should move gradually from guided learning to independent learning."
+   }
+  ]
+ },
+ {
+  "id": "gsat3-2",
+  "theme": "GSAT Essay Topics 3",
+  "themeZh": "學測作文主題 3",
+  "setLabel": "Set 2",
+  "title": "Describe a time when you worked in a team to complete a task.",
+  "cues": [
+   "what the task was",
+   "who was in your team",
+   "what role you played",
+   "and explain how you felt about working in this team."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Gr 11 → school charity fair; 5 classmates; run a stall selling handmade bookmarks"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "roles: me = budget + prices; Amy = design; Ken = posters; others = sales; 3 wks prep"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "argued about price (NT$30 vs 50) → vote → NT$40; day of fair: rain → moved stall indoors; sold out in 2 hrs; NT$6,000 → animal shelter"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "stressful but fun; learned to compromise + plan B; prefer teams w/ clear roles"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** a project I did in eleventh grade, **when** my class took part in a school charity fair. Five classmates **and** I decided to run a stall selling handmade bookmarks.",
+   "**We spent about three weeks** preparing. **Each of us had a clear role:** I was in charge of the budget **and** the prices, Amy designed the bookmarks, Ken made the posters, **and** the others handled the sales. **Having clear roles** made our meetings much shorter.",
+   "**Things didn't always go smoothly, though.** **At one point,** we argued for an hour about whether to charge thirty or fifty dollars, **so in the end** we voted **and** agreed on forty. **Then,** on the day of the fair, it suddenly started raining, **and** we had to move everything indoors. **Surprisingly,** we sold out in just two hours **and** raised six thousand dollars for a local animal shelter.",
+   "**Overall, I felt** both stressed **and** proud. **The experience taught me that** compromise is part of teamwork **and** that it's always smart to have a plan B. **Since then,** I've enjoyed working in teams, **as long as** everyone knows exactly what they're responsible for."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people prefer to work alone?",
+    "a": "**I think** it's mainly about control **and** efficiency. People who work alone can make decisions quickly **without** waiting for others' opinions. **Also,** some people are introverted **and** feel tired after long discussions. **Finally,** they know that the result, **whether** good or bad, truly reflects their own effort."
+   },
+   {
+    "q": "What makes a good team leader?",
+    "a": "**In my opinion,** a good leader is a good listener. They should understand each member's strengths **and** give them suitable tasks. **Besides,** they need to set clear deadlines **and** deal with conflicts fairly. **Most importantly,** a good leader takes responsibility when things go wrong **instead of** blaming others."
+   },
+   {
+    "q": "Should schools give students more group projects?",
+    "a": "**Yes, but** with better design. Group projects prepare students for modern workplaces, **where** almost everything is done in teams. **However,** teachers should assess each member's contribution individually, **for example** through peer evaluations, **so that** hard-working students are not punished by free riders."
+   }
+  ]
+ },
+ {
+  "id": "gsat3-3",
+  "theme": "GSAT Essay Topics 3",
+  "themeZh": "學測作文主題 3",
+  "setLabel": "Set 3",
+  "title": "Describe a piece of technology that you use for studying.",
+  "cues": [
+   "what it is",
+   "when you started using it",
+   "how you use it for studying",
+   "and explain whether it has helped you study better."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "tablet + stylus; birthday gift from parents, Gr 10"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "note app → folders per subject; annotate PDF handouts; colours: red = definitions, blue = examples; flashcard app for vocab"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "midterm week → messages + games → wasted 2 hrs; scores dropped → turned on focus mode; now phone in drawer"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "yes, more organised + lighter bag; BUT tool ≠ discipline; still handwrite formulas to remember"
+   }
+  ],
+  "sample": [
+   "**The piece of technology I'd like to talk about is** my tablet, **which** my parents gave me as a birthday present when I started senior high school. It comes with a stylus, **so** I can write on it just like paper.",
+   "**I use it mainly for** taking and organising notes. **For each subject,** I have a separate folder, **and** I write directly on the PDF handouts my teachers share. **I also use different colours,** red for definitions **and** blue for examples, **which** makes reviewing much quicker. **On top of that,** I use a flashcard app to memorise English vocabulary on the bus.",
+   "**To be honest, it hasn't always helped.** During my first midterm week, I kept checking messages **and** playing games, **and** I wasted about two hours a night. **As a result,** my scores dropped. **After that,** I turned on focus mode **and** started keeping my phone in a drawer while I study.",
+   "**So overall, yes,** it has made me more organised, **and** my school bag is much lighter now. **However, I've learned that** a tool can't give you discipline. **In fact,** I still write formulas by hand, **because** that's the only way I can really remember them."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think students today rely too much on technology?",
+    "a": "**To some extent, yes.** Many students take photos of slides **instead of** listening, **or** use AI to finish homework **without** thinking. **That said,** technology also gives them access to excellent learning materials. **So** the problem isn't technology itself **but** how people use it."
+   },
+   {
+    "q": "Is handwriting still important in the digital age?",
+    "a": "**I believe so.** Research suggests that writing by hand helps people remember information, **because** it forces them to summarise **rather than** copy everything. **Moreover,** we still need handwriting in many exams **and** for quick notes. **Even so,** typing is more practical for long documents."
+   },
+   {
+    "q": "How might classrooms change in the future?",
+    "a": "**I imagine** classrooms will become more flexible. Students might use virtual reality to visit historical sites **or** look inside the human body. **Also,** AI could give each student personalised exercises. **However,** I hope face-to-face discussion will remain, **since** it builds communication skills **that** machines can't teach."
+   }
+  ]
+ },
+ {
+  "id": "gsat3-4",
+  "theme": "GSAT Essay Topics 3",
+  "themeZh": "學測作文主題 3",
+  "setLabel": "Set 4",
+  "title": "Describe a time when you gave money or things to help people in need.",
+  "cues": [
+   "who you helped",
+   "what you gave",
+   "how you gave it",
+   "and explain how you felt about helping these people."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "last winter, Gr 11 → class charity bake sale for families in refugee camps"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "idea from news photo; 2 days baking cookies + brownies; posters; sold at lunch break; NT$8,000 → blankets via aid org"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "rain → few customers; teachers bought 50 cookies!; younger students donated pocket money; thank-you photo from org"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "small but meaningful; felt connected to people far away; want to volunteer more; check charity is reputable"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a charity bake sale my class organised last winter, **when** I was in eleventh grade. **The money went to** families living in refugee camps.",
+   "**The idea came from** a news photo of children sleeping in tents in the snow. **So** we spent two whole days baking cookies **and** brownies, made colourful posters, **and** sold everything during the lunch break. **In the end,** we raised about eight thousand Taiwan dollars, **which** we used to buy blankets through an international aid organisation.",
+   "**At first, things didn't look good.** It was raining heavily, **so** very few students came out to buy anything. **Then, to our surprise,** our teachers bought fifty cookies at once, **and** some younger students even donated their pocket money. **A month later,** the organisation sent us a photo of families receiving the blankets.",
+   "**Looking back, I felt** incredibly proud. **Although** the amount was small, it made me feel connected to people living thousands of kilometres away. **Since then,** I've wanted to do more volunteer work, **and** I've also learned to check that a charity is reputable **before** giving money."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people prefer to give things rather than money?",
+    "a": "**I think** it's mostly about trust. When people give blankets **or** food, they can see exactly how their donation helps. **Some people also worry that** cash might be wasted on administration. **However,** aid organisations often say money is more useful, **because** they can buy what is needed locally."
+   },
+   {
+    "q": "Should schools encourage students to take part in charity activities?",
+    "a": "**Definitely.** Charity activities teach students empathy **and** responsibility, **which** are just as important as academic skills. **Moreover,** organising an event builds teamwork **and** planning abilities. **That said,** schools shouldn't force students to donate money, **since** not every family can afford it."
+   },
+   {
+    "q": "Who should be mainly responsible for helping refugees: governments or individuals?",
+    "a": "**Mainly governments, in my view,** **because** only they have the resources to provide housing, education **and** legal protection. **Even so,** individuals still play a part. Volunteers can teach languages **and** help newcomers feel welcome, **which** is something no government programme can fully replace."
+   }
+  ]
+ },
+ {
+  "id": "gsat3-5",
+  "theme": "GSAT Essay Topics 3",
+  "themeZh": "學測作文主題 3",
+  "setLabel": "Set 5",
+  "title": "Describe a trip that did not go as planned.",
+  "cues": [
+   "where you were going",
+   "who you were with",
+   "what went wrong",
+   "and explain how you felt about the trip afterwards."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Lunar New Year, last yr → family drive to theme park in Taichung; parents + little bro"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "left 7 a.m., snacks + playlist; freeway = giant parking lot; 3 hrs → only 40 km; everyone grumpy"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "Dad → next exit; riverside park, almost empty; picnic + old kite from trunk; sunset; never reached park!"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "disappointed at first → best memory; flexibility > perfect plan; now check traffic + avoid 1st day of holiday"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a family trip during last year's Lunar New Year holiday. **The plan was to** drive to a theme park in Taichung with my parents **and** my little brother, **and** I'd been looking forward to it for weeks.",
+   "**We set off at seven in the morning** with a bag of snacks **and** a playlist of our favourite songs. **However,** the freeway soon turned into a giant parking lot. **After three hours,** we'd covered only about forty kilometres, **and** everyone in the car was getting grumpy.",
+   "**That's when** my dad made a surprising decision. **Instead of** waiting any longer, he took the next exit **and** drove to a riverside park that was almost empty. **We ended up** having a picnic, flying an old kite we found in the trunk, **and** watching the sunset. **In fact,** we never reached the theme park at all!",
+   "**At first, I felt** really disappointed, **but looking back,** it's one of my favourite family memories. **It taught me that** being flexible is more important than having a perfect plan. **These days,** we always check traffic reports **and** avoid driving on the first day of a holiday."
+  ],
+  "followUps": [
+   {
+    "q": "Why do so many people travel at the same time during national holidays?",
+    "a": "**Mainly because** it's the only time when everyone in a family is free. Parents can't easily take leave, **and** children have school. **On top of that,** many families visit their hometowns for traditional festivals, **so** millions of people end up on the road on exactly the same days."
+   },
+   {
+    "q": "What can governments do to reduce traffic jams during holidays?",
+    "a": "**I think** the most effective solution is better public transport. **If** there were more trains **and** buses to smaller towns, fewer people would need to drive. **Besides that,** governments can offer off-peak toll discounts, **which** encourage drivers to leave at night or early in the morning **instead of** at midday."
+   },
+   {
+    "q": "Is it better to plan every detail of a trip or to be spontaneous?",
+    "a": "**Personally, I prefer** a balance. **It's sensible to** book transport **and** accommodation in advance, **especially** during busy periods. **However,** if you plan every minute, you may feel stressed when something goes wrong. **Leaving some free time** lets you enjoy unexpected discoveries, **which** often become the best part of a trip."
+   }
+  ]
+ },
+ {
+  "id": "gsat3-6",
+  "theme": "GSAT Essay Topics 3",
+  "themeZh": "學測作文主題 3",
+  "setLabel": "Set 6",
+  "title": "Describe a time when you waited in a long line for something.",
+  "cues": [
+   "what you waited for",
+   "where and when it was",
+   "how long you waited and what you did while waiting",
+   "and explain whether you think it was worth the wait."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "last summer → famous shaved-ice shop, Yongkang St, Taipei; w/ cousin from Canada"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "cousin saw it on Instagram; 35°C; line ≈ 60 ppl → wrapped round the corner; ~90 min"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "fanned ourselves w/ menus; chatted → her school life vs mine; old lady behind us → tips on other snacks; finally mango ice = huge"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "taste: great but not 90-min great; real value = time w/ cousin; next time → go early / weekday"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** the time I queued for shaved ice last summer. **It was at** a famous dessert shop on Yongkang Street in Taipei, **and** I went there with my cousin, **who** was visiting from Canada.",
+   "**She had seen** the shop on Instagram **and** was desperate to try its mango ice. **When we arrived,** the line had already wrapped around the corner, **and** it was about thirty-five degrees. **In total,** we ended up waiting roughly an hour and a half.",
+   "**To pass the time,** we fanned ourselves with paper menus **and** compared our school lives, **which** turned out to be very different. **Then** an elderly lady behind us started giving us tips on other local snacks, **so** the wait actually flew by. **When we finally got** our bowl, it was enormous.",
+   "**Was it worth it?** **To be honest,** the ice was delicious, **but** not ninety-minutes delicious. **What made it worthwhile** was the time I spent with my cousin. **Next time, though,** I'd go on a weekday morning **to avoid** the crowds."
+  ],
+  "followUps": [
+   {
+    "q": "Why are people in some countries more willing to queue than others?",
+    "a": "**I think** it's partly cultural. In places like Taiwan **or** Japan, waiting in line is seen as polite **and** fair. **Besides,** a long queue is often treated as proof of quality, **so** people actually feel reassured by it. **In other places,** people may value speed **and** convenience more highly."
+   },
+   {
+    "q": "Do you think social media makes people follow trends blindly?",
+    "a": "**To some extent, yes.** When influencers post about a new shop, thousands of followers rush there **because** they don't want to miss out. **However,** social media also lets people read honest reviews, **so** smart users can actually avoid overhyped places. **It really depends on** how critically people think."
+   },
+   {
+    "q": "Will technology make queues disappear in the future?",
+    "a": "**Probably not completely.** Online booking **and** virtual queues already save us a lot of time, **for example** at hospitals **and** banks. **But** for events like concerts or product launches, demand is simply greater than supply. **In those cases,** some form of waiting, physical or digital, will always exist."
+   }
+  ]
+ },
+ {
+  "id": "gsat3-7",
+  "theme": "GSAT Essay Topics 3",
+  "themeZh": "學測作文主題 3",
+  "setLabel": "Set 7",
+  "title": "Describe a crowded place you visited.",
+  "cues": [
+   "where it was",
+   "when you went there",
+   "why it was so crowded",
+   "and explain how you felt about being there."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "flower farm, Taichung → last Feb, peak of flower season, w/ cousins"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "fields of pink + purple flowers → hills; long weekend + viral photos online → tour buses, traffic jam 1 hr"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "sign: no entering field; people inside for selfies; girl picked flowers; owner shouting; trash bins overflowing"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "beautiful but stressful; felt sorry for owner; now go early / weekdays; respect rules even in crowds"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** a flower farm in Taichung that I visited last February, **right at** the peak of the flower season. I went there with two of my cousins.",
+   "**The place itself was stunning.** Fields of pink **and** purple flowers stretched all the way to the hills. **The reason it was so crowded was that** it was a long weekend, **and** photos of the farm had gone viral online. **As a result,** tour buses filled the car park, **and** it took us an hour just to get in.",
+   "**What I remember most, though, is** how people behaved. **Even though** a sign clearly asked visitors not to enter the fields, dozens of people walked right in for selfies. **At one point,** a girl picked a whole bunch of flowers, **and** the owner had to shout at her. **On top of that,** the rubbish bins were overflowing.",
+   "**Looking back, I'd say** it was beautiful **but** quite stressful. **Honestly**, I felt sorry for the owner. **Since then,** I've tried to visit popular places early in the morning **or** on weekdays, **and** I always remind myself that rules matter even more in a crowd."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some tourists behave badly at popular attractions?",
+    "a": "**I think** part of the reason is the crowd itself. When everyone else is stepping over a line, people feel it's acceptable. **Besides,** social media puts pressure on visitors to get a perfect photo, **so** they forget about rules. **In addition,** tourists may feel that they'll never come back, **so** they care less."
+   },
+   {
+    "q": "Should popular places charge higher prices during busy seasons?",
+    "a": "**To some extent, yes.** Higher prices can spread visitors across the year **and** pay for extra cleaning **and** staff. **However,** if prices rise too much, families **and** students may be shut out, **which** seems unfair. **A better option might be** timed tickets, **so that** the number of visitors is controlled without excluding people."
+   },
+   {
+    "q": "How can schools teach young people good manners in public places?",
+    "a": "**The most effective way, in my view,** is learning by doing. **For instance,** when students join a beach clean-up **or** guide visitors at a local festival, they see the problem with their own eyes. **Moreover,** teachers can set an example on school trips, **because** students copy what adults do far more than what they say."
+   }
+  ]
+ },
+ {
+  "id": "gsat3-8",
+  "theme": "GSAT Essay Topics 3",
+  "themeZh": "學測作文主題 3",
+  "setLabel": "Set 8",
+  "title": "Describe a typical busy day in your life.",
+  "cues": [
+   "when it is",
+   "what you do from morning to night",
+   "how you manage your time",
+   "and explain how you feel at the end of such a day."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "weekday in Gr 12 → busiest = Tuesday (8 classes + cram school)"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "6 a.m. alarm; MRT 50 min → vocab app; 8 classes; lunch nap 20 min; 5–9 p.m. cram school; dinner = convenience store"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "last Tue → forgot math HW → used 10-min breaks to finish; teacher noticed → 'good time management' lol"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "exhausted but satisfied; learned to plan w/ to-do list; still → need more sleep + free time"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** a typical Tuesday, **which is** the busiest day of my week now that I'm in my final year of high school.",
+   "**My day starts at** six in the morning. **During** my fifty-minute ride on the MRT, I review vocabulary on an app, **and then** I have eight classes in a row. **After school,** I go straight to cram school from five to nine, **so** dinner is usually a quick sandwich from a convenience store.",
+   "**I remember one Tuesday in particular.** I realised on the train that I had forgotten to finish my math homework. **Instead of panicking,** I used every ten-minute break to complete it, **and** I handed it in just in time. My teacher **even** praised my time management, **which** made me laugh.",
+   "**By the end of such a day,** I feel exhausted **but** quite satisfied. **It has taught me** to plan with a to-do list **and** to use small pockets of time wisely. **Still,** I sometimes wish I had more sleep **and** some free time, **because** nobody can keep up this pace forever."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think students today have enough free time?",
+    "a": "**Not really, in my view.** Many students go from school to cram school **and then** do homework until midnight. **As a result,** they have little time for hobbies **or** exercise. **That said,** some schools now offer more clubs **and** shorter school days, **which** is a positive change."
+   },
+   {
+    "q": "Is it a good idea for teenagers to have part-time jobs?",
+    "a": "**It can be,** as long as the hours are limited. A part-time job teaches responsibility **and** the value of money. **However,** if teenagers work late on school nights, their sleep **and** grades may suffer, **so** parents should help them find a sensible balance."
+   },
+   {
+    "q": "Why do some adults find it hard to balance work and personal life?",
+    "a": "**Mainly because** technology keeps them connected all the time. **Even after** they leave the office, they still answer emails **and** messages. **On top of that,** many people feel pressure to work long hours to get promoted, **which** leaves little time for family **or** rest."
+   }
+  ]
+ },
+ {
+  "id": "gsat3-9",
+  "theme": "GSAT Essay Topics 3",
+  "themeZh": "學測作文主題 3",
+  "setLabel": "Set 9",
+  "title": "Describe a place where you lived that you really liked.",
+  "cues": [
+   "where it was",
+   "who you lived with",
+   "what it was like to live there",
+   "and explain why you liked living there."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "summer camp dorm → Hualien, 2 wks, last July (English camp)"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "4-person room, bunk beds, window → mountains; shared kitchen + lounge; roommates = 3 strangers from Tainan / Taichung / Keelung"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "night 3 → typhoon → power cut → candles + snacks + ghost stories → best friends by morning"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "learned to share + compromise (bathroom schedule); felt independent; → want to live in dorm at uni"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a dormitory room I stayed in last July, **when** I joined a two-week English camp in Hualien. It wasn't luxurious at all, **but** it's still the place I remember most fondly.",
+   "The room had two bunk beds, four small desks, and a big window **that** looked straight out at the mountains. **At first**, I was a bit nervous, **because** my three roommates were complete strangers from Tainan, Taichung, and Keelung. We shared a tiny bathroom, **so** we had to agree on a schedule for showers every evening.",
+   "**What really made the place special, though,** happened on our third night. A typhoon hit, and the power went out. **Instead of** panicking, we lit some candles, opened all our snacks, and told ghost stories until two in the morning. **By the time** the sun came up, we felt like old friends.",
+   "**Looking back,** I liked living there **not because of** the room itself, **but because of** what I learned. I discovered how to share space, compromise, and look after myself without my parents. **That's why** I'm now really looking forward to living in a dorm when I go to university."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think young people should live away from their parents while they are at university?",
+    "a": "**On the whole, yes.** Living away from home forces young people to manage money, cook, and solve problems on their own. **Of course,** it depends on the family's finances, **but** even one year in a dorm can make students far more independent and confident."
+   },
+   {
+    "q": "What are the advantages and disadvantages of sharing a home with other people?",
+    "a": "**The biggest advantage** is that costs are split, **and** you're rarely lonely. **On the other hand,** you lose some privacy, **and** small issues like dirty dishes can turn into arguments. **That's why** setting clear ground rules at the start is so important."
+   },
+   {
+    "q": "Why are housing costs for students rising in many cities?",
+    "a": "**I think** the main reason is that universities are in city centers, **where** land is expensive and demand is high. **In addition,** many landlords prefer short-term tourist rentals. **As a result,** students have to pay more for smaller rooms, **unless** universities build more dormitories."
+   }
+  ]
+ },
+ {
+  "id": "gsat3-10",
+  "theme": "GSAT Essay Topics 3",
+  "themeZh": "學測作文主題 3",
+  "setLabel": "Set 10",
+  "title": "Describe a foreign country you would like to study in.",
+  "cues": [
+   "which country it is",
+   "how you learned about it",
+   "what you would like to study there",
+   "and explain why you would like to study in this country."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Canada → Vancouver → UBC (Univ. of British Columbia)"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "cousin studied there 2 yrs → photos: mountains + ocean + campus; multicultural city, ~½ residents born abroad?; study = environmental science"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "cousin's 1st month: too shy → joined hiking club → now fluent + job at intl co.; video call → 'best decision of my life'"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "want: real English immersion + independence + nature for my major; cost ↑ → plan: scholarship + part-time job; dream = come back, protect Taiwan's coast"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** Canada, and in particular the city of Vancouver, **because** it's the place where I'd most love to study after high school.",
+   "**I first learned about it through** my cousin, who did her degree at the University of British Columbia. **Whenever** she sent us photos, I was amazed by how the campus sits right between the mountains and the ocean. **What's more,** Vancouver is incredibly multicultural, **so** you can hear dozens of languages on a single bus ride. If I went there, I'd like to study environmental science, **since** the region is famous for its research on forests and coastlines.",
+   "**I remember** my cousin telling me that during her first month she was so shy that she hardly spoke to anyone. **But then** she joined a hiking club, and **within a few weeks** she was chatting with Canadians every weekend. **These days** she works for an international company, and **on a video call last year** she said moving there was the best decision of her life.",
+   "**So the main reason** I want to study there is that I'd get real English immersion **as well as** the chance to become independent. **Of course,** it's expensive, **so** I'm planning to apply for scholarships. **Ideally,** I'd bring what I learn back home and help protect Taiwan's coastline."
+  ],
+  "followUps": [
+   {
+    "q": "Why do so many young people want to study abroad nowadays?",
+    "a": "**I think the main reason is** the job market. Employers increasingly look for graduates who speak foreign languages and can work in international teams. **On top of that,** social media shows young people exciting lives overseas, **so** studying abroad seems like an adventure **as well as** an investment in their careers."
+   },
+   {
+    "q": "Is studying abroad always better than studying in your own country?",
+    "a": "**Not necessarily.** It depends on the student and the subject. **For example,** someone who wants to work in Taiwan's legal system may benefit more from a local law degree and local contacts. **On the other hand,** for fields like international business, overseas experience can be a real advantage."
+   },
+   {
+    "q": "Should governments give more money to help students study overseas?",
+    "a": "**To some extent, yes.** Scholarships allow talented students from poorer families to gain international experience. **However,** governments should ask these students to return and work at home for a few years **afterwards**, **otherwise** the country may suffer from a brain drain and lose the very people it invested in."
+   }
+  ]
+ },
+ {
+  "id": "gsat4-1",
+  "theme": "GSAT Essay Topics 4",
+  "themeZh": "學測作文主題 4",
+  "setLabel": "Set 1",
+  "title": "Describe a time when you lived away from your family.",
+  "cues": [
+   "when and where it was",
+   "why you lived away from home",
+   "what you did during that time",
+   "and explain how you felt about this experience."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "summer after Gr 10 → 3-week English camp in Hualien → 1st time away from home"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "dorm w/ 3 roommates; 7 a.m. wake-up; classes till 4; evening = group projects + beach walks; no parents → own laundry + pocket money"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "week 1 → homesick, called mum every night; week 2 → roommate Kevin taught me to budget, spent all my money on snacks lol; final night → talent show together"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "scared → confident; learned independence + appreciate family; now ready for uni dorm"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** the summer after my first year of senior high school, **when** I spent three weeks at an English summer camp in Hualien. It was the first time I had ever lived away from my family, **so** it was a big step for me.",
+   "**The reason I went** was that my parents wanted me to improve my speaking skills and become more independent. I shared a dorm room with three other students. We woke up at seven, had classes until four, **and then** spent the evenings working on group projects or walking along the beach. **Without my parents around,** I had to do my own laundry and manage my pocket money.",
+   "**To be honest,** the first week was tough. I felt really homesick and called my mum every single night. **But things changed when** my roommate Kevin showed me how to plan a simple budget, **because** I had already spent most of my money on snacks! By the last night, we performed a song together at the talent show, **and** I didn't want to leave.",
+   "**Looking back,** I feel that the experience was a turning point. I went from being nervous to being much more confident, **and** I also learned to appreciate everything my family does for me. **Now** I feel ready to live in a university dorm."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think teenagers should live away from their parents before university?",
+    "a": "**I think a short period is helpful.** A summer camp or a school trip lets teenagers practice independence in a safe way. **However,** living away for years may be too much for some students, **because** they still need emotional support at that age. **So** it really depends on the individual."
+   },
+   {
+    "q": "What skills do young people learn when they live on their own?",
+    "a": "**The most obvious one is** managing money, **since** nobody else pays the bills. **Apart from that,** they learn time management and basic cooking. **More importantly,** they learn to solve problems by themselves, **which** builds confidence for their future careers."
+   },
+   {
+    "q": "Why do some parents prefer to keep their children at home?",
+    "a": "**Mainly because** they worry about their children's safety and health. **In addition,** many parents believe that eating dinner together every night keeps the family close. **On top of that,** boarding schools are expensive, **so** for many families staying at home is simply the practical choice."
+   }
+  ]
+ },
+ {
+  "id": "gsat4-2",
+  "theme": "GSAT Essay Topics 4",
+  "themeZh": "學測作文主題 4",
+  "setLabel": "Set 2",
+  "title": "Describe a film or TV drama that impressed you.",
+  "cues": [
+   "what it was",
+   "when and where you watched it",
+   "what it was about",
+   "and explain why it impressed you."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "TW family drama → 12 eps → grandma's noodle shop; watched last summer vacation"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "streamed at home w/ mum + grandma; binge 3 nights; small town, shop about to close → grandson returns from Taipei"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "fav scene: grandma teaches him the secret soup → no music, just her hands shaking → all 3 of us crying"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "real actors' tiny expressions > special effects; reminded me to spend time w/ my grandma → AI could never act that"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a Taiwanese family drama I watched last summer. It has only twelve episodes, **and** it tells the story of an elderly woman who runs a tiny noodle shop in a quiet seaside town.",
+   "I watched it at home with my mother and my grandmother. **At first**, I only planned to watch one episode, **but** we ended up finishing the whole series in three nights. The plot is simple: the shop is about to close, **so** the grandmother's grandson quits his job in Taipei and comes home to help her.",
+   "**What really stayed with me** was one particular scene. The grandmother teaches her grandson how to make her secret soup. There's no background music at all, just the sound of the pot **and** the close-up of her shaking hands. **By the end of the scene**, all three of us were in tears, **which** surprised me, because I rarely cry at dramas.",
+   "**The reason it impressed me so much** is the acting. The actress who played the grandmother expressed so much with tiny movements of her eyes **and** mouth. **These days** people talk a lot about AI actors, **but** I honestly don't think a computer could create that kind of feeling. **On top of that**, the drama reminded me to spend more time with my own grandmother, **so** it actually changed my weekends."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think AI actors will become common in the future?",
+    "a": "**I think they probably will**, at least for small roles **and** special effects. **The main reason is that** they are much cheaper than hiring a large cast. **However**, I believe audiences will still want real stars for leading roles, **because** people connect with actors' real lives, not just their faces on the screen."
+   },
+   {
+    "q": "Why do people enjoy watching dramas so much?",
+    "a": "**For one thing**, dramas let people escape from their stressful routines for an hour or so. **In addition**, a good story helps viewers understand feelings they find hard to put into words. **For example**, many teenagers say that watching a family drama helped them understand their parents better."
+   },
+   {
+    "q": "Should the government protect actors from being copied by AI?",
+    "a": "**Absolutely.** An actor's face **and** voice are part of their identity, **so** nobody should use them without permission. **In my view**, the law should require studios to get clear consent **and** pay actors fairly. **Otherwise**, performers could lose control of their own image **and** their income at the same time."
+   }
+  ]
+ },
+ {
+  "id": "gsat4-3",
+  "theme": "GSAT Essay Topics 4",
+  "themeZh": "學測作文主題 4",
+  "setLabel": "Set 3",
+  "title": "Describe a school you have attended.",
+  "cues": [
+   "which school it was",
+   "how long you studied there",
+   "what it was like",
+   "and explain how this school influenced you."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "my junior high → small school in Hualien → 3 yrs, 2019–2022"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "only ~400 sts; mountains behind campus; old library, tiny pool; teachers knew every name"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "Gr 8 → homeroom T pushed me to join speech contest → nervous, forgot lines → 3rd place → T waited w/ bubble tea"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "now at big Taipei HS = more resources, less personal; Hualien taught me courage + ask for help → facilities < people"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** the junior high school I went to in Hualien. I studied there for three years, from 2019 to 2022, **and** it is still the school I think about most often.",
+   "It was a small school, with only about four hundred students, **so** the teachers knew almost everyone by name. The campus sat right below the mountains, **and** the facilities were quite basic: an old library, a tiny swimming pool, **and** a running track that turned into mud whenever it rained.",
+   "**What I remember most clearly** happened in eighth grade. My homeroom teacher kept encouraging me to enter an English speech contest, **even though** I was terribly shy. On the day of the contest, I forgot half of my lines. **Surprisingly**, I still came third, **and** my teacher was waiting outside with a cup of bubble tea for me, **which** made me laugh and cry at the same time.",
+   "**The reason this school influenced me so much** is that it taught me courage. **Now** I study at a large high school in Taipei, **and** it has far better facilities, **but** it feels much less personal. **Looking back**, I realize that what makes a good school is not its buildings **but** the people who believe in you."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think small schools are better than large ones?",
+    "a": "**It depends on the student.** Small schools are great for shy students **because** teachers notice them and give them individual attention. **On the other hand**, large schools usually offer more subjects, clubs, **and** facilities. **Personally**, I think a medium-sized school might offer the best of both worlds."
+   },
+   {
+    "q": "What makes a good teacher, in your opinion?",
+    "a": "**I'd say the most important quality is** patience. A good teacher explains things more than once without making students feel stupid. **Besides that**, good teachers treat everyone fairly, **not just** the students who talk a lot. **In my experience**, the teachers I remember best were the ones who believed in me before I believed in myself."
+   },
+   {
+    "q": "Should schools spend more money on facilities or on teachers?",
+    "a": "**I would choose teachers**, **mainly because** a skilled teacher can inspire students even in an old classroom. **That said**, basic facilities like safe buildings **and** working computers are essential. **So** I think governments should first make sure every school is safe, **and then** invest most of the extra money in training **and** paying good teachers."
+   }
+  ]
+ },
+ {
+  "id": "gsat4-4",
+  "theme": "GSAT Essay Topics 4",
+  "themeZh": "學測作文主題 4",
+  "setLabel": "Set 4",
+  "title": "Describe a facility in your school that you find useful.",
+  "cues": [
+   "what the facility is",
+   "where it is in your school",
+   "how often you use it and what you do there",
+   "and explain why you find it useful."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "school library → renovated last yr → 3rd floor of new bldg"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "big windows, AC, quiet zone + group-study rooms; 40 computers; open till 9 pm"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "3–4 times/wk after class; before mid-terms → booked room w/ 3 friends → explained chem to each other → all passed"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "home = noisy, small desk; library = focus + teamwork; but librarian's help > building → people matter too"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** the library at my senior high school, **which** I find incredibly useful. It was completely renovated last year, **and** it is now on the third floor of our newest building.",
+   "**Compared to** the old library, **which** was dark and stuffy, the new one is bright and comfortable. It has huge windows, proper air conditioning, **and** a silent zone for individual study. **On top of that**, there are four small group-study rooms and about forty computers, **and** it stays open until nine in the evening.",
+   "I go there three or four times a week after class. **One time that really stands out** was just before our mid-term exams. My friends and I booked a group-study room **and** took turns explaining difficult chemistry problems to each other on the whiteboard. **Thanks to** that evening, all four of us passed the test, **which** was a big relief.",
+   "**The main reason I find it so useful** is that my home is noisy **and** my desk is tiny, **so** the library gives me a place to concentrate. **That said**, I think the building is only half of the story. The librarian, Ms. Lin, always helps us find the right books, **so** for me, good facilities work best when there are good people inside them."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some schools have much better facilities than others?",
+    "a": "**I think the main reason is** money. Schools in wealthy cities can raise extra funds from local governments **and** parents, **while** rural schools often depend on a small budget. **As a result**, students in the countryside may study in old buildings with outdated computers, **which** I think is quite unfair."
+   },
+   {
+    "q": "Is it more important for a school to have good teachers or good buildings?",
+    "a": "**Personally, I'd say** good teachers are more important. A great teacher can make a lesson exciting even in a plain classroom. **However**, buildings still matter, **because** students cannot learn well if a room is too hot or unsafe. **So ideally**, governments should guarantee basic safety first **and then** invest in teachers."
+   },
+   {
+    "q": "How might school facilities change in the future?",
+    "a": "**I imagine that** classrooms will become much more flexible. **Instead of** rows of desks, there might be movable furniture, large interactive screens, **and** spaces for group projects. **In addition**, I think libraries will turn into digital learning centers, **where** students use AI tools **and** online databases rather than only printed books."
+   }
+  ]
+ },
+ {
+  "id": "gsat4-5",
+  "theme": "GSAT Essay Topics 4",
+  "themeZh": "學測作文主題 4",
+  "setLabel": "Set 5",
+  "title": "Describe a time when bad weather changed your plans.",
+  "cues": [
+   "when it happened",
+   "what the weather was like",
+   "what you had planned to do",
+   "and explain how you felt about the change."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Typhoon → last Sept → class trip to Hualien cancelled"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "planned 2 months: Taroko Gorge + beach BBQ; night before → warning upgraded; rain sideways, trees bending, power cut 5 hrs"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "stuck at home w/ family; candles + board games; next morning → helped neighbors clear branches; saw mum's friend, a nurse, leave for work in storm"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "first = so disappointed; later = grateful & safe; respect frontline workers; trip rescheduled in Dec → even better"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a time last September when a typhoon completely changed my plans. My class had been planning a two-day trip to Hualien for almost two months, **but** it was cancelled the night before we were supposed to leave.",
+   "We were going to hike in Taroko Gorge **and** have a barbecue on the beach. **However**, that evening the government upgraded the typhoon warning, **and** by midnight the rain was blowing sideways. The trees outside my window were bending almost to the ground, **and** our building lost power for about five hours.",
+   "**So instead of** hiking, I spent the whole day at home with my family. We lit candles **and** played board games, **which** was surprisingly fun. **The next morning**, we helped our neighbors clear fallen branches from the street. I also saw my mother's friend, who is a nurse, leaving for the hospital in the middle of the storm, **and** that really made me think.",
+   "**At first**, I was terribly disappointed, **because** I had been looking forward to the trip for weeks. **Looking back**, though, I feel grateful that we were safe, **and** I have much more respect for people who work during typhoons. **In the end**, the trip was rescheduled for December, **and** the weather was perfect."
+  ],
+  "followUps": [
+   {
+    "q": "Should shops and restaurants stay open during typhoons?",
+    "a": "**In my opinion**, only essential ones should. Hospitals **and** a few convenience stores need to stay open **because** people may need medicine or food. **However**, department stores **and** restaurants should close, **since** it isn't fair to ask their staff to travel through dangerous streets just so customers can enjoy a day off."
+   },
+   {
+    "q": "How can people prepare for extreme weather?",
+    "a": "**The most important thing is to** prepare early. Families can buy bottled water, batteries, **and** canned food a few days before a storm arrives. **It's also a good idea to** charge phones, move scooters to higher ground, **and** check official weather updates rather than rumors online. **That way**, nobody has to rush outside when the storm hits."
+   },
+   {
+    "q": "Do you think extreme weather is becoming more common?",
+    "a": "**It certainly seems that way.** **In recent years**, Taiwan has had stronger typhoons **and** heavier rain in a short time, **and** summers are getting hotter. **Many scientists believe that** climate change is one of the main causes. **So** I think governments need to improve drainage systems **and** plan cities that can cope with these new conditions."
+   }
+  ]
+ },
+ {
+  "id": "gsat4-6",
+  "theme": "GSAT Essay Topics 4",
+  "themeZh": "學測作文主題 4",
+  "setLabel": "Set 6",
+  "title": "Describe a time when you had to get up very early.",
+  "cues": [
+   "when it was",
+   "why you had to get up early",
+   "what you did that day",
+   "and explain how you felt about it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "GSAT mock exam day → Jan this yr → alarm 4:50 a.m."
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "exam at another school in Taoyuan → 1 hr+ by bus; studied till 1 a.m. night before → only 4 hrs sleep; dark, freezing, mum made congee"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "fell asleep on bus → missed stop → ran 10 min → arrived 7:58; English OK but math → mind went blank, yawning"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "lesson: cramming + no sleep backfires; now bed by 11:30 before tests; maybe schools should start later too"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** the day of my mock GSAT exam last January. It was one of the few times I've ever had to wake up before five, **because** my alarm went off at four fifty.",
+   "The exam was held at another high school in Taoyuan, **which** is more than an hour away from my home by bus. **To make things worse**, I had stayed up until one o'clock the night before reviewing chemistry, **so** I'd only had about four hours of sleep. It was still completely dark **and** freezing outside, **but** my mum had already made me a bowl of hot congee.",
+   "**Unfortunately**, I fell asleep on the bus **and** missed my stop, **so** I had to run for about ten minutes. I arrived at the exam room at seven fifty-eight, just two minutes before the doors closed. The English test went fine, **but during the math test**, my mind went completely blank **and** I couldn't stop yawning.",
+   "**Looking back**, I feel a bit embarrassed, **but** I learned an important lesson: cramming all night and skipping sleep really backfires. **These days**, I always go to bed by eleven thirty before a test. **Honestly**, that day also made me wonder whether schools should start a little later for teenagers."
+  ],
+  "followUps": [
+   {
+    "q": "Why do many teenagers find it hard to get up early?",
+    "a": "**There are a couple of reasons.** **First**, teenagers' body clocks naturally shift later, **so** we don't feel sleepy until quite late at night. **On top of that**, many of us have homework, cram school, **and** phones that keep us awake. **As a result**, getting up at six feels like getting up in the middle of the night."
+   },
+   {
+    "q": "Do you think schools should start later in the morning?",
+    "a": "**I'd say yes, but only a little.** Starting thirty minutes later would give students more sleep without changing the whole timetable. **However**, I think schools also need to reduce homework, **because** if students still study until midnight, a later bell won't solve the problem on its own."
+   },
+   {
+    "q": "Are morning people more successful than night owls?",
+    "a": "**I'm not sure that's true.** Morning people may fit better into normal school **and** office hours, **so** they might seem more productive. **But** night owls can be just as successful **if** they have flexible schedules. **For example**, many writers **and** programmers do their best work late at night, **so** it really depends on the job."
+   }
+  ]
+ },
+ {
+  "id": "gsat4-7",
+  "theme": "GSAT Essay Topics 4",
+  "themeZh": "學測作文主題 4",
+  "setLabel": "Set 7",
+  "title": "Describe a time when you used an AI tool or a piece of technology to help you learn something.",
+  "cues": [
+   "what the tool was",
+   "when and why you used it",
+   "how it helped (or did not help) you",
+   "and explain how you felt about using it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "AI chatbot → last summer → prepping for Eng speech contest"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "topic = plastic waste; wrote draft myself first → asked AI: check grammar + suggest stronger openings; free, 24/7"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "AI gave fancy words → teacher: \"doesn't sound like you\"; AI also quoted a % → checked → wrong! → rewrote in my own words; came 3rd"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "useful but not a ghostwriter; always fact-check; think first, ask AI second → now my study rule"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** the time I used an AI chatbot to prepare for an English speech contest last summer. I'd been chosen to represent my class, **so** I really wanted my speech to be good.",
+   "My topic was plastic waste. **First**, I wrote the whole draft by myself, **and then** I asked the chatbot to check my grammar and suggest a stronger opening. **What I liked most** was that it was free and available at any time, **so** I could practice at midnight without bothering my teacher.",
+   "**However**, things didn't go exactly as planned. The AI replaced many of my words with very fancy ones, **and** my teacher said the speech didn't sound like me any more. **On top of that**, it gave me a statistic about ocean plastic, **but when I checked it online**, the number turned out to be wrong. **In the end**, I rewrote most of the speech in my own words, **and** I came third in the contest.",
+   "**Looking back**, I felt grateful but also a bit cautious. AI is a great study partner, **but** it shouldn't be a ghostwriter. **These days**, I follow a simple rule: think first, ask AI second, **and** always fact-check what it says."
+  ],
+  "followUps": [
+   {
+    "q": "Why do so many students like using AI for their schoolwork?",
+    "a": "**The main reason is** speed. AI can explain a difficult idea in seconds, **and** it never loses patience. **Besides**, it's available late at night, when teachers aren't. **However**, I think some students also like it **because** it lets them skip the hard part of learning, **which** is a real problem."
+   },
+   {
+    "q": "Should schools ban AI tools completely?",
+    "a": "**I don't think so.** **For one thing**, a ban would be almost impossible to enforce at home. **For another**, students will need AI skills in their future jobs. **A better approach would be** to keep important tests and essays in the classroom **while** teaching students how to use AI responsibly."
+   },
+   {
+    "q": "How might AI change the role of teachers in the future?",
+    "a": "**In my view**, teachers will spend less time giving information **and** more time guiding students. AI can explain facts, **but** it can't motivate a nervous student or notice when someone is upset. **So** teachers may become more like coaches, **helping** students ask good questions and judge the answers they get."
+   }
+  ]
+ },
+ {
+  "id": "gsat4-8",
+  "theme": "GSAT Essay Topics 4",
+  "themeZh": "學測作文主題 4",
+  "setLabel": "Set 8",
+  "title": "Describe a new technology that you would like to try.",
+  "cues": [
+   "what the technology is",
+   "how you learned about it",
+   "what you would use it for",
+   "and explain why you would like to try it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "driverless taxi / robotaxi → saw on YouTube → cousin in San Francisco"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "no driver, sensors on roof, book w/ app; cousin's video → steering wheel turning by itself → creepy but cool"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "cousin's ride: car stopped for a jaywalker → smoother than human; grandma can't drive → hospital trips; me → late-night rides home from cram school"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "curious + a bit nervous; want to judge safety myself; future of transport → try before it's normal"
+   }
+  ],
+  "sample": [
+   "**The technology I'd most like to try** is a driverless taxi, sometimes called a robotaxi. I first learned about it from my cousin, who lives in San Francisco, **where** these taxis already carry passengers every day.",
+   "**Basically**, it's a normal-looking car with sensors on its roof **and** nobody in the driver's seat. You book it with an app, **just like** a regular taxi. My cousin sent me a video of her ride, **and** the strangest part was watching the steering wheel turn all by itself. **To be honest**, it looked a little creepy, **but** also really cool.",
+   "**What impressed me most** was what happened halfway through her trip. A man suddenly walked across the road without looking, **and** the car slowed down and stopped smoothly, **much more calmly than** a human driver would have. **If** robotaxis came to Taiwan, I'd use one to get home from cram school late at night, **and** my grandmother, **who** can't drive, could use one to go to the hospital.",
+   "**As for why I want to try it**, I'm curious but also a bit nervous. **Rather than** just believing the news, I'd like to judge for myself whether it feels safe. **After all**, this might be the future of transport, **so** I'd love to experience it before it becomes completely normal."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think people will trust self-driving cars in the future?",
+    "a": "**I think so, but it'll take time.** **At first**, many people, **especially** older ones, will feel nervous **because** they can't see who is in control. **However**, once the cars have a long safety record **and** people try them themselves, trust will grow, **just as** it did with airplanes and online banking."
+   },
+   {
+    "q": "Who should be responsible when a self-driving car causes an accident?",
+    "a": "**In my opinion**, it should mainly be the company that made the software. The passenger isn't driving, **so** it would be unfair to blame them. **If** companies know they must pay for mistakes, they'll test their systems much more carefully, **which** would make the roads safer for everyone."
+   },
+   {
+    "q": "How might self-driving cars change cities?",
+    "a": "**There could be some big changes.** **For example**, if fewer people own cars, we'd need fewer parking lots, **so** cities could build more parks instead. Traffic might also become smoother. **On the downside**, many taxi and bus drivers could lose their jobs, **so** the government would need to help them retrain."
+   }
+  ]
+ },
+ {
+  "id": "gsat4-9",
+  "theme": "GSAT Essay Topics 4",
+  "themeZh": "學測作文主題 4",
+  "setLabel": "Set 9",
+  "title": "Describe a time when you voted or took part in making a group decision.",
+  "cues": [
+   "what the decision was",
+   "who was involved",
+   "how the decision was made",
+   "and explain how you felt about the result."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "class vote → theme for school sports day costume → Sept, Grade 11"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "36 students; 3 options: superheroes / night market food / Taiwanese temple gods; class leader ran it; 1-min pitches"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "I pitched night market → bubble tea costume; secret ballot on paper; 1st round tie → 2nd round → won by 3 votes; temple-god fans upset → gave them the drum role"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "proud + nervous; learned: listen to the losing side; small taste of democracy → why I care about voting age debate"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** a class vote we held last September, when we had to choose a costume theme for our school sports day. It sounds like a small thing, **but** in my class it turned into a surprisingly serious debate.",
+   "There were thirty-six of us, **and** we had three options: superheroes, night market food, **or** Taiwanese temple gods. Our class leader organized everything. **First**, one supporter of each idea gave a one-minute speech, **and then** we voted by secret ballot on scraps of paper.",
+   "I gave the speech for the night market theme, **because** I had this idea of dressing up as a giant cup of bubble tea. **Unfortunately**, the first round ended in a tie, **so** we had to vote again. **In the end**, my idea won by just three votes. **However**, the temple-god group looked really disappointed, **so** we decided to let them lead the drum performance, **which** cheered everyone up.",
+   "**Looking back**, I felt proud but also a little nervous, **because** I knew that a third of the class hadn't chosen my idea. **What I learned** was that winning a vote isn't enough; you also need to listen to the other side. **Honestly**, it was my first small taste of democracy, **and** it's one reason I'm interested in the debate about the voting age."
+  ],
+  "followUps": [
+   {
+    "q": "At what age do you think people are ready to vote?",
+    "a": "**I'd say around eighteen.** By then, most people have finished high school **and** have started making big decisions, **such as** choosing a university or a job. **That said**, I know some fifteen-year-olds who follow the news more closely than adults, **so** age alone isn't a perfect measure of maturity."
+   },
+   {
+    "q": "Why do some young people not bother to vote?",
+    "a": "**There are several reasons.** **Some** feel that one vote won't change anything. **Others** have moved away for university **and** can't easily go home to vote, **because** in Taiwan you vote where you're registered. **And honestly**, some young people feel that politicians don't talk about the issues they care about."
+   },
+   {
+    "q": "How can schools prepare students to become responsible voters?",
+    "a": "**I think the best way is practice.** Schools could hold mock elections **and** ask students to compare real candidates' policies. **It's also important** to teach media literacy, **so that** students can recognize fake news **and** misleading videos. **That way**, by the time they can vote, they'll already know how to make informed decisions."
+   }
+  ]
+ },
+ {
+  "id": "gsat4-10",
+  "theme": "GSAT Essay Topics 4",
+  "themeZh": "學測作文主題 4",
+  "setLabel": "Set 10",
+  "title": "Describe a social media app or website that you use often.",
+  "cues": [
+   "what it is",
+   "how often you use it",
+   "what you use it for",
+   "and explain how you feel about using it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Instagram → since junior high → ~1 hr/day (too much!)"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "photos + short videos + stories; follow classmates, a few illustrators, Taipei food accounts; DM = main way to chat w/ class"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "last spring: phone report → 3.5 hrs/day! → felt bad after scrolling, comparing w/ friends' trips; turned off notifications + 30-min limit; started posting own drawings → kind comments"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "mixed feelings; great for creativity & friends; but designed to keep you hooked → use it on purpose, not by habit"
+   }
+  ],
+  "sample": [
+   "**The app I use most often** is Instagram. I've had an account since junior high school, **and** these days I spend about an hour a day on it, **which**, to be honest, is probably still too much.",
+   "**Basically**, people share photos, short videos, **and** \"stories\" that disappear after a day. I follow my classmates, a few illustrators I admire, **and** some accounts that review restaurants in Taipei. **On top of that**, the messaging function is actually the main way my class chats about homework.",
+   "**A turning point came** last spring, when my phone showed me a weekly report: I'd been using the app for three and a half hours a day! I also noticed that I often felt worse after scrolling, **because** I kept comparing my weekends with my friends' trips abroad. **So** I turned off the notifications **and** set a thirty-minute daily limit. **Interestingly**, I also started posting my own drawings, **and** people left really kind comments.",
+   "**Overall**, I have mixed feelings about it. **On the one hand**, it's great for creativity and for keeping in touch with friends. **On the other hand**, it's clearly designed to keep you hooked. **What I've learned** is to open it on purpose, **rather than** out of habit."
+  ],
+  "followUps": [
+   {
+    "q": "Why do young people spend so much time on social media?",
+    "a": "**I think there are two main reasons.** **First**, that's where their friends are, **so** they're afraid of missing out on jokes and plans. **Second**, the apps are designed to be addictive: there's always one more video, **and** the algorithm knows exactly what you like. **So** it's not only about willpower."
+   },
+   {
+    "q": "Should parents control how their children use social media?",
+    "a": "**It depends on the child's age.** **For young children**, I think parents should set clear limits **and** know which apps they use. **For teenagers**, though, strict control can backfire **and** make them hide things. **It's better** for parents to talk openly about the risks **and** agree on rules together."
+   },
+   {
+    "q": "How has social media changed the way people get news?",
+    "a": "**It's changed enormously.** **Instead of** reading a newspaper, many people now get news from short videos or posts shared by friends. **The good thing is** that news spreads instantly. **The downside is** that false stories spread just as fast, **so** people need to check sources before they believe or share anything."
+   }
+  ]
+ },
+ {
+  "id": "gsat5-1",
+  "theme": "GSAT Essay Topics 5",
+  "themeZh": "學測作文主題 5",
+  "setLabel": "Set 1",
+  "title": "Describe a time when you spent less time on your phone or took a break from technology.",
+  "cues": [
+   "when it was",
+   "why you did it",
+   "what you did instead",
+   "and explain how you felt about the experience."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "last summer vacation → 3-day phone-free trip w/ my cousins → Hualien mountains, no signal"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "screen time 5 hrs/day before; mom's idea; first day: kept reaching for pocket → FOMO, felt anxious"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "instead → hiking, card games, cooking w/ uncle, stars at night; long talks w/ cousin → learned about her uni life"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "relieved, calmer, slept better; back home → kept notifications off + no phone at dinner; tech = tool, not boss"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a short trip I took last summer, **when** I spent three whole days without my phone. My cousins and I stayed in a small village in the mountains of Hualien, **and** there was almost no signal there.",
+   "**To be honest**, it wasn't completely my choice. **Before the trip**, my screen time was about five hours a day, **so** my mom suggested we leave our phones in the car. **On the first day**, I kept reaching for my pocket **and** worrying that I was missing important messages in my class group chat.",
+   "**However**, things changed quickly. **Instead of** scrolling, we went hiking, played card games, **and** helped my uncle cook dinner. **At night**, we lay on the grass **and** looked at more stars than I had ever seen in Taipei. **What I remember most** is a long conversation with my older cousin about her university life, **which** actually helped me think about my own future.",
+   "**Looking back**, I felt calmer **and** I slept much better than usual. **Since then**, I've kept most notifications turned off, **and** my family doesn't use phones at dinner. **The biggest lesson** was that technology should be a tool, **not** the boss of my life."
+  ],
+  "followUps": [
+   {
+    "q": "Why do many young people find it hard to put down their phones?",
+    "a": "**I think it's mainly because** apps are designed to keep us hooked. **For example**, autoplay and endless feeds never give us a natural place to stop. **On top of that**, teenagers are afraid of missing out on what their friends are doing, **so** they keep checking their group chats."
+   },
+   {
+    "q": "Should schools teach students how to manage their screen time?",
+    "a": "**Yes, I believe they should.** **Just like** schools teach healthy eating, they can teach healthy digital habits. **For instance**, a class could explain how algorithms work **and** let students track their own screen time for a week. **That way**, students learn to control technology **rather than** being controlled by it."
+   },
+   {
+    "q": "Do you think people will use technology more or less in the future?",
+    "a": "**I'm fairly sure** we'll use it more, **because** more and more services, from banking to healthcare, are moving online. **However**, I also think people will become more careful about **how** they use it. **For example**, phone-free cafés and digital detox holidays are already becoming popular."
+   }
+  ]
+ },
+ {
+  "id": "gsat5-2",
+  "theme": "GSAT Essay Topics 5",
+  "themeZh": "學測作文主題 5",
+  "setLabel": "Set 2",
+  "title": "Describe a road or street in your city that you think is dangerous.",
+  "cues": [
+   "where it is",
+   "what it looks like",
+   "why you think it is dangerous",
+   "and explain what could be done to make it safer."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "narrow lane near my school, New Taipei → walk it every day → 'scary street' in our class"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "no sidewalk; scooters parked both sides; delivery bikes + cars squeeze through; morning: 100s of students + parents' cars"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "last winter: friend almost hit by a car backing out of garage; driver didn't see her (umbrella + rain) → shocked, she dropped her bag"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "fix: paint a walking lane, ban parking at school hours, slow-speed zone + raised crossing; students: no phone while walking"
+   }
+  ],
+  "sample": [
+   "**The street I'd like to describe** is a narrow lane next to my high school in New Taipei. I walk along it every single morning, **and** my classmates and I actually call it \"the scary street.\"",
+   "**The main problem is that** there's no sidewalk at all. Scooters are parked on both sides, **so** pedestrians have to walk in the middle of the road. **At the same time**, delivery bikes and cars keep squeezing through, **especially** around seven-thirty, when hundreds of students arrive **and** many parents drop their kids off by car.",
+   "**What made me really aware of the danger** happened last winter. **On a rainy morning**, a car suddenly backed out of a garage **while** my friend was walking past with her umbrella. The driver simply didn't see her, **and** the car stopped only a few centimeters away. She was so shocked that she dropped her schoolbag in a puddle.",
+   "**In my opinion**, a few simple changes could make a huge difference. **For example**, the city could paint a green walking lane, ban parking during school hours, **and** turn the street into a slow-speed zone with a raised crossing. **As for us students**, we should stop looking at our phones while walking there."
+  ],
+  "followUps": [
+   {
+    "q": "Why do you think traffic accidents happen so often in big cities?",
+    "a": "**I think the biggest reason is** that cities are crowded and people are always in a hurry. **When** thousands of cars, scooters, **and** pedestrians share the same roads at rush hour, even a small mistake can cause a crash. **On top of that**, many people are distracted by their phones."
+   },
+   {
+    "q": "Which is more effective for road safety: stricter punishment or better road design?",
+    "a": "**Personally, I think** better design works better in the long run. **Fines** only change behavior when people think they might be caught. **In contrast**, a narrow intersection or a raised crossing slows drivers down **automatically**, every day, **whether or not** a police officer is there."
+   },
+   {
+    "q": "How do you think people will travel around cities in the future?",
+    "a": "**I expect** that more people will rely on public transport, bicycles, **and** maybe self-driving vehicles. **Many cities** are already building more MRT lines and bike lanes. **If** that continues, there will be fewer private cars on the road, **which** should make streets quieter and safer."
+   }
+  ]
+ },
+ {
+  "id": "gsat5-3",
+  "theme": "GSAT Essay Topics 5",
+  "themeZh": "學測作文主題 5",
+  "setLabel": "Set 3",
+  "title": "Describe a time when you found out that some information you had received was wrong.",
+  "cues": [
+   "what the information was",
+   "where you got it from",
+   "how you found out it was wrong",
+   "and explain how you felt about it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Grade 11 → college research → asked an AI chatbot for univs w/ interior design dept"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "neat list, 8 schools, sounded v. confident → copied into my notes → planned visits + applications"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "showed teacher → 'this dept doesn't exist' → checked official sites → 2 fake, 1 closed; deadline for my top choice = next week!"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "embarrassed + a bit scared; lucky; now: AI = starting point → always verify on official sites; taught classmates too"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** something that happened last year, **when** I was in Grade 11 and starting to research universities. I wanted to study interior design, **so** I asked an AI chatbot to list all the universities in Taiwan that offer that program.",
+   "**Within seconds**, it gave me a neat list of eight schools, **and** it sounded extremely confident. I copied the list into my notes **and** even started planning which campuses to visit **and** when to submit my applications.",
+   "**A few days later**, I showed the list to my homeroom teacher, **and** she frowned. **\"This department doesn't exist,\"** she said. **So** I checked each university's official website, **and** I discovered that two departments were completely made up, **while** another had closed years ago. **Even worse**, I realized that the application deadline for my real first choice was the following week!",
+   "**Looking back**, I felt embarrassed **and** a little scared, **because** I had almost missed my chance. **But** I was also lucky to find out in time. **Since then**, I've treated AI answers as a starting point, **not** the final word, **and** I always verify important facts on official sites."
+  ],
+  "followUps": [
+   {
+    "q": "Why do people often believe information they find online?",
+    "a": "**I think one reason is** that online information usually looks very professional. **When** an answer is well written **and** sounds confident, people assume it must be true. **Another reason is** that we're busy, **so** we don't have time to check every fact."
+   },
+   {
+    "q": "Should schools teach students how to check whether information is reliable?",
+    "a": "**Definitely.** **In the age of AI**, knowing how to check sources is just as important as reading and writing. **For example**, students could practice comparing an AI answer with an official website **or** a textbook. **That way**, they'd learn to spot mistakes **before** they make bad decisions."
+   },
+   {
+    "q": "Who should be responsible when an AI tool gives wrong information?",
+    "a": "**It's a tricky question.** **On the one hand**, companies should warn users clearly **and** keep improving their systems. **On the other hand**, users who make important decisions without checking are partly responsible too. **So I'd say** the responsibility should be shared."
+   }
+  ]
+ },
+ {
+  "id": "gsat5-4",
+  "theme": "GSAT Essay Topics 5",
+  "themeZh": "學測作文主題 5",
+  "setLabel": "Set 4",
+  "title": "Describe a trip you took with a group of people.",
+  "cues": [
+   "where you went",
+   "who you went with",
+   "what you did there",
+   "and explain how you felt about traveling with a group."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "8-day tour of Italy, last summer → w/ my parents + ~25 strangers → first time in Europe"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "Rome → Florence → Venice; bus every day, guide Ms. Lin; up at 6:30, 3–4 sites/day; hotels + meals all booked"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "Rome: uncle in our group → wallet stolen near Trevi Fountain → guide called police, translated, sorted it in 1 hr; Colosseum stories = like a movie"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "safe + relaxed, learned a lot; but rushed (30 min in a museum!) → next time: tour w/ free afternoons"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** an eight-day group tour of Italy that I took last summer. I went with my parents **and** about twenty-five other travelers I had never met before, **and** it was my very first trip to Europe.",
+   "**We started in** Rome, **then** moved on to Florence **and** finally Venice. **Every day**, we traveled by tour bus with our guide, Ms. Lin. We usually got up at six-thirty **and** visited three or four sites a day, **while** all the hotels and meals had been booked in advance.",
+   "**The moment I remember most** happened in Rome. A man in our group had his wallet stolen near the Trevi Fountain, **and** he was really upset. **Fortunately**, Ms. Lin stayed calm. She called the police, translated everything, **and** sorted out the problem in about an hour. **Besides that**, her stories about the Colosseum were so vivid that I felt like I was watching a movie.",
+   "**Overall**, I felt safe **and** relaxed, **and** I learned a lot of history. **The only downside** was that the schedule was rushed; we had just thirty minutes in one museum! **So next time**, I'd choose a tour with some free afternoons."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people prefer to travel alone?",
+    "a": "**Mainly because of freedom.** People who travel alone can decide where to go **and** how long to stay without asking anyone. **Some also say** that traveling alone helps them grow, **since** they have to solve problems by themselves, **like** finding their way in a city where they can't read the signs."
+   },
+   {
+    "q": "What makes a good tour guide?",
+    "a": "**In my view**, a good guide needs two things. **First**, they should know the history and culture well **and** tell it as a story, not a list of dates. **Second**, they need to stay calm and helpful when something goes wrong, **because** that's exactly when travelers depend on them most."
+   },
+   {
+    "q": "How has the Internet changed the way people plan trips?",
+    "a": "**It's changed things completely.** **These days**, people can book flights, compare hotels, **and** read thousands of reviews in an evening. **As a result**, more travelers feel confident enough to plan trips on their own. **On the other hand**, there's so much information that planning can actually feel overwhelming."
+   }
+  ]
+ },
+ {
+  "id": "gsat5-5",
+  "theme": "GSAT Essay Topics 5",
+  "themeZh": "學測作文主題 5",
+  "setLabel": "Set 5",
+  "title": "Describe a famous person or group you admire.",
+  "cues": [
+   "who this person or group is",
+   "how you first learned about them",
+   "what they are famous for",
+   "and explain why you admire them."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "SEVENTEEN → 13-member K-pop boy group, debut 2015 → fan since jr high"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "1st heard: classmate shared dance video → watched 10× ; famous for synchronized dance + members write/produce songs + funny variety show"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "behind-the-scenes clip: rehearsing late at night, sweating, still smiling → that night I finished math homework instead of quitting"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "admire: hard work + teamwork (13 people, 1 goal) + positive lyrics → model for my own studies; but keep fandom balanced"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** SEVENTEEN, a thirteen-member K-pop boy group that debuted in 2015. **I've been** a fan since junior high, **and** they're still the group I listen to most.",
+   "**I first learned about them when** a classmate showed me one of their dance videos. **To be honest**, I watched it about ten times in a row! **They're best known for** their perfectly synchronized choreography, **but** they're **also** famous for writing **and** producing many of their own songs, **as well as** for a very funny variety show.",
+   "**What really made me admire them, though, was** a behind-the-scenes clip. It showed the members rehearsing late at night, completely soaked in sweat, **yet** still joking with each other. **That same evening**, I was about to give up on a difficult math assignment, **but** I thought of that video **and** finished it instead.",
+   "**So the main reason I admire them is** their combination of hard work **and** teamwork. Thirteen people with different personalities manage to work toward one goal, **which** isn't easy at all. **On top of that**, their lyrics are positive **and** comforting. **That said**, I try to keep my fandom balanced, **so** it motivates me rather than distracts me."
+  ],
+  "followUps": [
+   {
+    "q": "Why do so many teenagers admire celebrities?",
+    "a": "**I think it's mainly because** celebrities seem to live exciting lives that teenagers dream about. **Also**, teenagers are still figuring out who they want to be, **so** they look for people to copy, **whether it's** a singer's fashion style **or** an athlete's training habits. Social media makes stars feel closer, **which** strengthens that admiration."
+   },
+   {
+    "q": "Do you think celebrities have a responsibility to be good role models?",
+    "a": "**To some extent, yes.** **Since** millions of young people follow them, their words **and** actions have a huge influence. **For example**, if a famous singer talks openly about stress, fans may feel braver about asking for help. **However**, celebrities are human too, **so** we shouldn't expect them to be perfect."
+   },
+   {
+    "q": "How has social media changed the relationship between stars and fans?",
+    "a": "**It has made the relationship much more direct.** **In the past**, fans could only see stars on TV **or** in magazines. **Now**, idols post daily updates **and** even reply to comments, **so** fans feel personally connected. **The downside is that** fans may expect constant contact **and** sometimes forget that stars deserve privacy."
+   }
+  ]
+ },
+ {
+  "id": "gsat5-6",
+  "theme": "GSAT Essay Topics 5",
+  "themeZh": "學測作文主題 5",
+  "setLabel": "Set 6",
+  "title": "Describe an app or website you use almost every day.",
+  "cues": [
+   "what it is",
+   "how you first started using it",
+   "what you use it for",
+   "and explain how it has affected your life."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Instagram → use ~1 hr/day → since 1st year of sr high"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "classmates created class account → joined; follow illustrators, museums; save posts in 'Inspiration' folder; DMs w/ classmates re homework"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "college portfolio last semester → stuck on theme → scrolled saved posts → watercolor city series → art teacher: 'most personal piece'"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "positive: ideas + friends; negative: comparison, late nights → now app timer 60 min, phone outside bedroom"
+   }
+  ],
+  "sample": [
+   "**The app I'd like to talk about is** Instagram, **which** I use for about an hour every day. **I've been using it since** my first year of senior high, **so** it's become part of my routine.",
+   "**I actually started because** my classmates created an account for our class, **and** I didn't want to miss any announcements. **These days, though**, I mainly use it for two things. **First**, I follow illustrators **and** museums **and** save the posts I like in a folder called 'Inspiration'. **Second**, I message my classmates about homework **and** group projects.",
+   "**One example really shows how useful it is.** **Last semester**, I was building my college portfolio, **but** I was completely stuck on a theme. **So** I scrolled through my saved posts **and** noticed that I kept saving pictures of old streets. **That gave me the idea for** a watercolor series about my city, **and** my art teacher said it was my most personal work.",
+   "**Overall**, Instagram has affected my life in a positive way, **since** it gives me ideas **and** keeps me close to my friends. **Having said that**, I used to compare myself with others **and** stay up too late. **That's why** I now use a sixty-minute app timer **and** leave my phone outside my bedroom at night."
+  ],
+  "followUps": [
+   {
+    "q": "Why do you think young people are moving from Facebook to apps like Instagram and TikTok?",
+    "a": "**I think it's mostly about format.** Facebook feels like a place for long posts **and** family updates, **whereas** Instagram **and** TikTok focus on photos **and** short videos, **which** are quicker to enjoy. **Besides**, young people want their own space, **and** many of their parents **and** relatives are already on Facebook."
+   },
+   {
+    "q": "Should parents limit how much time their children spend on social media?",
+    "a": "**For younger children, definitely.** They can't control their own screen time yet. **But for teenagers**, I think a strict ban often backfires, **because** they just use their phones secretly. **A better approach would be** to agree on rules together, **like** no phones at dinner **or** after eleven p.m., **so** teenagers learn self-control."
+   },
+   {
+    "q": "How might social media change in the next ten years?",
+    "a": "**My guess is that** it will become even more personalized **and** more mixed with AI. **For instance**, apps might create videos specially for each user. **On the other hand**, I think governments will introduce stricter rules to protect teenagers, **such as** age checks **and** daily time limits."
+   }
+  ]
+ },
+ {
+  "id": "gsat5-7",
+  "theme": "GSAT Essay Topics 5",
+  "themeZh": "學測作文主題 5",
+  "setLabel": "Set 7",
+  "title": "Describe a club or team you joined.",
+  "cues": [
+   "what club or team it was",
+   "when and why you joined it",
+   "what you did there",
+   "and explain how you felt about being a member."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "school cycling club → joined 1st semester of sr high → 1 of only 3 girls"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "why: wanted exercise after sitting all day + brother's old bike; activities: Sat rides on riverside path, bike repair lessons, 1 long trip/term"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "ride to Tamsui → chain broke halfway → 2 seniors stopped, fixed it, waited → shared ice cream at the end, sunset"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "nervous at first (boys doubted me) → now 'one of the team'; fitter, calmer before exams, real friends"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** my school's cycling club, **which** I joined in my first semester of senior high. **To my surprise**, I was one of only three girls in the whole club.",
+   "**I joined mainly because** I was sitting in class all day **and** needed some exercise, **and** my brother had just given me his old bike. **Every Saturday**, we ride along the riverside bike path. **Besides that**, the seniors teach us how to repair our bikes, **and** once a term we go on a long trip.",
+   "**The ride I remember most** was the one to Tamsui. **Halfway there**, my chain suddenly broke, **and** I thought I'd have to take the MRT home. **But** two seniors stopped, fixed it in ten minutes, **and** waited for me **even though** they could have kept going. **At the end**, we all shared ice cream **and** watched the sunset by the river.",
+   "**At first**, I felt a bit nervous, **because** some boys doubted that a girl could keep up. **Now, though**, I really feel like one of the team. **On top of that**, I'm fitter **and** calmer before exams, **and** I've made friends I would never have met otherwise."
+  ],
+  "followUps": [
+   {
+    "q": "Why do you think some clubs attract more boys or more girls?",
+    "a": "**Partly because of tradition.** **For example**, sports like cycling are often seen as boys' activities, **while** gardening is seen as a girls' hobby. **Once** a club is mostly one gender, others may feel uncomfortable joining. **I think** schools could break this cycle by promoting every club to everyone."
+   },
+   {
+    "q": "Should students choose clubs that help them get into university?",
+    "a": "**It depends on the student.** If someone already knows what they want to study, a related club can help them explore that field **and** build a portfolio. **However**, if a student joins only for their application, they might feel stressed **and** bored. **Ideally**, a club should be something you'd enjoy even without any reward."
+   },
+   {
+    "q": "What skills can young people learn from being part of a team?",
+    "a": "**Quite a lot, actually.** **The most obvious one is** cooperation, **because** team members have to work toward the same goal. **They also learn** responsibility, **since** others depend on them to show up **and** do their part. **Finally**, they learn how to handle conflict, **which** is useful in any future job."
+   }
+  ]
+ },
+ {
+  "id": "gsat5-8",
+  "theme": "GSAT Essay Topics 5",
+  "themeZh": "學測作文主題 5",
+  "setLabel": "Set 8",
+  "title": "Describe a time when something unexpected happened and changed your plans.",
+  "cues": [
+   "what you had planned to do",
+   "what unexpected thing happened",
+   "how you dealt with it",
+   "and explain how you felt about the experience."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "last spring → class trip to Kenting, 3 days → planned for 2 months, I was organizer"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "booked minsu, snorkeling, night market list; night before: my younger brother fever → parents away → I had to stay"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "handed plans to vice-leader → video calls; took bro to clinic, cooked porridge; friends sent photos + kept a seat at dinner on screen"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "disappointed → then proud; learned: plans change, family first, a good plan doesn't depend on 1 person"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a class trip to Kenting last spring. **I had been planning it for** about two months, **because** I was the organizer, **and** I was really looking forward to it.",
+   "**Everything was ready.** We had booked a guesthouse **and** a snorkeling tour, **and** I'd even made a list of night-market stalls. **But the night before we left**, my younger brother suddenly got a high fever. My parents were away on a business trip, **so** I realized I had to stay home **and** take care of him.",
+   "**So what I did was** hand all my plans to our vice-leader, **and** we kept in touch through video calls. **Meanwhile**, I took my brother to a clinic **and** cooked him rice porridge. **The sweetest part was that** my friends kept sending me photos, **and** at dinner they even put my face on a phone screen **and** gave it a seat at the table!",
+   "**At first**, I felt really disappointed **and** a bit sorry for myself. **Looking back, though**, I'm proud of the decision. **It taught me** that plans can change at any moment, that family comes first, **and** that a good plan shouldn't depend on just one person."
+  ],
+  "followUps": [
+   {
+    "q": "How do people usually react when their plans suddenly change?",
+    "a": "**It really depends on their personality.** Some people get frustrated **and** focus on what they've lost, **while** others quickly look for a plan B. **In my experience**, people who stay calm usually find a better solution, **because** panic makes it hard to think clearly."
+   },
+   {
+    "q": "Is it important for young people to learn to deal with disappointment?",
+    "a": "**Absolutely.** **Sooner or later**, everyone fails an exam, loses a competition, **or** misses an opportunity. **If** young people learn to handle small disappointments at school, they'll be much stronger when bigger problems come later, **such as** a job rejection. **In a way**, disappointment is part of growing up."
+   },
+   {
+    "q": "Should students take part in competitions even if they might not win?",
+    "a": "**Yes, I think so.** **The main benefit isn't** the prize **but** the process. **Preparing for** a competition teaches discipline **and** teamwork, **and** performing in front of judges builds confidence. **Besides**, losing can show you exactly what to improve, **which** is valuable in itself."
+   }
+  ]
+ },
+ {
+  "id": "gsat5-9",
+  "theme": "GSAT Essay Topics 5",
+  "themeZh": "學測作文主題 5",
+  "setLabel": "Set 9",
+  "title": "Describe a video you watched online that you found interesting.",
+  "cues": [
+   "what the video was about",
+   "when and where you watched it",
+   "why it became popular",
+   "and explain why you found it interesting."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "short video → student painting a mural, time-lapse, 3 min → saw it last month"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "on the MRT to school, sister sent link; blank grey wall → colorful street scene, old Taipei, in 2 weeks"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "went viral: 2M views, news; reasons: satisfying time-lapse + real student + neighbors helped paint"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "inspired me → patience + small acts change a place; signed up for school mural project"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a short video I watched about a month ago. It showed a high school student painting a huge mural, **and** it was filmed as a time-lapse, **so** the whole project was squeezed into about three minutes.",
+   "**I watched it on the MRT** on my way to school, **because** my sister had sent me the link with the message \"You have to see this!\" **At the beginning**, there was just a dull grey wall, **but** by the end it had turned into a colorful street scene of old Taipei.",
+   "**As for why it became so popular**, I think there were a few reasons. **First of all**, time-lapse videos are really satisfying to watch. **On top of that**, the artist was a real teenager, not a professional, **and** some neighbors even joined in to help. **As a result**, it got around two million views **and** was even reported on the news.",
+   "**What I found most interesting was** the patience behind it. It took her two weeks of hard work, **and yet** we only saw three minutes. **It reminded me that** small acts can really change a place, **so** I actually signed up for my school's mural project afterwards."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some videos go viral while others don't?",
+    "a": "**I think** it's mostly about emotion. Videos that make people laugh, cry **or** feel amazed are much more likely to be shared. **Timing also matters**, **because** a video about a hot topic spreads faster. **Of course**, luck plays a part too, **since** the algorithm decides who sees what."
+   },
+   {
+    "q": "Is it a good idea for teenagers to become famous online?",
+    "a": "**It's a double-edged sword.** **On the one hand**, it can build confidence **and** even open doors to new opportunities. **On the other hand**, teenagers may not be ready for the pressure **or** the negative comments. **So** I'd say a little attention is fine, **but** parents should help them keep it in perspective."
+   },
+   {
+    "q": "How has social media changed the way artists share their work?",
+    "a": "**Dramatically.** **In the past**, artists needed galleries **or** publishers to reach an audience. **Nowadays**, anyone can post their work **and** get feedback from all over the world within hours. **The downside is that** artists may start creating for likes **rather than** for themselves."
+   }
+  ]
+ },
+ {
+  "id": "gsat5-10",
+  "theme": "GSAT Essay Topics 5",
+  "themeZh": "學測作文主題 5",
+  "setLabel": "Set 10",
+  "title": "Describe a time when you saw someone help a stranger in a public place.",
+  "cues": [
+   "where and when it happened",
+   "who helped and who was helped",
+   "what the person did",
+   "and explain how you felt about it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "last winter → crowded bus, rush hour, raining → saw teen boy help an old lady"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "lady: heavy shopping bags + umbrella, bus braked → bags fell, oranges everywhere; people just stared/phones"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "boy (my age, uniform) → picked up oranges, gave seat, carried bags off bus, walked her to the crossing in rain"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "touched + a bit ashamed (I hesitated) → lesson: don't wait for others; now first to act"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** something I saw on a bus last winter. It was rush hour **and** it was pouring with rain, **so** the bus was absolutely packed.",
+   "An elderly lady was standing near the front, holding a heavy shopping bag **and** a wet umbrella. **Suddenly** the driver braked hard, **and** her bag fell over, sending oranges rolling all over the floor. **Strangely enough**, most people just stared **or** kept looking at their phones, **as if** nothing had happened.",
+   "**Then** a boy about my age, still in his school uniform, jumped up **and** started picking up the oranges one by one. **After that**, he gave her his seat, **and** when she got off, he carried her bags **and** walked her all the way to the crossing, even though he got soaked.",
+   "**To be honest**, I felt touched **but** also a bit ashamed, **because** I had hesitated **instead of** helping. **What I learned that day is that** we shouldn't wait for someone else to act. **Since then**, I've tried to be the first person to offer help. **And honestly**, it made the rest of that rainy day feel a lot warmer."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people hesitate to help strangers?",
+    "a": "**I think** it's partly the bystander effect: **when** there are many people around, everyone assumes someone else will help. **Some people** are also afraid of being misunderstood **or** filmed **and** criticized online. **Shyness** plays a role too, especially among teenagers. **So** I think it's more about fear than about not caring."
+   },
+   {
+    "q": "Should public transport have special seats for people in need?",
+    "a": "**On balance, yes.** Special seats are a clear reminder, **especially** for busy commuters who are glued to their phones. **However**, I think the rules should be explained better, **because** not every need is visible, **and** nobody should be shouted at for using one. A friendly announcement would go a long way."
+   },
+   {
+    "q": "How can schools encourage students to be more considerate?",
+    "a": "**One way is** through service learning, **such as** volunteering at hospitals **or** helping younger students. **Another idea is** to discuss real cases in class, **like** viral videos about seat conflicts, **so that** students can think about how they would react **and** why. **In the end**, kindness is a habit you have to practice."
+   }
+  ]
+ },
+ {
+  "id": "gsat6-1",
+  "theme": "GSAT Essay Topics 6",
+  "themeZh": "學測作文主題 6",
+  "setLabel": "Set 1",
+  "title": "Describe a YouTuber or online content creator you enjoy watching.",
+  "cues": [
+   "who the creator is",
+   "what kind of content they make",
+   "how you found their channel",
+   "and explain why you enjoy watching them."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "science YouTuber → explains everyday science, ~10 min videos → watch 2–3 a week"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "topics: why bubble tea pearls chewy, how typhoons form; cartoons + home experiments; calm voice"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "found: physics teacher played one in class → typhoon week → I binge-watched 10 that night"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "why I like: makes hard ideas simple, checks facts + lists sources, inspired me to join science fair"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a science YouTuber I've been watching for about a year. He makes short videos, usually around ten minutes long, **and** I watch two or three of them every week. **Honestly**, I look forward to his uploads more than any TV show.",
+   "**Basically**, he explains the science behind everyday things, **like** why bubble tea pearls are chewy **or** how typhoons form. He uses simple cartoons **and** does little experiments in his kitchen, **and** he has a really calm voice, **which** makes complicated topics feel easy.",
+   "**I first came across** his channel in my physics class. **It was** typhoon season, **so** our teacher played one of his videos about how typhoons get their energy from warm seawater. I found it so fascinating **that** I went home **and** watched about ten more videos that same night. **Since then**, I've been a loyal subscriber.",
+   "**The main reason I enjoy** his channel is that he makes difficult ideas simple without making them wrong. **On top of that**, he always lists his sources, **which** I think is rare online. **To be honest**, he's the reason I joined my school's science fair this year."
+  ],
+  "followUps": [
+   {
+    "q": "Why do so many young people want to become YouTubers?",
+    "a": "**I think** it's because the job looks fun **and** free. You can be your own boss, film what you like **and** maybe become famous. **Also**, the cost of starting is tiny, **since** all you need is a phone. **Of course**, what they don't see is how few creators actually make a living."
+   },
+   {
+    "q": "Do you think online creators have a responsibility to check the information they share?",
+    "a": "**Absolutely.** **When** a creator has millions of followers, a single false claim can spread incredibly fast, **especially** about health **or** money. **So** I believe they should check their facts **and** show their sources, **just like** journalists are expected to. Platforms should also label misleading videos more clearly."
+   },
+   {
+    "q": "Will online videos replace traditional TV in the future?",
+    "a": "**To a large extent, yes.** Young people already watch far more YouTube than TV, **because** they can choose what to watch **and** when. **However**, I don't think TV will disappear completely. Live events **like** elections **or** big sports games still bring families together in front of one screen."
+   }
+  ]
+ },
+ {
+  "id": "gsat6-2",
+  "theme": "GSAT Essay Topics 6",
+  "themeZh": "學測作文主題 6",
+  "setLabel": "Set 2",
+  "title": "Describe a time when you faced a difficult situation and dealt with it successfully.",
+  "cues": [
+   "when and where it happened",
+   "what the difficult situation was",
+   "how you dealt with it",
+   "and explain what you learned from the experience."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "last summer → first solo trip, Tokyo → last night, Shinjuku Station"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "phone died → no map, no ticket, no hotel address; huge station, Japanese signs, getting dark → panic"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "stood frozen 20 min → asked old couple, simple Eng + gestures → power bank + walked me to platform"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "asking = courage, not weakness; now: always carry charger + paper address; talk to teachers when stuck"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** something that happened on my first solo trip, to Tokyo, last summer. **It was** my last night there, **and** I was in Shinjuku Station, **which** is one of the busiest stations in the world.",
+   "**The problem was that** my phone suddenly died. My map, my train pass **and** even my hotel's address were all on it. **On top of that**, I couldn't read the Japanese signs, **and** it was getting dark. **To be honest**, I panicked **and** just stood next to a pillar for about twenty minutes.",
+   "**In the end**, I realized I couldn't solve it on my own, **so** I took a deep breath **and** asked an elderly couple for help, using simple English **and** a lot of gestures. **Luckily**, they lent me their power bank **and** even walked me all the way to the right platform.",
+   "**What I learned is that** asking for help isn't a sign of weakness. **It actually takes courage.** **These days**, I always carry a charger **and** a paper copy of important addresses, **and** I'm much more willing to talk to my teachers when I'm stuck on something at school."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some young people find it hard to ask for help?",
+    "a": "**I think** many of them are afraid of looking weak **or** stupid, **especially** in front of their classmates. **Some** also feel they shouldn't bother busy adults. **On top of that**, social media makes everyone else's life look perfect, **so** admitting you're struggling can feel embarrassing."
+   },
+   {
+    "q": "Is it better for teenagers to solve problems by themselves or with help from adults?",
+    "a": "**It depends on** the problem. **For small things**, like planning homework **or** a disagreement with a friend, solving it alone builds independence. **But for serious issues**, such as bullying **or** mental stress, getting help from adults is far more sensible, **because** they have experience **and** resources teenagers don't."
+   },
+   {
+    "q": "How can schools help students who feel overwhelmed?",
+    "a": "**First of all**, schools should make counselors easy to reach, **for example** through online booking. **Secondly**, teachers could spread big tests more evenly **so that** students aren't hit by five exams in one week. **Finally**, short lessons on stress management would teach students that feeling overwhelmed is normal **and** manageable."
+   }
+  ]
+ },
+ {
+  "id": "gsat6-3",
+  "theme": "GSAT Essay Topics 6",
+  "themeZh": "學測作文主題 6",
+  "setLabel": "Set 3",
+  "title": "Describe a time when something unexpected happened and you had to react quickly.",
+  "cues": [
+   "when and where it happened",
+   "what the unexpected situation was",
+   "how you reacted",
+   "and explain what you learned from the experience."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "last Dec → school Christmas party, gym → I = organizer (Gr 11)"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "lights sparked → power out → small fire by stage → 100s of Ss screaming, pushing"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "grabbed mic (battery speaker) → 'walk to side doors' → 2 teachers + extinguisher → classmates guide juniors → 3 minor injuries"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "take every detail seriously; calmer than I thought → now always Plan B + check exits first"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** something that happened last December, **when** I was in charge of our school's Christmas party. **It was held** in the gym, **and** there were a few hundred students there, dancing **and** watching performances.",
+   "**Halfway through the evening**, a string of lights near the stage sparked, **and** suddenly the power went out. **Then** a small fire started, **and** people began screaming **and** pushing toward the exits. **To be honest**, I was terrified, **but** I knew I had to do something.",
+   "**So** I grabbed a microphone that was connected to a battery speaker **and** told everyone to walk slowly to the side doors. **At the same time**, two teachers put out the fire with an extinguisher, **and** some of my classmates helped the younger students get out. **In the end**, only three people had minor injuries, **which** was a huge relief.",
+   "**What I learned is that** you have to take every detail seriously when you organize an event. **Looking back**, if we had checked the wiring, it might never have happened. **These days**, I always prepare a Plan B **and** check where the exits are before any event starts."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people panic in emergencies while others stay calm?",
+    "a": "**I think** it mostly comes down to experience **and** training. **People who** have practiced, **like** firefighters **or** nurses, know exactly what to do, **so** their brains don't freeze. **On the other hand**, someone facing a crisis for the first time has no plan, **and** fear simply takes over."
+   },
+   {
+    "q": "Should schools hold more emergency drills?",
+    "a": "**Definitely.** **At the moment**, many schools only hold one earthquake drill a year, **and** students often treat it as a joke. **If** drills were more realistic **and** covered fires **or** medical emergencies too, students would remember the steps **and** react much faster when something actually happens."
+   },
+   {
+    "q": "Who should be responsible for safety at public events?",
+    "a": "**Mainly** the organizers, **because** they choose the venue **and** know how many people are coming. **However**, I'd say safety is everyone's job. **For example**, guests should notice where the exits are **and** follow instructions, **rather than** filming the chaos on their phones."
+   }
+  ]
+ },
+ {
+  "id": "gsat6-4",
+  "theme": "GSAT Essay Topics 6",
+  "themeZh": "學測作文主題 6",
+  "setLabel": "Set 4",
+  "title": "Describe a hobby or activity that you are passionate about.",
+  "cues": [
+   "what it is",
+   "when and how you started it",
+   "what you have done to get better at it",
+   "and explain why you are so passionate about it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "basketball → started Gr 3, school court, first shot → 'swish'"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "shy in class ↔ confident on court; teamwork → 5 players = 1 team"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "practice 1 hr before school, free throws; videos + training journal; sprained ankle → 2 months rehab"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "true self + not afraid to fail → want to coach kids someday"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** basketball, **which** has been my passion **since** I was in third grade. **I still remember** making my first shot on the school court during recess **and** hearing the ball swish through the net. **From that moment on**, I was hooked.",
+   "**What's interesting is that** I'm actually quite shy in class. **But** on the court, I feel like a completely different person, much braver **and** louder. **I think** that's **because** basketball is all about teamwork, **so** I don't feel alone out there.",
+   "**To get better**, I go to the court about an hour before school **and** practice free throws. I **also** watch professional games **and** write down what the players do in a training journal. **Last year**, I sprained my ankle, **which** was really frustrating, **but** I did two months of rehab **and** came back stronger.",
+   "**The main reason I'm so passionate about it** is that it lets me be my true self. **It has also taught me** not to be afraid of failing. **Someday**, I'd love to coach young kids, **so that** they can feel what I felt when I made my first shot."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people give up their hobbies when they grow up?",
+    "a": "**Mostly because of** time. **Once** people start working **or** have a family, hobbies feel less important than paying the bills. **Another reason is that** adults are often afraid of looking silly as beginners, **so** they stop trying new things **instead of** enjoying the process."
+   },
+   {
+    "q": "Should parents make children continue an activity they want to quit?",
+    "a": "**I'd say it depends on** why the child wants to quit. **If** it's just because practice has become hard, parents should encourage them to continue for a while, **since** pushing through difficulty is an important lesson. **But if** the child really hates it, forcing them can kill their interest completely."
+   },
+   {
+    "q": "Are team activities or individual activities better for young people?",
+    "a": "**Both have value.** Team activities teach communication **and** how to handle winning **and** losing together. **On the other hand**, individual activities like music **or** painting build patience **and** self-discipline. **Ideally**, young people should try one of each **and** see which suits their personality."
+   }
+  ]
+ },
+ {
+  "id": "gsat6-5",
+  "theme": "GSAT Essay Topics 6",
+  "themeZh": "學測作文主題 6",
+  "setLabel": "Set 5",
+  "title": "Describe a trip you took after a long period of staying at home.",
+  "cues": [
+   "where you went",
+   "who you went with",
+   "what you did there",
+   "and explain how you felt about the trip."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "summer after borders reopened → Penghu (outlying island) → w/ family, 1st trip in 3 yrs"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "before: online classes, stuck at home → bored, restless; booked tickets the day restrictions lifted"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "beach packed! → rented scooters, quiet bay instead; snorkeling, sunset, seafood; saw plastic waste on beach"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "felt free + close to family; but crowds/litter → now travel off-peak, bring reusable bottle"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** a family trip to Penghu, **which is** an outlying island off Taiwan's west coast. **We went** the summer after travel restrictions were lifted, **and** it was our first trip together in about three years.",
+   "**Before that**, I had been stuck at home for months with online classes, **so** I felt really restless. **In fact**, my dad booked the plane tickets on the very day the restrictions ended. **I guess** we were all desperate to get out.",
+   "**When we arrived**, the main beach was absolutely packed, **so** we rented scooters **and** found a quiet little bay instead. **We spent** the day snorkeling, watching the sunset **and** eating fresh seafood. **The only thing that bothered me** was the plastic bottles we saw on the sand.",
+   "**Overall**, I felt free **and** much closer to my family. **At the same time**, the crowds **and** the litter made me think. **These days**, I prefer traveling in the off-peak season, **and** I always bring my own water bottle, **so that** I'm part of the solution, not the problem."
+  ],
+  "followUps": [
+   {
+    "q": "Why do people like to travel to the same popular places at the same time?",
+    "a": "**Partly because of** holidays. **Most people** only have time off during national holidays, **so** everyone travels at once. **Social media also plays a big role**. **When** a beach **or** café goes viral, people want to take the same photo, **so** they all head to the same spot."
+   },
+   {
+    "q": "What can governments do to reduce overtourism?",
+    "a": "**One option is to** limit visitor numbers at fragile places, **for example** by requiring online reservations. **Another is to** promote lesser-known destinations, **so that** tourists spread out. **Governments could also** charge a small tourist tax **and** use the money to clean beaches **and** improve public transport."
+   },
+   {
+    "q": "Do you think the pandemic changed the way people travel?",
+    "a": "**Yes, in some ways.** **Many people** now value nature **and** open spaces more than shopping malls. **Also**, remote work allows some people to travel during weekdays, **which** reduces weekend crowds. **However**, I think a lot of people have gone back to their old habits **now that** life is normal again."
+   }
+  ]
+ },
+ {
+  "id": "gsat6-6",
+  "theme": "GSAT Essay Topics 6",
+  "themeZh": "學測作文主題 6",
+  "setLabel": "Set 6",
+  "title": "Describe a movie you watched recently that you enjoyed.",
+  "cues": [
+   "what the movie was",
+   "where and with whom you watched it",
+   "what it was about",
+   "and explain why you enjoyed it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "last month → animated film → Ximending theater, w/ 3 classmates, Sat afternoon"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "story: girl + grandfather, road trip → memories, family; beautiful animation, music"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "big screen + sound → goosebumps; whole audience laughed/cried; after → bubble tea, discussed ending 2 hrs"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "made me call my grandpa; theater = shared emotion > laptop at home"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** an animated film I watched last month. **I went with** three classmates to a theater in Ximending on a Saturday afternoon, **mainly because** we had all finished our exams **and** wanted to celebrate.",
+   "**The movie was about** a girl **who** goes on a road trip with her grandfather **and** slowly learns about his past. **What impressed me most** was the animation, **which** looked like a painting, **and** the music, **which** was really moving.",
+   "**Watching it on the big screen** made a huge difference. **During** one scene with a thunderstorm, the sound was so powerful that I got goosebumps. **And** the whole audience laughed **and** cried at the same moments, **which** made it feel like a shared experience. **Afterwards**, we went for bubble tea **and** talked about the ending for almost two hours.",
+   "**The main reason I enjoyed it** is that it reminded me how important family is. **In fact**, I called my grandpa that evening. **It also convinced me** that some movies really deserve to be seen in a theater **rather than** on a laptop at home."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people still go to movie theaters when they can stream films at home?",
+    "a": "**Mainly for the experience.** A theater has a huge screen **and** surround sound **that** most homes can't match. **Besides**, going to the cinema is a social event: you go with friends, have dinner **and** talk about the movie afterwards. **For many people**, it's a special night out, not just watching a film."
+   },
+   {
+    "q": "Do you think streaming platforms will replace movie theaters in the future?",
+    "a": "**I don't think so**, at least not completely. **Streaming will probably** take over smaller films **and** series, **but** big blockbusters **and** animated films will still need the big screen. **In my opinion**, theaters will survive by offering things you can't get at home, **like** IMAX, special premieres **and** comfortable seats."
+   },
+   {
+    "q": "How have streaming services changed the way young people watch movies?",
+    "a": "**They've changed it a lot.** **Young people** now watch on their phones, often in short pieces, **for example** on the MRT. **Many** also binge-watch a whole series in one weekend. **On the positive side**, they discover films from all over the world, **but the downside is that** they rarely give a movie their full attention."
+   }
+  ]
+ },
+ {
+  "id": "gsat6-7",
+  "theme": "GSAT Essay Topics 6",
+  "themeZh": "學測作文主題 6",
+  "setLabel": "Set 7",
+  "title": "Describe a park or green space you like to visit.",
+  "cues": [
+   "where it is",
+   "what it looks like",
+   "what you usually do there",
+   "and explain why you like visiting it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Daan Forest Park → Taipei, 10 min from home by MRT → go most weekends"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "huge green space; tall trees, pond w/ turtles + herons; playground one corner; jogging path around"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "Sun morning: jog 2 laps w/ dad → sit by pond, bubble tea; after exams → lie on grass, no phone, birds"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "city = noise + screens → park = recharge; free; reminds me nature matters even in a big city"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** Daan Forest Park in Taipei. **It's only** about ten minutes from my home by MRT, **so** I go there almost every weekend, **especially when** I need a break from studying.",
+   "**The park is** a huge green space right in the middle of the city. **There are** tall trees everywhere, a pond **where** you can see turtles **and** sometimes herons, **and** a jogging path **that** goes all the way around. **In one corner**, there's a playground for kids, **but** most of the park is quite natural.",
+   "**What I usually do is** go jogging with my dad on Sunday mornings. We run two laps **and then** sit by the pond with a cup of bubble tea. **I remember** one afternoon after my final exams, I just lay on the grass for an hour **without** checking my phone **and** listened to the birds. **It felt** like pressing a reset button.",
+   "**The main reason I love it** is that Taipei is full of noise **and** screens, **so** the park is the place **where** I can recharge. **On top of that**, it's completely free. **It also reminds me that** nature matters, even in a big, busy city."
+  ],
+  "followUps": [
+   {
+    "q": "Why are parks important in big cities?",
+    "a": "**Mainly because** they give people a break. **City life** is noisy **and** stressful, **and** many apartments are small. **Parks** offer fresh air **and** space to exercise **or** just sit quietly. **On top of that**, trees cool the city down in summer, **which** matters a lot in a hot place **like** Taipei."
+   },
+   {
+    "q": "Should parks have more facilities, or should they stay natural?",
+    "a": "**I think a balance is best.** **Some** facilities, **like** playgrounds **and** clean toilets, make parks useful for families. **However**, if we fill every corner with equipment, we lose the peace **that** people come for. **So** I'd keep most of the area natural **and** put facilities in one section."
+   },
+   {
+    "q": "How can communities encourage people to use parks more?",
+    "a": "**One good way is** to hold events, **such as** weekend markets, outdoor concerts **or** community gardening days. **These** give people a reason to come **and** meet their neighbors. **Another idea is** better lighting **and** shade, **so that** people can use the park in the evening **and** during hot summers."
+   }
+  ]
+ },
+ {
+  "id": "gsat6-8",
+  "theme": "GSAT Essay Topics 6",
+  "themeZh": "學測作文主題 6",
+  "setLabel": "Set 8",
+  "title": "Describe a course or subject you would like to study in the future.",
+  "cues": [
+   "what the course is",
+   "what you would learn in it",
+   "how you would study it",
+   "and explain why you would like to study it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "media literacy & fact-checking course → not offered at my school yet → hope to take in college"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "learn: check sources, spot bias, edited photos/videos, AI-made content; tools → reverse image search"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "last yr: grandma forwarded fake 'earthquake warning' on LINE → whole family panicked → turned out false"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "want to protect family + myself; future job (journalist?); internet = endless info → need a filter"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a course on media literacy **and** fact-checking. **Unfortunately**, my school doesn't offer it yet, **so** I'm hoping to take it when I go to university.",
+   "**In this course**, I'd learn how to check where information comes from, how to spot bias in news reports, **and** how to tell whether a photo **or** video has been edited. **I'd also like to** learn how to recognize content made by AI. **I imagine** we'd practice with real tools, **such as** reverse image search, **rather than** just reading textbooks.",
+   "**The reason it matters to me** goes back to last year. My grandma forwarded a so-called earthquake warning in our family LINE group, **and** everyone panicked for a whole evening. **It turned out** the message was completely fake. **That's when I realized** how easily even smart people can be fooled.",
+   "**So I'd like to study it** for two reasons. **First**, I want to protect my family **and** myself from fake news. **Second**, I'm thinking about becoming a journalist, **and** this would be an essential skill. **The internet** gives us endless information, **so** we really need a good filter."
+  ],
+  "followUps": [
+   {
+    "q": "Should schools let students choose more of their own subjects?",
+    "a": "**Yes, to some extent.** **When** students pick subjects they're interested in, they usually work harder **and** learn more. **However**, teenagers don't always know what they'll need later, **so** I think schools should keep core subjects like math **and** languages **and** let students choose the rest."
+   },
+   {
+    "q": "What skills do you think schools fail to teach?",
+    "a": "**I'd say** practical life skills. **For example**, many students graduate without knowing how to manage money, check information online **or** handle conflicts. **These skills** aren't tested in exams, **so** they're often ignored, **but** they're **actually** what we need most in daily life."
+   },
+   {
+    "q": "How has technology changed the way students learn?",
+    "a": "**It's changed almost everything.** Students can now watch lectures online, get instant feedback from apps **and** ask AI to explain difficult ideas. **The upside is** that learning is more flexible. **The downside is that** it's easy to get distracted **or** rely on technology **instead of** thinking for ourselves."
+   }
+  ]
+ },
+ {
+  "id": "gsat6-9",
+  "theme": "GSAT Essay Topics 6",
+  "themeZh": "學測作文主題 6",
+  "setLabel": "Set 9",
+  "title": "Describe a rule at your school that you would like to change.",
+  "cues": [
+   "what the rule is",
+   "why the school has this rule",
+   "how you would change it",
+   "and explain why you think the change would be better."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "rule: no phones at all on campus → phones locked in class box 7:30–5"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "school's reason: distraction, games, cheating; teachers tired of confiscating"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "last month: bus delayed after club → couldn't text mom → she panicked, called school; also can't use dictionary app"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "change: phones off in class, allowed at lunch + after school, used for learning tasks → teaches self-control > total ban"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a rule at my school **that** I'd really like to change. **Basically**, we're not allowed to use our phones at all on campus. **Every morning**, we have to lock them in a box at the front of the classroom **and** we only get them back after five o'clock.",
+   "**I understand why** the school made this rule. Teachers were worried **that** students were playing games **or** chatting during lessons, **and some** even used their phones to cheat in tests. **On top of that**, teachers were tired of taking phones away every day.",
+   "**However**, the rule causes real problems. **Last month**, for example, my bus was delayed after a club meeting, **and** I couldn't text my mom. **She panicked** **and** called the school office. **Besides**, we can't even use dictionary apps **or** look up information for projects.",
+   "**If it were up to me**, phones would stay switched off during lessons **but** students could use them at lunchtime, after school, **and** for learning tasks **when** the teacher allows it. **I think this would be better** because it teaches us self-control, **which** a total ban never does."
+  ],
+  "followUps": [
+   {
+    "q": "Should students have a say in making school rules?",
+    "a": "**Yes, I think so.** **Students** are the ones who follow the rules every day, **so** they know which ones work **and** which ones don't. **Of course**, teachers should make the final decision, **but** if students help design the rules, they're far more likely to respect them."
+   },
+   {
+    "q": "What makes a good school principal?",
+    "a": "**In my view**, a good principal is someone **who** listens. **They** should talk to students, teachers **and** parents before making big decisions. **A good principal** also needs a clear vision, **for example** making the school more international **or** more environmentally friendly, **and** the courage to try new ideas."
+   },
+   {
+    "q": "Are school rules today stricter or more relaxed than in the past?",
+    "a": "**Generally, they're more relaxed.** **My parents** told me they had strict rules about hair length **and** uniforms, **and** teachers could punish students physically. **Today**, students have more freedom **and** rights. **On the other hand**, there are new rules about technology, **like** phones **and** social media, **which** didn't exist before."
+   }
+  ]
+ },
+ {
+  "id": "gsat6-10",
+  "theme": "GSAT Essay Topics 6",
+  "themeZh": "學測作文主題 6",
+  "setLabel": "Set 10",
+  "title": "Describe a time when someone gave you advice that helped you avoid a problem.",
+  "cues": [
+   "who gave you the advice",
+   "what the advice was",
+   "what happened",
+   "and explain how the advice helped you."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "my older cousin (works in a bank) → last summer → advice about online part-time job"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "Instagram ad: 'like videos from home, NT$3,000/day' → asked to add LINE + pay 'deposit' NT$5,000"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "told cousin at family dinner → she laughed, then serious: 'real jobs never ask YOU to pay' → checked 165 anti-fraud site → same scam listed"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "saved money + embarrassment; now I check first, warn classmates; lesson: too good to be true"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** some advice my older cousin gave me last summer. **She works** at a bank, **so** she sees a lot of fraud cases, **and** her advice probably saved me a lot of money.",
+   "**At the time**, I was looking for a part-time job online. **I saw** an ad on Instagram **that** said I could earn three thousand dollars a day just by liking videos at home. **When** I contacted them, they asked me to add them on LINE **and** pay a five-thousand-dollar 'deposit' to start.",
+   "**Luckily**, I mentioned it at a family dinner. **At first** my cousin laughed, **but then** she became very serious **and** said, 'A real job never asks you to pay.' **After dinner**, we checked the government's anti-fraud website together, **and** the exact same scam was listed there.",
+   "**The advice helped me** in two ways. **Obviously**, I didn't lose my money. **But more importantly**, I changed my habits. **Now** I always check before I trust an offer, **and** I've warned my classmates too. **The lesson I learned is** that if something sounds too good to be true, it usually is."
+  ],
+  "followUps": [
+   {
+    "q": "Why do you think young people fall for online scams?",
+    "a": "**I think there are two main reasons.** **First**, many young people want to earn money quickly **and** don't have much work experience, **so** they can't tell what a normal salary is. **Second**, scammers are very good at using social media, **so** their ads look professional **and** trustworthy."
+   },
+   {
+    "q": "Who should be responsible for protecting people from scams: the government, companies, or individuals?",
+    "a": "**Honestly, all three.** **The government** should catch scammers **and** educate the public. **Social media companies** should remove fake ads much faster. **But in the end**, individuals also need to stay alert, **because** scammers always find new tricks **that** rules can't catch in time."
+   },
+   {
+    "q": "How can older people be protected from fraud?",
+    "a": "**Family support is the key.** Young people can teach their parents **and** grandparents about common tricks, **like** fake bank calls. **Banks** can also help **by** questioning unusual transfers. **Another good idea is** community workshops, **where** police officers explain real cases in simple language."
+   }
+  ]
+ },
+ {
+  "id": "gsat7-1",
+  "theme": "GSAT Essay Topics 7",
+  "themeZh": "學測作文主題 7",
+  "setLabel": "Set 1",
+  "title": "Describe a time when you helped a friend who was going through a difficult time.",
+  "cues": [
+   "who the friend was",
+   "what problem he or she had",
+   "what you did to help",
+   "and explain how you felt about helping this friend."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "best friend Amy → since primary school → last spring, Grade 11"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "embarrassing photo in class group chat → mean comments → stopped eating lunch w/ us, skipped club"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "noticed → bubble tea after school → just listened → screenshots → went w/ her to counselor → photo removed in 2 days"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "nervous at first (say wrong thing?) → proud + closer friends → lesson: listen first, advise later"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** my best friend Amy, **who** I've known since primary school. **Last spring**, when we were in Grade 11, she went through a really tough time, **and** I tried my best to help her.",
+   "**What happened was that** someone shared an embarrassing photo of her in our class group chat, **and** a few people left mean comments under it. **After that**, Amy became very quiet. She stopped eating lunch with us **and** even skipped her dance club, **which** she used to love.",
+   "**At first** I wasn't sure what to do, **so** I simply invited her for bubble tea after school **and** let her talk. **Then** I helped her take screenshots of the messages, **and the next day** I went with her to see the school counselor. **Within two days**, the photo was removed **and** the students involved apologized.",
+   "**To be honest**, I felt nervous at the beginning **because** I was afraid of saying the wrong thing. **But in the end**, I felt proud, **and** our friendship became even stronger. **What I learned is that** listening comes first; advice comes second."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some teenagers bully others online?",
+    "a": "**I think** the main reason is that the internet makes people feel invisible. **When** they hide behind a screen, they don't see the other person's face, **so** they say things they would never say in person. **Also**, some of them simply want attention **or** want to fit in with a group."
+   },
+   {
+    "q": "Should schools be responsible for cyberbullying that happens outside school?",
+    "a": "**To some extent, yes.** **Even if** the post is made at home, the victim still has to face the bully in class the next day. **So** schools should at least offer counseling **and** work with parents. **However**, serious cases, **like** threats, should be handled by the police."
+   },
+   {
+    "q": "What makes someone a good friend?",
+    "a": "**In my opinion**, a good friend is someone who is honest with you **even when** the truth is hard to hear. **For example**, a real friend will tell you when you've made a mistake, **but** they'll also stay by your side while you fix it. **Loyalty and honesty**, **I think**, matter most."
+   }
+  ]
+ },
+ {
+  "id": "gsat7-2",
+  "theme": "GSAT Essay Topics 7",
+  "themeZh": "學測作文主題 7",
+  "setLabel": "Set 2",
+  "title": "Describe something you bought that you were not satisfied with.",
+  "cues": [
+   "what you bought",
+   "where and when you bought it",
+   "what was wrong with it",
+   "and explain what you did about it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "wireless earbuds → online shop → last summer vacation → NT$1,500, 'noise-cancelling'"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "photos + 4.8 stars → arrived in 2 days → left earbud cut out, battery 1 hr (ad: 8 hrs), no noise cancelling"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "emailed w/ video → chatbot replies only → posted honest review → manager called → full refund"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "angry, then proud I spoke up politely → now read 1-star reviews first, keep receipts"
+   }
+  ],
+  "sample": [
+   "**I'm going to talk about** a pair of wireless earbuds **that** I bought online last summer vacation. **They cost** about fifteen hundred dollars, **and** the ad said they had noise cancelling, **which** sounded like a great deal.",
+   "**The product page looked** really professional, with nice photos **and** a rating of four point eight stars. **The earbuds arrived** in just two days, **but** I soon realized there were problems. **The left one** kept cutting out, **and** the battery lasted only about an hour, **even though** the ad promised eight. **On top of that**, the noise cancelling hardly worked on the MRT.",
+   "**So** I emailed the shop with a short video **that** showed the problem. **At first**, I only got automatic replies from a chatbot, **which** was really annoying. **Then** I posted an honest review on the shopping platform, **and the next day**, a manager actually called me **and** offered a full refund.",
+   "**Looking back**, I was angry at first, **but** I'm proud that I stayed polite **and** gave clear evidence. **More importantly**, I learned that complaining calmly works much better than shouting. **Since then**, I always read the one-star reviews before I buy anything, **and** I keep every receipt **just in case**."
+  ],
+  "followUps": [
+   {
+    "q": "Why do people complain more about online shopping than shopping in stores?",
+    "a": "**I think** it's mainly because you can't touch or try the product before paying. **So** there's a bigger gap between what you expect **and** what you get. **Also**, when something goes wrong, you can't talk to a person face to face, **which** makes people more frustrated. **So** they post angry reviews instead."
+   },
+   {
+    "q": "Are online reviews reliable?",
+    "a": "**Only partly.** **On the one hand**, reviews from real buyers can warn you about problems. **On the other hand**, some shops pay people to write fake five-star reviews. **That's why** I usually read the negative reviews first, **because** they tend to be more detailed **and** honest. **Mixed reviews** feel more real to me."
+   },
+   {
+    "q": "How should companies deal with customer complaints?",
+    "a": "**Above all**, they should respond quickly **and** take responsibility instead of making excuses. **For example**, a sincere apology plus a free exchange can turn an angry customer into a loyal one. **In the long run**, word of mouth spreads fast, **so** good complaint handling is **actually** a kind of free advertising."
+   }
+  ]
+ },
+ {
+  "id": "gsat7-3",
+  "theme": "GSAT Essay Topics 7",
+  "themeZh": "學測作文主題 7",
+  "setLabel": "Set 3",
+  "title": "Describe a time when you apologized to someone.",
+  "cues": [
+   "who you apologized to",
+   "what you had done",
+   "how you apologized",
+   "and explain how you felt afterwards."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "apologized to classmate Peggy → group leader → Grade 10 art project, van Gogh"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "my fault: gaming → missed 2 meetings + no slides → she stayed up till 2 a.m. → I came late, forgot lines → low grade"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "felt awful → wrote handwritten letter + bubble tea → said sorry face to face → asked to redo → teacher agreed"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "relieved + still friends → now always 1st to finish my part → lesson: apology = words + action"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** a time when I apologized to my classmate Peggy. **She was** the leader of our group for a Grade 10 art project about Vincent van Gogh, **and honestly**, I let her down badly.",
+   "**At that time**, I was hooked on an online game. **Because of that**, I missed two group meetings **and** never sent her my slides. **As a result**, she had to stay up until two in the morning doing my part. **To make things worse**, I arrived late on the day of the presentation **and** forgot my lines, **so** our group got a really low grade.",
+   "**I felt terrible**, **so** I decided to apologize properly. **First**, I wrote her a handwritten letter **and** gave it to her with a cup of bubble tea. **Then** I said sorry face to face **and** asked our teacher if I could redo my part. **Luckily**, the teacher agreed.",
+   "**Afterwards**, I felt really relieved, **and** Peggy and I are still good friends. **Since then**, I've always been the first one to finish my part of a group project. **What I learned is that** a real apology needs both words **and** action."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people find it hard to apologize?",
+    "a": "**I think** pride is the biggest reason. **Many people** feel that saying sorry means they are weak **or** that they've lost an argument. **Also**, some people worry that apologizing will make the other person even angrier, **so** they just avoid the topic **and** hope it will be forgotten."
+   },
+   {
+    "q": "Is a written apology better than a spoken one?",
+    "a": "**It depends on the situation.** **A spoken apology** feels more sincere **because** the other person can see your face **and** hear your voice. **However**, a written apology lets you choose your words carefully, **so** it's useful when you're nervous. **Ideally**, I'd do both. **First** a letter, **then** a talk."
+   },
+   {
+    "q": "Should teachers give everyone in a group the same grade?",
+    "a": "**Not always.** **If** everyone gets the same grade, lazy students can take advantage of hardworking ones. **So** I think teachers should combine a group grade with peer evaluations, **where** members score each other's effort. **That way**, teamwork is still important, **but** it's also fair. **Students** also learn to be honest."
+   }
+  ]
+ },
+ {
+  "id": "gsat7-4",
+  "theme": "GSAT Essay Topics 7",
+  "themeZh": "學測作文主題 7",
+  "setLabel": "Set 4",
+  "title": "Describe a place you visited that you would recommend to a friend.",
+  "cues": [
+   "where the place is",
+   "when you went there and who you went with",
+   "what you did there",
+   "and explain why you would recommend it to a friend."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Bali, Indonesia → last summer → w/ cousin, 8 days → Ubud + beach"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "homestay, grandma's banana pancakes → rice terraces by bike → beaches: crystal-clear, turtles"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "4 a.m. Mount Batur hike → dark + cold → sunrise over clouds → breakfast eggs cooked by volcano steam"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "something for everyone: culture, nature, food → affordable → friendly locals → tip: avoid peak season, bring repellent"
+   }
+  ],
+  "sample": [
+   "**The place I'd like to recommend** is Bali, an island in Indonesia. **I went there** last summer with my cousin for about eight days, **and** we split our time between Ubud, **which** is in the hills, **and** the beaches in the south.",
+   "**In Ubud**, we stayed at a family-run homestay, **where** the grandmother made us banana pancakes every morning. **We also** cycled through the famous rice terraces, **and later**, at the beach, the water was so clear that we could see sea turtles swimming right beside us. **Honestly**, it felt like swimming in an aquarium.",
+   "**But the most memorable part was** climbing Mount Batur, an active volcano. **We started** at four in the morning, **so** it was dark **and** surprisingly cold. **When we finally reached the top**, the sun rose above a sea of clouds. **Our guide** even cooked eggs for us using the steam from the volcano!",
+   "**I'd definitely recommend it** because it has something for everyone: culture, nature **and** amazing food. **It's also** quite affordable, **and** the locals are incredibly friendly. **My only advice would be** to avoid the peak season **and** to bring plenty of insect repellent."
+  ],
+  "followUps": [
+   {
+    "q": "Do you prefer luxury travel or budget travel?",
+    "a": "**Personally, I prefer budget travel**, at least while I'm young. **Staying** in homestays **and** taking local buses lets you meet real people **and** see how they live. **Luxury hotels** are comfortable, **but** they often look the same in every country, **so** you can forget where you are. **Besides**, it's much cheaper."
+   },
+   {
+    "q": "What are the negative effects of tourism on popular destinations?",
+    "a": "**The biggest problem**, **I think**, is damage to the environment. **Beaches** get covered in plastic, **and** coral reefs are harmed by careless swimmers. **In addition**, housing prices often rise **because** so many homes become tourist rentals, **which** makes life harder for local people. **So** tourism needs careful planning."
+   },
+   {
+    "q": "How has social media changed the way people travel?",
+    "a": "**It has changed travel a lot.** **Many people** now choose destinations simply because they look good on Instagram. **On the positive side**, it's easier to find hidden places **and** honest reviews. **On the negative side**, some spots become so crowded that the experience is ruined. **So** I try to visit early in the morning."
+   }
+  ]
+ },
+ {
+  "id": "gsat7-5",
+  "theme": "GSAT Essay Topics 7",
+  "themeZh": "學測作文主題 7",
+  "setLabel": "Set 5",
+  "title": "Describe an important exam or test you took.",
+  "cues": [
+   "what the exam was",
+   "when you took it",
+   "how you prepared for it",
+   "and explain why it was important to you"
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "GSAT (學測) → Jan last yr → 2 days, 5 subjects → decided univ. options"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "prep: 6 mo → mock exams every month → study group w/ 3 friends → weak at maths → teacher's extra Qs"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "exam day: cold, nervous → maths paper hard → skipped Q, came back → finished w/ 2 min left"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "important: future + learned to manage time & stress → mistakes = data, not failure → still use this mindset"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** the General Scholastic Ability Test, **which** is the main university entrance exam in Taiwan. **I took it** in January last year, **and** it lasted two full days, covering five subjects. **The reason it mattered so much** is that my results decided which university departments I could apply to.",
+   "**To prepare for it**, I started about six months in advance. **Every month** our school held a mock exam, **so** I could see exactly where I was losing points. **Maths was my weakest subject**, **so** I formed a study group with three friends, **and** our teacher kindly gave us extra questions every week. **Honestly**, some evenings were exhausting, **but** working together kept us motivated.",
+   "**The exam day itself** is something I'll never forget. It was freezing, **and** I was so nervous that my hands were shaking. **When** I opened the maths paper, the first long question looked impossible. **Instead of panicking**, I skipped it, finished the easier ones **and** came back to it later. **In the end**, I finished with just two minutes to spare.",
+   "**Looking back**, the test was important not only for my future **but also** because it taught me how to manage time **and** stress. I learned to treat mistakes in mock exams as useful information rather than as failures. **I still use that mindset today**, whenever I face a big challenge."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think exams are a fair way to measure students' abilities?",
+    "a": "**Only partly.** Exams are fair **in the sense that** everyone answers the same questions under the same conditions. **However**, they mostly test memory **and** speed, **not** creativity **or** teamwork. **So I think** schools should combine exams with projects **and** presentations to get a fuller picture."
+   },
+   {
+    "q": "Why do some countries perform much better than others in international tests?",
+    "a": "**There are several reasons.** **One is** culture: in some countries parents put huge emphasis on education. **Another is** the quality of teachers, **since** well-trained, well-paid teachers usually get better results. **And of course**, money matters, **because** richer countries can afford smaller classes **and** better resources."
+   },
+   {
+    "q": "Should governments change their education systems because of international rankings?",
+    "a": "**I'd say they should pay attention, but not panic.** Rankings can show **where** students are falling behind, **for example** in reading. **But** copying another country's system completely rarely works, **because** every society is different. **It's better to** learn specific ideas **and** adapt them carefully."
+   }
+  ]
+ },
+ {
+  "id": "gsat7-6",
+  "theme": "GSAT Essay Topics 7",
+  "themeZh": "學測作文主題 7",
+  "setLabel": "Set 6",
+  "title": "Describe a long weekend or holiday that you really enjoyed.",
+  "cues": [
+   "when it was",
+   "where you went or what you did",
+   "who you spent it with",
+   "and explain why you enjoyed it so much"
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Dragon Boat Festival → 3-day wknd, June last yr → Hualien w/ family"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "train 2 hrs → Taroko Gorge hike → cliffs, river, cool air; B&B by the sea; no phone most of the day"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "day 2: sunrise on beach 5 a.m. → dad told stories of his youth → laughed a lot; night market → tried new food"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "rare family time (parents busy) → felt recharged → realised rest = productivity; want more long wknds"
+   }
+  ],
+  "sample": [
+   "**I'd like to describe** the Dragon Boat Festival weekend last June, **which** gave us three days off in a row. **Instead of** staying in Taipei, my parents **and** I took the train to Hualien on the east coast, **mainly because** we wanted to escape the city heat.",
+   "**On the first day**, we hiked in Taroko Gorge. **What struck me most** were the huge marble cliffs **and** the bright blue river far below us. The air was so fresh **that** I hardly checked my phone all day. **In the evening**, we stayed at a small bed and breakfast right next to the sea.",
+   "**The highlight**, **though**, came on the second morning. We got up at five to watch the sunrise on the beach, **and while** we were waiting, my dad started telling stories about his own teenage years. **I'd never heard** most of them, **so** we laughed for nearly an hour. **Later that night**, we wandered around a night market **and** tried some local dishes.",
+   "**The reason I enjoyed it so much** is that my parents are usually very busy, **so** relaxed family time like that is quite rare. **By the time** we got home, I felt completely recharged, **and** I actually studied better the following week. **It made me realise** that rest isn't a waste of time at all."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think people today have enough free time?",
+    "a": "**Not really, in my view.** **Although** working hours have become shorter on paper, smartphones mean people answer work messages in the evening **and** at weekends. **As a result**, many people never fully switch off, **which** is why burnout has become so common."
+   },
+   {
+    "q": "Should companies offer a four-day working week?",
+    "a": "**It depends on the industry.** **For** office jobs, a four-day week could work well, **because** trials suggest productivity stays about the same. **However**, hospitals **and** shops need staff every day, **so** for them flexible shifts would be **more realistic** than closing for an extra day."
+   },
+   {
+    "q": "How do young people and older people spend their weekends differently?",
+    "a": "**Generally speaking**, young people spend more time online, gaming or meeting friends in cafés. **Older people**, **on the other hand**, tend to do more outdoor activities, like hiking or gardening. **Interestingly**, though, more young people now join their parents on weekend trips, **as** travel has become a shared hobby."
+   }
+  ]
  }
 ]
 ;

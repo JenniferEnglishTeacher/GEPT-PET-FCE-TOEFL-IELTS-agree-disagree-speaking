@@ -1,0 +1,87 @@
+{
+ "category": "Work & economy",
+ "title": "Content Creator: A Real Career?",
+ "zh": "內容創作者是可靠的職業選擇嗎？",
+ "question": "Is becoming a full-time content creator a wise career choice for young people today?",
+ "questionZh": "對現今年輕人而言，成為全職內容創作者是明智的職業選擇嗎？",
+ "professor": "In today's class, we are looking at how the job market is changing. Surveys show that a large number of teenagers now say they would like to become YouTubers or influencers instead of doctors, engineers, or teachers. Platforms allow anyone with a smartphone to reach millions of viewers and earn money from advertising and sponsorships. However, only a small percentage of creators earn enough to live on. Is becoming a full-time content creator a wise career choice for young people? Explain why you think so.",
+ "david": "I think it can be a smart choice. Traditional jobs are not as secure as they used to be, and many companies are replacing workers with AI. Content creation, on the other hand, teaches valuable skills such as filming, editing, marketing, and public speaking. Even if a channel fails, those skills are useful in many industries.",
+ "mary": "I don't think it's wise. For every successful YouTuber, there are thousands who earn almost nothing. Income depends on algorithms that can change overnight, and creators have no health insurance or pension. Young people should get a stable job first and treat content creation as a hobby or a weekend side project.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "成為內容創作者可以是明智的選擇",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 所說的 / content creation 內容創作 / career path 職涯道路 / reasonable 合理的",
+     "sample": "[[I agree with David that]] **content creation** can be a **reasonable** **career path** for young people."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / low cost 低成本 / start small 從小規模開始 / experiment 嘗試",
+     "sample": "[[On top of that,]] starting a channel requires a very **low cost** compared with opening a shop or a company. Young people can **start small** with just a smartphone, **experiment** with different topics while still in school, and decide whether to go full-time only after building a loyal audience."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / cousin 表姊 / baking tutorials 烘焙教學 / sponsors 贊助商 / studio 工作室",
+     "sample": "[[A case in point is]] my **cousin**, who began posting **baking tutorials** in college. Within three years, she had attracted several **sponsors**, opened a small **studio**, and now earns more than she did as an office assistant."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary is concerned about …, but 雖然 Mary 擔心…，但 / unstable income 收入不穩 / diversify 分散 / courses 課程 / merchandise 周邊商品",
+     "sample": "[[Mary is concerned about]] **unstable income**, [[but]] smart creators **diversify** by selling online **courses** and **merchandise** instead of relying only on advertising."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "All in all, 總而言之 / planning 規劃 / rewarding 有回報的",
+     "sample": "[[All in all,]] with careful **planning**, content creation can be a **rewarding** career that combines creativity, independence, and a steady income for years."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "全職內容創作者風險太高，應先有穩定工作",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I share Mary's concern that 我和 Mary 一樣擔心 / risky 有風險的 / full-time 全職的",
+     "sample": "[[I share Mary's concern that]] working as a **full-time** creator is far too **risky** for most young people who are just starting their careers."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another issue is that 另一個問題是 / mental health 心理健康 / pressure 壓力 / hateful comments 惡意留言 / burnout 倦怠",
+     "sample": "[[Another issue is that]] the job can seriously damage creators' **mental health**. They face constant **pressure** to post new videos, check their view counts every hour, and read **hateful comments** from strangers, so many popular YouTubers have publicly admitted to **burnout**."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / gaming channel 遊戲頻道 / dropped out 輟學 / views 觀看次數 / regret 後悔",
+     "sample": "[[For example,]] a senior at my school **dropped out** of university to run a **gaming channel**. After an algorithm change, his **views** fell by seventy percent, and he now deeply **regrets** not finishing his degree, because he has no qualifications to fall back on."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that …, 雖然 David 說…沒錯 / valuable skills 寶貴技能 / courses 課程 / part-time 兼職",
+     "sample": "[[Although David is right that]] creators gain **valuable skills**, students can learn the same abilities through school **courses** or **part-time** projects without risking their future."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / stable 穩定的 / foundation 基礎 / side project 副業",
+     "sample": "[[Therefore,]] young people should build a **stable** **foundation** first and keep creating content as a **side project**."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 16 — 114年第二次北模｜單圖描述＋假設情境（我會拍的影片）｜當 YouTuber 要創作何種影片"
+}

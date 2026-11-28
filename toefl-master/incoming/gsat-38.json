@@ -1,0 +1,87 @@
+{
+ "category": "Technology & AI",
+ "title": "Should Driverless Cars Be Allowed on Public Roads?",
+ "zh": "政府現在是否應該允許完全無人駕駛的車輛在一般道路上行駛？",
+ "question": "Should governments allow fully driverless cars to operate on public roads now, or should they wait until the technology is more developed?",
+ "questionZh": "政府應該現在就允許完全無人駕駛的車輛在一般道路上營運，還是應該等技術更成熟再說？",
+ "professor": "Driverless taxis already carry paying passengers in a few cities, and several companies say their cars are involved in fewer crashes than human drivers. However, these vehicles have also made headlines for blocking emergency vehicles and becoming confused at construction sites. Some governments are expanding the programs, while others are asking companies to slow down. What do you think? Should governments allow fully driverless cars on public roads now, or should they wait until the technology is more developed? Why?",
+ "david": "I think governments should allow them now. Human drivers cause most crashes because they speed, drink, or look at their phones. A driverless car never does any of that. If we wait for the technology to be perfect, thousands of people will die in accidents that could have been prevented. We should let them learn on real streets.",
+ "mary": "I'd say governments should wait. Real roads are full of surprises, like typhoons, road work, and children running after balls. These cars still make strange mistakes in such situations. Passengers and pedestrians should not be used as test subjects. The companies should prove the cars are safe first. Until then, a human should always be ready to take over.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "政府現在就應允許無人車上路",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / public roads 一般道路 / now 現在",
+     "sample": "[[I side with David that]] governments should allow driverless cars on **public roads** **now**, under careful supervision."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / real-world 真實世界的 / data 數據 / improve 改進",
+     "sample": "[[What is more,]] these cars can only become better through **real-world** driving. Every trip produces **data** about rain, road work, and unusual drivers, and engineers use this information to **improve** the software much faster than they could in a closed test area."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / robotaxi 無人計程車 / injury crashes 造成受傷的車禍 / millions of miles 數百萬英里",
+     "sample": "[[A case in point is]] the **robotaxi** service in San Francisco, which has driven **millions of miles**. According to the company's reports, its cars have been involved in far fewer **injury crashes** than human drivers over the same distance."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary has a point, 雖然 Mary 有道理 / surprises 意外狀況 / limited areas 限定區域",
+     "sample": "[[Although Mary has a point]] about **surprises**, governments can start by allowing the cars only in **limited areas** and in good weather, and then expand the program as the cars improve."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / step by step 逐步地 / save lives 拯救生命",
+     "sample": "[[For these reasons,]] allowing driverless cars on our roads **step by step** is the fastest and wisest way to **save lives**."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "政府應等技術更成熟再開放",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / wait 等待 / mature 成熟的",
+     "sample": "[[I agree with Mary that]] governments should **wait** until driverless technology is more **mature** before allowing it on public roads."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / public trust 大眾信任 / setback 挫敗 / accident 事故",
+     "sample": "[[What is more,]] rushing could damage **public trust**. If a driverless car causes a serious **accident** in its first year, people may refuse to accept the technology for a long time, and this **setback** would delay its benefits even more than waiting would."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / ambulance 救護車 / blocked 擋住 / emergency 緊急狀況",
+     "sample": "[[A case in point is]] a news report about a robotaxi that stopped in the middle of a street and **blocked** an **ambulance** for several minutes. In an **emergency**, even a short delay like that can cost a life."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David has a point, 雖然 David 有道理 / human drivers 人類駕駛 / safer cars 更安全的車",
+     "sample": "[[Although David has a point]] about **human drivers**, we can already reduce crashes today with **safer cars** that help drivers brake in time and stay alert."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / proven 經證實的 / safety first 安全第一",
+     "sample": "[[For these reasons,]] driverless cars should be **proven** safe before they share our streets, because **safety first** must remain the rule."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 38 — GEPT 中級／中高級 Unit 5｜優缺點＋立場（兩個安全疑慮＋建議）｜自動駕駛車安全嗎"
+}

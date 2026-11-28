@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Should First-Aid Training Be Required for All Students?",
+ "zh": "所有學生都應該必修急救訓練嗎？",
+ "question": "Should high schools require every student to complete first-aid and emergency training before graduation? Why or why not?",
+ "questionZh": "高中是否應該要求每位學生在畢業前完成急救與緊急應變訓練？為什麼？",
+ "professor": "When an accident happens, the first person on the scene is often not a doctor but an ordinary bystander, and in many cases that bystander is a teenager. Some countries now require high school students to learn CPR, how to use an AED, and how to respond to fires and earthquakes before they graduate. Others leave this training to optional clubs or community courses because school timetables are already full. What is your view? Should first-aid and emergency training be required for all high school students?",
+ "david": "I believe it should be required. In an emergency, the first few minutes decide whether someone survives, and an ambulance usually cannot arrive that fast. If every student learns CPR, there will be thousands of trained people in our cities. Making it optional means only a small number of students will ever learn it.",
+ "mary": "I understand the goal, but I don't think it should be required. Students already have too many subjects and exams. A one-time course is easily forgotten, and students who are forced to attend often don't pay attention. Interested students can join first-aid clubs or take free courses offered by the Red Cross.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "急救訓練應列為必修",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / required 必修的 / first-aid training 急救訓練",
+     "sample": "[[I side with David that]] **first-aid training** should be **required** for every high school student, because emergencies can happen to anyone at any time."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / panic 慌張 / practice 練習 / bystanders 旁觀者",
+     "sample": "[[What is more,]] training does more than teach techniques; it also reduces **panic**. Most **bystanders** freeze because they have never **practiced** what to do. When students rehearse the steps several times, their bodies remember them, so they can act calmly instead of just watching."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / fainted 昏倒 / track 跑道 / froze 僵住",
+     "sample": "[[For instance,]] when a classmate of mine **fainted** on the **track** last year, I **froze** because I had no idea what to check first. After a CPR course this summer, I now know the exact steps to follow."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary is right that 雖然 Mary 說得對 / timetable 課表 / refresher 複習課程 / PE class 體育課",
+     "sample": "[[Although Mary is right that]] students' **timetables** are busy, schools could teach first aid during **PE class** and add a short **refresher** every year."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "In short, 簡言之 / lives 生命 / skill 技能",
+     "sample": "[[In short,]] a few hours of training is a small price to pay for a **skill** that can save **lives**."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "急救訓練應自由選修",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / optional 選修的 / motivated 有動機的",
+     "sample": "[[I agree with Mary that]] first-aid training should remain **optional**, because skills like CPR are only useful when learners are truly **motivated**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / quality 品質 / instructors 指導員 / mannequins 假人",
+     "sample": "[[On top of that,]] good first-aid training needs qualified **instructors** and enough **mannequins** for everyone to practice. If every school had to offer it to every student, many would rush through it in a crowded gym, and the **quality** would drop."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / volunteer 志願的 / club 社團 / sports day 運動會",
+     "sample": "[[For example,]] the first-aid **club** at my school has only twenty members, but they train every week and serve as **volunteer** medics at our **sports day**. They are far more skilled than students who sit through one lecture."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 說得有道理 / speed 速度 / public places 公共場所 / staff 工作人員",
+     "sample": "[[While David has a point that]] **speed** matters, it is more effective to train the **staff** in **public places** such as stations and malls."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / encourage 鼓勵 / free courses 免費課程",
+     "sample": "[[Therefore,]] schools should **encourage** students to join clubs and **free courses** instead of making first aid another required subject."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 53 — 龍騰單字改寫｜經驗敘述（突發狀況＋當下反應＋反思）｜面對突發狀況的經驗"
+}

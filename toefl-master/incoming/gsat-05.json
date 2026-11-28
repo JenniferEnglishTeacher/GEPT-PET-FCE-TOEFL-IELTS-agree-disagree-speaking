@@ -1,0 +1,87 @@
+{
+ "category": "Government & society",
+ "title": "Adapt to Aging or Raise the Birthrate?",
+ "zh": "因應高齡化：調適社會還是提高生育率？",
+ "question": "Should governments focus mainly on adapting society to an older population, for example through automation and long-term care, rather than on trying to raise the birthrate?",
+ "questionZh": "政府應該把重心放在讓社會適應高齡人口（例如自動化與長照），而不是設法提高生育率嗎？",
+ "professor": "This week we are discussing demographic change. In Taiwan, the share of people aged 65 and over has nearly doubled in twenty years, while the number of births has fallen to record lows. Governments have limited budgets, so they must decide where to invest. Some experts argue that birthrates are very hard to change, so money should go to automation, elder care, and helping seniors keep working. Others say that only more children can secure a country's future. Which strategy do you think governments should prioritize, and why?",
+ "david": "I believe governments should focus on adapting. Many countries have spent huge sums on baby bonuses, and their birthrates have barely moved. Investing in robots, smart healthcare, and flexible jobs for seniors produces results much faster, and it helps the elderly people who need support right now. Waiting for a baby boom is simply too risky.",
+ "mary": "I disagree. Adapting only delays the problem. If there are too few young people, no amount of technology can keep the economy and the pension system running. Governments should make housing, childcare, and parental leave affordable so that young couples can actually afford to start families. Without such support, the problem will only get worse.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "優先調適高齡社會",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 所說的 / prioritize 優先處理 / adapt 調適 / aging society 高齡社會",
+     "sample": "[[I agree with David that]] governments should **prioritize** helping society **adapt** to an **aging** population."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another point worth considering is that 另一個值得考慮的點是 / personal choice 個人選擇 / pressure 施壓 / career 職涯",
+     "sample": "[[Another point worth considering is that]] having children is a deeply **personal choice**. Governments can make it easier, but they should not **pressure** citizens who prefer to focus on their **careers** or simply do not want children."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / grandmother 祖母 / smart sensor 智慧感測器 / alert 通知 / independently 獨立地",
+     "sample": "[[For example,]] my grandmother lives alone, and last year the city installed a **smart sensor** in her apartment. When she fell in the kitchen, it immediately **alerted** a nurse. Thanks to this system, she can still live **independently**, and our family worries much less."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary is concerned that …, but 雖然 Mary 擔心…，但 / decades 數十年 / workforce 勞動力 / productivity 生產力",
+     "sample": "[[Mary is concerned that]] adapting only delays the problem, [[but]] even a successful birth policy would take two **decades** to add workers to the **workforce**. Meanwhile, automation can raise **productivity** right away."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Ultimately, 最終 / meet the needs 滿足需求 / present 當下",
+     "sample": "[[Ultimately,]] adapting allows governments to **meet the needs** of people living in the **present**, rather than waiting for a future that may never come."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "優先提高生育率",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I share Mary's view that 我和 Mary 看法相同 / root cause 根本原因 / birthrate 生育率",
+     "sample": "[[I share Mary's view that]] governments must tackle the **root cause** of the problem by raising the **birthrate**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "In addition to …, I would add that 除了…之外，我想補充 / taxpayer 納稅人 / fund 資助 / maintain 維修",
+     "sample": "[[In addition to]] the pension problem, [[I would add that]] robots and care centers must be **funded** by **taxpayers**. With fewer young workers each year, there will be less money to buy and **maintain** the very technology David relies on."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … for instance 以…為例 / cousin 表姊 / postpone 延後 / rent 房租 / daycare 托嬰中心",
+     "sample": "[[Take]] my cousin [[for instance.]] She and her husband want two children, but they keep **postponing** because their **rent** and **daycare** fees would take most of their salaries. Many of their friends are in the same situation."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that …, he overlooks 雖然 David 說…沒錯，但他忽略了 / baby bonus 生育獎金 / one-time 一次性的 / long-term support 長期支持",
+     "sample": "[[Although David is right that]] **baby bonuses** have often failed, [[he overlooks]] why: a **one-time** payment cannot change daily living costs. **Long-term support**, such as public childcare and affordable housing, is far more effective."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / next generation 下一代 / sustainable 可持續的",
+     "sample": "[[For these reasons,]] investing in the **next generation** is the only **sustainable** solution for an aging country like ours."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 05 — 111年北模改寫｜雙折線圖趨勢描述＋衝擊與因應｜台灣高齡化與少子化"
+}

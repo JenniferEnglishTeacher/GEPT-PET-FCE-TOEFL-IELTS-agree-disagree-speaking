@@ -1,0 +1,87 @@
+{
+ "category": "Environment",
+ "title": "Limit Daily Visitors at Natural Attractions?",
+ "zh": "熱門自然景點應該限制每日遊客人數嗎？",
+ "question": "Should popular natural attractions limit the number of visitors allowed each day?",
+ "questionZh": "熱門的自然景點應該限制每天可入場的遊客人數嗎？",
+ "professor": "This week we are discussing tourism and the environment. Thanks to social media, a single beautiful photo can turn a quiet lake, mountain trail, or flower field into a crowded attraction almost overnight. Large crowds bring money to local communities, but they can also damage plants, frighten wildlife, and leave behind tons of trash. Some places now require visitors to book tickets in advance and set a daily limit on numbers. Do you think popular natural attractions should limit the number of visitors each day? Why or why not?",
+ "david": "I think daily limits are necessary. Nature needs time to recover, and when thousands of people walk the same trail every day, the plants simply die. Limits also make the visit better, because people can enjoy the view instead of fighting for space. If a place is destroyed by crowds, nobody will be able to enjoy it in the future.",
+ "mary": "I disagree. Natural places should be open to everyone, not just people who book early or can pay. Limits also hurt local businesses that depend on tourists. Instead of keeping people out, managers should build better paths, add more trash bins, and hire staff to guide visitors. Good management, not fewer visitors, is the answer.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "熱門自然景點應限制每日人數",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David because 我支持 David，因為 / daily limits 每日人數限制 / protect 保護 / fragile 脆弱的",
+     "sample": "[[I side with David because]] **daily limits** are the most reliable way to **protect** **fragile** natural places."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another key point is that 另一個重點是 / behavior 行為 / staff 工作人員 / supervise 監督 / manageable 可控制的",
+     "sample": "[[Another key point is that]] limits make visitor **behavior** easier to control. When a site has thousands of people at once, a few **staff** members cannot **supervise** everyone, so rules are easily ignored. With a **manageable** crowd, guides can actually remind visitors to stay on the path and take their trash home."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … as an example. 以…為例 / flower farm 花田 / trampled 被踩壞 / timed tickets 分時段門票 / recovered 恢復",
+     "sample": "[[Take]] a **flower farm** near my town [[as an example.]] After photos went viral, so many people walked into the field that half the flowers were **trampled**. The next year, the owner introduced **timed tickets**, and the field **recovered** completely."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary points out that …, 雖然 Mary 指出… / unfair 不公平 / affordable 負擔得起的 / reserved 保留的",
+     "sample": "[[Although Mary points out that]] limits seem **unfair**, tickets can be **affordable**, and some can be **reserved** for students and local residents."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / generations 世代 / enjoy 享受",
+     "sample": "[[For these reasons,]] limiting visitors today allows future **generations** to **enjoy** these places too."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "不該限制人數，應改善管理",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / management 管理 / visitor limits 人數限制 / solution 解決方法",
+     "sample": "[[I agree with Mary that]] better **management**, rather than **visitor limits**, is the real **solution**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / experience nature 親近自然 / appreciate 珍惜 / protect 保護 / connection 連結",
+     "sample": "[[What is more,]] people only want to **protect** nature after they **experience** it themselves. If young people cannot get tickets, they lose the chance to build a personal **connection** with the outdoors. Visitors who have walked through a forest or a flower field are far more likely to **appreciate** it and support conservation later. Closing the gates on them would only create distance."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 例如 / boardwalk 木棧道 / volunteers 志工 / damage 損害 / dropped 下降",
+     "sample": "[[For instance,]] a wetland park in my city built a raised **boardwalk** and trained student **volunteers** to guide visitors. Even though the number of tourists kept growing, **damage** to the plants **dropped** sharply within two years, while local shops still did good business."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "David is right that …, but 雖然 David 說得對…，但是 / recover 恢復 / paths 步道 / design 設計",
+     "sample": "[[David is right that]] nature needs to **recover**, [[but]] well-**designed** **paths** let plants recover without turning people away."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "In short, 總之 / invest 投資 / open 開放的",
+     "sample": "[[In short,]] we should **invest** in smart management and keep nature **open** to everyone."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 27 — 110學測｜單圖描述＋立場觀點（遊客或園主）｜花海賞花與遊客失序"
+}

@@ -1,0 +1,87 @@
+{
+ "category": "Social media & influencers",
+ "title": "Influencer Reviews: Better Choices or Just Hype?",
+ "zh": "網紅評論：幫助消費者做出更好的選擇，還是只是製造炒作？",
+ "question": "Do influencer reviews help consumers make better choices, or do they mainly create hype?",
+ "questionZh": "網紅的評論是幫助消費者做出更好的選擇，還是主要只是在製造炒作？",
+ "professor": "Today we are discussing how people decide what to buy. In the past, consumers relied on advertisements, friends, and professional critics. Now, millions of people follow influencers who review restaurants, cosmetics, and gadgets on social media. Within hours of a popular post, a small shop can have a line around the block. Some people argue that these reviews give consumers honest, detailed information. Others believe they mainly create short-lived hype that leads to impulse buying. What do you think? Do influencer reviews help consumers make better choices?",
+ "david": "I think influencer reviews are genuinely useful. Unlike traditional ads, they show how a product actually works in real life. A video of someone testing a laptop's battery or tasting a dish tells me much more than a glossy poster. Also, because there are so many influencers, I can compare several opinions before I spend my money.",
+ "mary": "I disagree. Many influencers are paid by the companies they review, and they don't always say so clearly. Their job is to attract views, so they exaggerate everything to make it look exciting. That's why we see huge lines for a new dessert shop one month and empty seats the next. Reviews like these create hype, not wise choices.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "網紅評論能幫助消費者做出更好的選擇",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David because 我支持 David，因為 / informed 有根據的 / decisions 決定",
+     "sample": "[[I side with David because]] influencer reviews help consumers make more **informed** **decisions**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / niche 小眾的 / small businesses 小店家 / budget 預算 / visibility 能見度",
+     "sample": "[[What is more,]] reviews give **small businesses** a voice. A family-run noodle stall cannot afford television commercials, but one honest video can bring it the **visibility** that big chains buy with huge advertising **budgets**. This means consumers discover more choices, including **niche** products they would never have found otherwise."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 例如 / comparison 比較 / features 功能 / regret 後悔",
+     "sample": "[[For instance,]] before buying my first phone, I watched three **comparison** videos that tested the cameras and batteries side by side. Thanks to those reviews, I chose a cheaper model with exactly the **features** I needed instead of the most expensive one, and I have never had any **regret** about that decision."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary is right that …, but 確實…，但 / sponsored 業配的 / label 標示 / unfollow 取消追蹤",
+     "sample": "[[Mary is right that]] some posts are **sponsored**, [[but]] many platforms now require a clear **label**, and viewers can easily **unfollow** dishonest reviewers."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Overall, 整體而言 / used wisely 善加利用 / valuable 有價值的",
+     "sample": "[[Overall,]] when **used wisely**, influencer reviews are a **valuable** tool for shoppers."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "網紅評論主要是在製造炒作",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I share Mary's concern that 我和 Mary 一樣擔心 / hype 炒作 / judgment 判斷力",
+     "sample": "[[I share Mary's concern that]] influencer reviews mainly create **hype** rather than improve our **judgment**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another problem is that 另一個問題是 / algorithms 演算法 / extreme 極端的 / attention 注意力 / balanced 平衡的",
+     "sample": "[[Another problem is that]] social media **algorithms** reward **extreme** reactions. A video titled \"The Best Cake I've Ever Eaten!\" gets far more **attention** than a calm, **balanced** review, so influencers are pushed to exaggerate. As a result, viewers mostly see excitement instead of useful information, such as price, quality, or possible drawbacks."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … as an example. 以…為例 / viral 爆紅的 / queue 排隊 / disappointed 失望的",
+     "sample": "[[Take]] a **viral** bubble tea shop near my school [[as an example.]] After a famous influencer praised it, students would **queue** for over an hour. Most of my classmates who tried it were **disappointed** by the overly sweet drinks, and only six months later, the shop had quietly closed its doors."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David claims that …, 雖然 David 聲稱… / compare 比較 / copy 模仿",
+     "sample": "[[Although David claims that]] we can **compare** many opinions, influencers often simply **copy** each other's trends."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / skeptical 抱持懷疑的",
+     "sample": "[[For these reasons,]] consumers should stay **skeptical** and trust their own experience more than online excitement."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 26 — 107學測｜文字提示＋現象描述＋個人看法｜排隊現象"
+}

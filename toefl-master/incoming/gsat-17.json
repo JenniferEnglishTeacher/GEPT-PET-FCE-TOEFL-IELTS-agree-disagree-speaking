@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Field Trips: Worth the Time?",
+ "zh": "校外教學值得占用上課時間嗎？",
+ "question": "Are field trips worth the class time they take away from students?",
+ "questionZh": "校外教學值得占用學生的上課時間嗎？",
+ "professor": "This week we are discussing learning outside the classroom. Many schools organize field trips to museums, factories, farms, and even amusement parks, and some educators argue that these experiences make lessons more memorable. However, a single trip can use up an entire school day, cost families money, and create safety concerns for teachers. With exams becoming more competitive, some parents would rather their children stay in class. Are field trips worth the class time they take away from students? Why or why not?",
+ "david": "I believe they are worth it. Students remember what they see and experience far better than what they read. When my class visited a power plant, the guide's explanation of how electricity is produced made our physics chapter suddenly make sense. One day like that can be more valuable than a week of lectures.",
+ "mary": "I'm not convinced. Many trips are poorly planned, and students treat them as a day off rather than a learning opportunity. Teachers then have to rush through the syllabus to make up for lost time. With so many virtual tours and videos available online, schools can show students the same places without leaving the classroom.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "校外教學值得占用上課時間",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David because 我支持 David，因為 / well-planned 規劃完善的 / worth 值得",
+     "sample": "[[I side with David because]] **well-planned** field trips are definitely **worth** the class time they take."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another point worth mentioning is that 另一個值得一提的是 / soft skills 軟實力 / teamwork 團隊合作 / responsibility 責任感 / social 社交的",
+     "sample": "[[Another point worth mentioning is that]] trips develop **soft skills** that classrooms rarely teach. Students must follow a schedule, look after their belongings, and solve problems as a group, so they practice **teamwork** and **responsibility** in a real **social** setting instead of only reading about these values in a textbook."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … for example. 以…為例 / wetland 濕地 / water samples 水樣本 / data 數據 / curious 好奇的",
+     "sample": "[[Take]] my biology class [[for example.]] We visited a **wetland** and collected **water samples**, and later analyzed the **data** in the lab. Even classmates who usually sleep in class became **curious** and asked the guide thoughtful questions for the rest of the afternoon."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary has a point about …; however, 關於…Mary 說得有道理；然而 / virtual tours 線上導覽 / screen 螢幕 / senses 感官",
+     "sample": "[[Mary has a point about]] poorly planned trips; [[however,]] **virtual tours** cannot replace real experiences, because a **screen** never engages all our **senses**."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / clear goals 明確目標 / investment 投資",
+     "sample": "[[For these reasons,]] field trips with **clear goals** are a wise **investment** in students' learning and personal growth."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "校外教學常不值得占用上課時間",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 所說的 / often 常常 / class time 上課時間 / justify 證明…是值得的",
+     "sample": "[[I agree with Mary that]] field trips **often** fail to **justify** the **class time** they take away from students."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / unfair 不公平的 / tickets 門票 / transportation 交通 / low-income 低收入的",
+     "sample": "[[What is more,]] trips can be **unfair** to students from **low-income** families. **Tickets**, **transportation**, and meals may cost more than a week's allowance, so some students either pay with money their families need for other things or stay at school alone, feeling left out while their classmates are away."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A good example is 一個好例子是 / theme park 主題樂園 / worksheet 學習單 / roller coasters 雲霄飛車",
+     "sample": "[[A good example is]] my class's visit to a **theme park** last year. We were given a **worksheet** about physics, but almost nobody finished it, because everyone was busy riding **roller coasters** and taking selfies. In the end, the trip was fun but taught us very little."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David is right that …, 雖然 David 說…沒錯 / memorable 難忘的 / experiments 實驗 / guest speakers 客座講者",
+     "sample": "[[While David is right that]] experiences are **memorable**, schools can create them on campus through **experiments** and **guest speakers**."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Overall, 整體而言 / limit 限制 / meaningful 有意義的",
+     "sample": "[[Overall,]] schools should **limit** trips to a few truly **meaningful** ones each year."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 17 — 114年第四次全模｜雙圖比較＋二選一偏好｜兩種校外教學（美術館 vs. 遊樂園）"
+}

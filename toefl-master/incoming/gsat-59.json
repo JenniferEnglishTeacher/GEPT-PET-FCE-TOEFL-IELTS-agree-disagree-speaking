@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Should Students Help Decide School Policies?",
+ "zh": "學生應該參與制定學校政策嗎？",
+ "question": "Should high school students be allowed to vote on important school policies, such as dress codes or phone rules, or should these decisions be left to teachers and principals? Why?",
+ "questionZh": "高中生應該可以對服裝、手機規定等重要校規投票，還是這些決定應該交給老師和校長？為什麼？",
+ "professor": "In many countries, school rules were traditionally made by principals and teachers, and students were simply expected to follow them. Recently, however, more schools have started to invite students into the decision-making process, sometimes even letting them vote on policies about uniforms, phone use, or school schedules. Supporters say this teaches democracy and makes rules fairer, while critics worry that teenagers may choose what is convenient rather than what is good for their education. What is your view? Should students vote on important school policies? Explain your reasons.",
+ "david": "Yes, students should be allowed to vote. Schools are supposed to prepare us to become citizens in a democracy, and the best way to learn democracy is to practice it. Also, students are the people most affected by school rules, so it is only fair that we have a real voice in making them.",
+ "mary": "I disagree. Students can share their opinions, but the final decision should belong to adults. Teenagers often vote for what is easy, like longer lunch breaks or unlimited phone use, without thinking about long-term effects on learning. Principals and teachers have the experience to see the bigger picture.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "學生應該能投票決定校規",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 的看法 / vote 投票 / responsibility 責任",
+     "sample": "[[I agree with David that]] students should be allowed to **vote** on school policies, because having a real voice teaches **responsibility**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another important point is that 另一個重點是 / follow 遵守 / ownership 主人翁意識 / complain 抱怨",
+     "sample": "[[Another important point is that]] students are much more likely to **follow** rules they helped create. When teenagers take part in the decision, they feel a sense of **ownership**, so they stop seeing rules as orders from above and are less likely to **complain** or break them."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 舉例來說 / student council 學生會 / phone policy 手機規定 / proposal 提案",
+     "sample": "[[For example,]] last year our **student council** wrote a **proposal** for a new **phone policy**: phones are off in class but allowed at lunch. After all students voted for it, almost nobody used their phones during lessons anymore."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "While Mary has a point that 雖然 Mary 說得有道理 / guidance 指導 / limits 限制",
+     "sample": "[[While Mary has a point that]] teenagers need **guidance**, teachers can set reasonable **limits** on what students vote on."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / democracy 民主",
+     "sample": "[[For these reasons,]] letting students vote is the best way to make schools fairer and to teach students what real **democracy** means."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "學生可表達意見，但決定權應在大人",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with Mary because 我支持 Mary，因為 / final decision 最終決定 / experience 經驗",
+     "sample": "[[I side with Mary because]] important school policies require the **experience** and long-term view that only adults have, so the **final decision** should be theirs."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / popularity contest 人氣比賽 / pressure 壓力 / minority 少數",
+     "sample": "[[On top of that,]] student votes can easily turn into a **popularity contest**. Popular classmates may influence everyone else, and students who disagree may feel **pressure** to stay silent, so the needs of a **minority** could be ignored."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "To illustrate, 舉例說明 / morning self-study 早自習 / cancel 取消 / grades 成績",
+     "sample": "[[To illustrate,]] students at my cousin's school voted to **cancel morning self-study**. Many of them simply slept later or played games, and the teachers noticed that average **grades** in math dropped sharply that semester."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that 雖然 David 說得對 / surveys 問卷 / meetings 會議",
+     "sample": "[[Although David is right that]] students deserve a voice, schools can hear it through regular **surveys** and open **meetings** with the principal instead of formal votes."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / listen to 傾聽",
+     "sample": "[[Therefore,]] adults should **listen to** students carefully, but they should still make the final decisions themselves, because they are responsible for every student's future."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 59 — 學測模擬｜假設語氣提案（政策＋做法＋理由）｜如果我是校長會實施的新政策"
+}

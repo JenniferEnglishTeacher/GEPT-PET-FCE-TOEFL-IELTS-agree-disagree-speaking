@@ -1,0 +1,87 @@
+{
+ "category": "Ethics & culture",
+ "title": "Are Celebrities Good Role Models for Teenagers?",
+ "zh": "名人是青少年的好榜樣嗎？",
+ "question": "Do you think celebrities such as pop idols and influencers are generally good role models for teenagers? Why or why not?",
+ "questionZh": "你認為偶像、網紅等名人一般來說是青少年的好榜樣嗎？為什麼？",
+ "professor": "This week we have been discussing how young people form their values. Today, teenagers spend hours following pop idols, athletes, and online influencers, and many say these celebrities have shaped their goals and habits. Some educators welcome this, pointing to stars who model hard work and kindness. With social media, the influence of these stars has never been stronger. Others worry that teenagers copy celebrities' spending habits, appearance, and attention-seeking behavior. What do you think? Are celebrities generally good role models for teenagers? Explain your view with reasons and examples.",
+ "david": "I think they are, at least the ones teenagers actually admire. Most successful idols trained for years before becoming famous, and fans see that hard work pays off. Many celebrities also use their fame to support causes like mental health and disaster relief, which encourages young people to care about others.",
+ "mary": "I disagree. Teenagers mostly see a carefully edited version of celebrities' lives, so they end up chasing an image that isn't real. The entertainment industry also profits by encouraging fans to buy more and more products. Parents, teachers, and coaches are much better role models because teenagers can see their real lives.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "名人是青少年的好榜樣",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / role models 榜樣 / on the whole 整體而言",
+     "sample": "[[I side with David that]] celebrities are, **on the whole**, positive **role models** for teenagers."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / setbacks 挫折 / openly 公開地 / resilience 韌性",
+     "sample": "[[What is more,]] many celebrities talk **openly** about their **setbacks**, such as failed auditions or injuries. When teenagers hear these stories, they learn that even famous people struggle, and they develop the **resilience** to keep going after their own failures."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / interview 訪談 / rejected 被拒絕 / audition 試鏡",
+     "sample": "[[For instance,]] my favorite singer once said in an **interview** that she was **rejected** at more than ten **auditions** before her debut. After hearing this, I stopped feeling ashamed of my poor score on a speech contest and signed up again."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary is right that 雖然 Mary 說得對 / edited 修飾過的 / critical thinking 思辨能力",
+     "sample": "[[Although Mary is right that]] fans often see an **edited** image, teenagers can learn **critical thinking** and still admire the real effort behind it. Teachers and parents can also help them tell the difference between the image and the person."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "All in all, 總而言之 / inspire 啟發 / grow 成長",
+     "sample": "[[All in all,]] celebrities can **inspire** young people to work hard, care about others, and **grow** into stronger people."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "名人不是青少年的好榜樣",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / real-life 現實生活中的 / better models 更好的榜樣",
+     "sample": "[[I agree with Mary that]] **real-life** adults, such as parents, teachers, and coaches, are **better models** for teenagers than celebrities."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / unrealistic 不切實際的 / appearance 外表 / pressure 壓力",
+     "sample": "[[On top of that,]] celebrities set **unrealistic** standards for **appearance**. Their photos are professionally styled and edited, yet many teenagers compare their own faces and bodies with these images. This creates enormous **pressure** and can seriously harm young people's self-esteem."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / diet 節食 / skip meals 不吃正餐 / weight 體重",
+     "sample": "[[For example,]] a classmate of mine started a strict **diet** after an idol revealed her **weight** online. She began to **skip meals** and often felt dizzy in class until our school nurse finally stepped in."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 有道理 / charity 慈善 / exception 例外",
+     "sample": "[[While David has a point that]] some stars support **charity**, they are the **exception**, not the rule. Many others promote expensive products or encourage fans to spend money on them every month."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / look up to 尊敬、仰望 / people around them 身邊的人",
+     "sample": "[[For these reasons,]] teenagers should **look up to** the **people around them**, whose real lives and choices they can actually see and learn from."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 45 — 學測模擬｜列舉理由＋影響（兩段式）｜我喜愛的偶像團體為何受歡迎、對我有何影響"
+}

@@ -1,0 +1,87 @@
+{
+ "category": "Government & society",
+ "title": "Should Priority Seats Be Kept on Public Transportation?",
+ "zh": "大眾運輸上應該保留博愛座嗎？",
+ "question": "Should cities keep special priority seats on buses and trains, or should they remove them and ask passengers to offer any seat to those in need? Why?",
+ "questionZh": "城市應該在公車和捷運上保留博愛座，還是取消博愛座、改為請乘客把任何座位讓給有需要的人？為什麼？",
+ "professor": "Most cities reserve priority seats on buses and trains for elderly passengers, pregnant women, and people with disabilities. However, these seats have become a source of conflict. Videos of passengers arguing over them often go viral, and people with invisible conditions are sometimes scolded for sitting there. Some experts suggest removing the special seats and promoting courtesy on every seat instead, while others say the seats are a necessary reminder in busy cities. What is your view? Should priority seats be kept or removed? Please explain your reasons.",
+ "david": "Priority seats should definitely be kept. In a crowded train, most passengers are looking at their phones and simply don't notice who needs a seat. A clearly marked area near the door reminds them and guarantees space for people who cannot stand for long. Removing the seats would hurt the very people they protect.",
+ "mary": "I think they should be removed. The label makes some people feel they have the right to shout at anyone sitting there, even teenagers who are sick or injured. If every seat were a courtesy seat, passengers would pay attention to the whole car, and offering a seat would come from kindness, not from a rule.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "博愛座應該保留",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / priority seats 博愛座 / reminder 提醒",
+     "sample": "[[I side with David that]] **priority seats** should be kept, because they are a simple and effective **reminder** in busy cities."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / location 位置 / doors 車門 / mobility 行動能力",
+     "sample": "[[What is more,]] the **location** of these seats matters. They are placed next to the **doors**, so passengers with limited **mobility** do not need to push through a crowded car to find a seat. Ordinary seats far from the exit cannot offer the same convenience. For elderly riders, those few extra steps can be dangerous when the train suddenly moves."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / cane 拐杖 / grandfather 祖父 / safely 安全地",
+     "sample": "[[For instance,]] my **grandfather** walks with a **cane**. Because the priority seat is right beside the door, he can sit down **safely** before the train starts and get off easily at his station."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary is right that 雖然 Mary 說得對 / conflicts 衝突 / education 宣導 / badges 識別徽章",
+     "sample": "[[Although Mary is right that]] **conflicts** happen, the answer is better public **education** and **badges** for people with hidden needs, not removing the seats."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "In conclusion, 總之 / protect 保護 / improve 改善",
+     "sample": "[[In conclusion,]] priority seats **protect** vulnerable passengers, so cities should **improve** the system rather than abandon it."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "博愛座應該取消",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / courtesy 禮讓 / every seat 每個座位",
+     "sample": "[[I agree with Mary that]] priority seats should be removed and that **courtesy** should apply to **every seat** on the train."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / responsibility 責任 / ignore 忽視 / ordinary seats 一般座位",
+     "sample": "[[On top of that,]] special seats can make passengers feel that helping others is someone else's **responsibility**. People sitting in **ordinary seats** often **ignore** an elderly passenger standing nearby, because they think, “That's what the blue seats are for.” In this way, the label quietly reduces kindness instead of increasing it."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / sprained 扭傷的 / scolded 被罵 / filmed 被錄影",
+     "sample": "[[For example,]] a classmate of mine with a **sprained** knee was loudly **scolded** for sitting in a priority seat, and another passenger **filmed** her. After that, she was too embarrassed to take the MRT for a week."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 說得有道理 / reminders 提醒 / announcements 廣播 / posters 海報",
+     "sample": "[[While David has a point that]] passengers need **reminders**, regular **announcements** and **posters** can remind everyone without labeling any seat."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / kindness 善意 / whole car 整節車廂",
+     "sample": "[[Therefore,]] removing priority seats would spread **kindness** across the **whole car** instead of limiting it to a corner."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 50 — 連環圖論說文｜看圖敘事（三圖）＋表明立場（保留或取消）｜捷運博愛座之爭"
+}

@@ -1,0 +1,87 @@
+{
+ "category": "Social media & influencers",
+ "title": "Should Social Media Apps Limit Teenagers' Daily Use?",
+ "zh": "社群媒體應該限制青少年每天的使用時間嗎？",
+ "question": "Should social media companies be required by law to limit how much time users under 18 can spend on their apps each day? Why or why not?",
+ "questionZh": "政府是否應立法要求社群媒體公司限制未滿十八歲使用者每天的使用時間？為什麼？",
+ "professor": "Surveys show that teenagers now spend more time on short-video apps than ever before, and many report trouble sleeping and concentrating. In response, some governments are considering laws that would force social media companies to set daily time limits for users under 18, for example, one or two hours a day. Supporters say companies design their apps to be addictive, so they should share responsibility. Critics argue that such limits are hard to enforce and that families, not governments, should decide. What is your view? Should these limits be required by law?",
+ "david": "Yes, I think the law should require limits. These apps use endless scrolling and constant notifications to keep teenagers hooked, and most fifteen-year-olds simply cannot resist that on their own. We already have laws on alcohol and driving ages to protect young people, so limiting social media time makes sense too.",
+ "mary": "I don't think a law is the right answer. Teenagers can easily get around limits by using a parent's account or a different app. More importantly, learning to manage your own screen time is a life skill. Schools and parents should teach self-control instead of letting the government decide for us.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "應立法限制青少年使用時間",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / daily limits 每日上限 / required by law 法律規定",
+     "sample": "[[I side with David that]] **daily limits** for teenagers should be **required by law**, because the problem is too serious to leave to individuals."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / peer pressure 同儕壓力 / everyone 每個人 / fair 公平",
+     "sample": "[[What is more,]] a legal limit would reduce **peer pressure**. Right now, teenagers feel they must stay online late because their friends are still chatting. If **everyone** has the same limit, no one is left out, so the rule is **fair** and much easier to follow."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / group chat 群組聊天 / midnight 午夜 / tired 疲倦",
+     "sample": "[[For instance,]] my class **group chat** is often most active after **midnight**, and anyone who logs off misses important jokes and plans. As a result, many of us feel **tired** in class the next day."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary is right that 雖然 Mary 說得對 / self-control 自制力 / support 支持 / develop 發展",
+     "sample": "[[Although Mary is right that]] **self-control** is important, teenagers need **support** while that skill is still developing. A limit set by law gives them that support, just as speed limits help new drivers."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "All in all, 總而言之 / protect 保護 / healthy habits 健康習慣",
+     "sample": "[[All in all,]] a law would **protect** young people's sleep and health and help them build **healthy habits** that last."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "不應立法，應培養自制力",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / not the best solution 不是最好的辦法 / self-discipline 自律",
+     "sample": "[[I agree with Mary that]] a law is **not the best solution**, because teenagers need to develop **self-discipline** themselves."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / privacy 隱私 / verify 驗證 / ID 身分證件",
+     "sample": "[[On top of that,]] enforcing such a law would threaten users' **privacy**. To check who is under 18, companies would have to **verify** every user's age, perhaps by collecting photos of their **ID** cards. Handing that much personal data to tech companies creates new risks."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / screen-time app 螢幕時間應用程式 / goal 目標 / reduced 減少",
+     "sample": "[[For example,]] last year my friends and I used a **screen-time app** and set a weekly **goal** together. Within a month, we **reduced** our daily use by almost an hour, without any law forcing us."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 有道理 / addictive 使人上癮的 / education 教育",
+     "sample": "[[While David has a point that]] apps are **addictive**, **education** is a more lasting answer than a time limit that students can easily get around. Once teenagers understand how these apps work, they can resist them by choice."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / families and schools 家庭與學校 / responsibility 責任",
+     "sample": "[[For these reasons,]] **families and schools**, not the government, should take this **responsibility** and guide teenagers step by step."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 46 — 學測模擬｜長條圖趨勢描述＋個人習慣與理由｜台灣高中生社群媒體使用時間（2020–2023）"
+}

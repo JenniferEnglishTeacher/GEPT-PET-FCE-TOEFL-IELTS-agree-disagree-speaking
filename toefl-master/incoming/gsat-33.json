@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Academics or Facilities?",
+ "zh": "選擇高中時，學業品質和設施活動哪一個比較重要？",
+ "question": "When choosing a high school, should students care more about academic quality or about facilities and extracurricular activities?",
+ "questionZh": "選擇高中時，學生應該比較重視學業品質，還是設施與課外活動？",
+ "professor": "Every year, thousands of families compare high schools before making a decision. Some schools are famous for strict teaching, specialist teachers, and excellent exam results. Others are known for large campuses with theaters, swimming pools, and a wide range of clubs. Of course, families cannot always have both, and choosing the wrong school can affect a student's future. So here is my question for this week's discussion: When choosing a high school, should students care more about academic quality or about facilities and extracurricular activities? Why?",
+ "david": "I think academic quality should come first. High school prepares us for university entrance exams, and specialist teachers make a huge difference. A beautiful theater won't help you pass a chemistry exam. Students can always join clubs outside school, but they cannot easily find great teaching somewhere else.",
+ "mary": "I'd choose the school with better facilities and activities. Teenagers need more than grades. Sports teams, music studios, and drama clubs help us discover our talents and make friends. These experiences also look impressive on university applications, and they keep students motivated and healthy.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "選高中應以學業品質為優先",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / academic quality 學業品質 / priority 優先事項",
+     "sample": "[[I side with David that]] **academic quality** should be the top **priority** when students choose a high school."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / study habits 讀書習慣 / feedback 回饋 / lifelong 終身的",
+     "sample": "[[What is more,]] a school with high academic standards shapes **study habits** that last a lifetime. When teachers set clear deadlines and give detailed **feedback**, students learn to plan their time and correct their own mistakes. These **lifelong** skills remain useful long after the exams are over."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / cousin 表哥 / subject specialists 專科老師 / independently 獨立地",
+     "sample": "[[A case in point is]] my **cousin**, who transferred from a school with an impressive sports center to one with strong **subject specialists**. In just one year, his math grade rose dramatically, and he started to study **independently**, without a private tutor."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary has a point, 雖然 Mary 有道理 / community centers 社區中心 / outside school 校外",
+     "sample": "[[Although Mary has a point,]] students can find sports and music at **community centers** **outside school**, while excellent teaching is much harder to replace."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / foundation 基礎 / future 未來",
+     "sample": "[[For these reasons,]] I believe strong academics give students the best **foundation** for their **future**."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "選高中應重視設施與課外活動",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / facilities 設施 / extracurricular activities 課外活動",
+     "sample": "[[I agree with Mary that]] good **facilities** and **extracurricular activities** matter more when choosing a high school."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / teamwork 團隊合作 / leadership 領導力 / employers 雇主",
+     "sample": "[[What is more,]] activities teach skills that classrooms rarely do, such as **teamwork**, **leadership**, and handling pressure. Organizing a concert or captaining a team forces students to solve real problems with other people. Many **employers** value these abilities as much as good grades."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / theater 劇場 / stage fright 怯場 / confident 有自信的",
+     "sample": "[[A case in point is]] my best friend, who was extremely shy in junior high. At her new school, which has a real **theater**, she joined the drama club and gradually overcame her **stage fright**. Now she is one of the most **confident** speakers in our class."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David has a point, 雖然 David 有道理 / online courses 線上課程 / cram schools 補習班",
+     "sample": "[[Although David has a point,]] students can get academic help from **online courses** or **cram schools**, but a stage or a pool is much harder to find."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / well-rounded 全方位發展的 / happier 更快樂的",
+     "sample": "[[For these reasons,]] a school with rich activities produces **happier**, more **well-rounded** students."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 33 — 比較與對比 Workbook｜比較與對比（逐點比較法）＋表明偏好｜兩所寄宿學校：St. Edmund's vs. The King's School"
+}

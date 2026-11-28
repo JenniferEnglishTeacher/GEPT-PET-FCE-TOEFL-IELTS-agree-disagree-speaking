@@ -1,0 +1,87 @@
+{
+ "category": "Environment",
+ "title": "Should Popular Tourist Destinations Limit the Number of Visitors?",
+ "zh": "熱門觀光地應該限制遊客人數嗎？",
+ "question": "Should popular tourist destinations limit the number of visitors who can come each day, even if it reduces tourism income? Why or why not?",
+ "questionZh": "熱門觀光地是否應該限制每天的遊客人數，即使這會減少觀光收入？為什麼？",
+ "professor": "Tourism is booming again around the world. Places such as Bali, Venice and Kyoto now welcome millions of visitors every year, bringing jobs and income to local communities. However, residents complain about traffic, pollution, rising rents and crowded streets, and some natural sites are being seriously damaged. In response, several destinations have introduced daily visitor limits or entry fees. Others worry that such limits hurt small businesses and make travel a privilege of the rich. What do you think? Should popular destinations limit the number of visitors?",
+ "david": "Yes, limits are necessary. Too many tourists destroy the very things people come to see, from coral reefs to quiet temples. If a place is ruined, tourism income will disappear anyway. A daily limit protects the environment and the quality of life of local residents, and visitors also get a much better experience.",
+ "mary": "I disagree. In many destinations, tourism is the main source of income, and small shops, drivers and guides depend on every visitor. Strict limits would hurt them first. Instead of turning people away, governments should spread tourists out by promoting less famous areas and improving public transportation. That way, everyone benefits.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "應限制遊客人數",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 的看法 / visitor limits 遊客人數限制 / protect 保護",
+     "sample": "[[I agree with David that]] **visitor limits** are necessary, because they **protect** popular destinations before the damage becomes permanent."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another key point is that 另一個重點是 / local residents 當地居民 / rents 房租 / move away 搬走",
+     "sample": "[[Another key point is that]] overtourism pushes **local residents** out of their own neighborhoods. When too many homes become tourist rentals, **rents** rise sharply, and many families are forced to **move away**, leaving historic towns without the people who make them special."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / reservation system 預約制 / trail 步道 / recovered 恢復了",
+     "sample": "[[For example,]] Taiwan requires hikers to apply for permits before climbing Yushan. Thanks to this **reservation system**, the **trail** is no longer overcrowded, and many areas along the path have **recovered** from heavy use."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "While Mary has a point that 雖然 Mary 說得有道理 / income 收入 / long-term 長期的",
+     "sample": "[[While Mary has a point that]] small businesses need **income**, a ruined destination cannot support anyone in the **long term**, and fewer but happier visitors often spend more money per person."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / sustainable 永續的 / future generations 後代",
+     "sample": "[[For these reasons,]] I believe daily limits make tourism **sustainable** for both locals and **future generations**, who deserve to see these places too."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "應分散遊客而非限制",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with Mary because 我支持 Mary，因為 / spread out 分散 / livelihoods 生計",
+     "sample": "[[I side with Mary because]] it is wiser to **spread out** tourists than to turn them away, since millions of **livelihoods** depend on them."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / privilege 特權 / students 學生 / expensive 昂貴的",
+     "sample": "[[On top of that,]] strict limits would turn travel into a **privilege**. When entry becomes scarce, tickets quickly become **expensive**, so wealthy tourists still get in while **students** and ordinary families are the first to lose the chance to explore the world."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "To illustrate, 舉例說明 / promoted 推廣 / villages 村莊 / benefited 受益",
+     "sample": "[[To illustrate,]] when southern Bali became overcrowded, local tourism groups **promoted** quieter **villages** in the north and east. Visitors enjoyed a more authentic trip, and local families there **benefited** from new homestays and tours."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that 雖然 David 說得對 / crowds 人潮 / management 管理",
+     "sample": "[[Although David is right that]] huge **crowds** cause damage, better **management**, such as timed tickets and public transportation, can solve this without closing the door."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / balance 平衡 / welcome 歡迎",
+     "sample": "[[Therefore,]] I believe destinations should keep their doors open to **welcome** visitors and find a better **balance** instead of setting limits."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 64 — 書信寫作｜分享旅遊經驗＋推薦信（經歷描述＋推薦理由）｜峇里島之旅"
+}

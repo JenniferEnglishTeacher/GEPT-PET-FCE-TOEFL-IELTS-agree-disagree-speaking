@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "One Shared Grade for Group Projects?",
+ "zh": "小組專題應該全組同分嗎？",
+ "question": "Should all members of a group project receive the same grade, or should each student be graded individually?",
+ "questionZh": "小組專題的所有成員應該拿同樣的分數，還是每位學生應該分別評分？",
+ "professor": "Today we will look at how group work is assessed. Group projects are now common at every level of education because employers value teamwork. However, students often complain that grading is unfair: in many classes, every member of a group receives the same score, no matter how much each person actually contributed. Some educators say a shared grade teaches students to take responsibility for one another. Should all members of a group project receive the same grade, or should each student be graded individually? Why?",
+ "david": "I think everyone in a group should get the same grade. In the real world, a company succeeds or fails as a team, not as individuals. A shared grade pushes members to support one another, solve conflicts, and make sure nobody falls behind. If students are graded separately, they may focus only on their own part and ignore the team.",
+ "mary": "I disagree with a shared grade. It simply isn't fair. In almost every group, one or two people do most of the work while others relax and still get the same score. That rewards laziness and discourages the most hard-working students. Teachers should grade each student's contribution so that the score reflects real effort.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "小組專題應全組同分",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I share David's view that 我認同 David 的看法 / shared grade 共同成績 / group projects 小組專題",
+     "sample": "[[I share David's view that]] a **shared grade** is the best way to assess **group projects**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Beyond that, it is worth noting that 除此之外，值得注意的是 / measure 衡量 / accurately 準確地 / invisible 看不見的 / encouraging 鼓勵",
+     "sample": "[[Beyond that, it is worth noting that]] teachers cannot **measure** individual contributions **accurately**. Much of the real work in a team is **invisible**: calming an argument, **encouraging** a shy member, or checking everyone's slides late at night. A separate score would ignore these efforts and reward only the tasks that are easy to see."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … as an example. 以…為例 / science project 科學專題 / struggled 吃力 / volunteered 主動 / tutored 指導",
+     "sample": "[[Take]] my last **science project** [[as an example.]] One teammate **struggled** with the data, so two of us **volunteered** to help and **tutored** him after school. Because we shared one grade, everyone cared about his part, and he finally understood the topic and presented it with confidence."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary argues that …, but 雖然 Mary 主張…，但 / laziness 懶惰 / roles 角色 / prevent 預防",
+     "sample": "[[Mary argues that]] shared grades reward **laziness**, [[but]] clear **roles** and regular check-ins can **prevent** that problem."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Overall, 總體而言 / responsibility 責任 / teamwork 團隊合作",
+     "sample": "[[Overall,]] one grade teaches students shared **responsibility**, which is the true purpose of **teamwork** in school and at work."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "每位學生應分別評分",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I am on Mary's side, because 我站在 Mary 這邊，因為 / individually 個別地 / effort 努力",
+     "sample": "[[I am on Mary's side, because]] grades should reflect each student's real **effort**, so members should be graded **individually**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "A further concern is that 另一個顧慮是 / transcripts 成績單 / applications 申請 / misleading 誤導的 / unfairly 不公平地",
+     "sample": "[[A further concern is that]] project scores appear on school **transcripts** and university **applications**. If a weak group pulls down a strong student's score, or a lazy student is lifted by others, the record becomes **misleading**. Students should not be judged **unfairly** for decisions they did not make or work they did not do."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / peer evaluations 互評 / honest 誠實的 / logs 紀錄 / attitude 態度",
+     "sample": "[[For example,]] my history teacher now uses **peer evaluations** and weekly work **logs**. Members write **honest** comments about who did what, and part of each score depends on them. Since then, nobody has avoided their share, and our group's **attitude** has improved."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David claims that …, 儘管 David 聲稱 / companies 公司 / performance reviews 績效考核",
+     "sample": "[[Although David claims that]] teams succeed together, even **companies** use individual **performance reviews** to decide pay and promotions."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "To sum up, 總而言之 / fairness 公平 / motivation 動力",
+     "sample": "[[To sum up,]] individual grading protects **fairness** and keeps every member's **motivation** high from start to finish."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 22 — 學測模擬｜雙圖比較＋二選一偏好｜報告形式：個人報告 vs. 小組報告"
+}

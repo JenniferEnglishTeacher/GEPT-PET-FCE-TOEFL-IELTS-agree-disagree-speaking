@@ -1,0 +1,87 @@
+{
+ "category": "Technology & AI",
+ "title": "Will AI Chatbots Make Students Better or Worse Thinkers?",
+ "zh": "AI 聊天機器人會讓學生更會思考，還是更不會思考？",
+ "question": "Will AI chatbots such as ChatGPT make students better thinkers or worse thinkers? Explain your view.",
+ "questionZh": "像 ChatGPT 這樣的 AI 聊天機器人，會讓學生成為更好的思考者，還是更差的思考者？請說明你的看法。",
+ "professor": "AI chatbots can now explain difficult concepts, summarize long articles, and even write complete essays in seconds. Many students use them every day. Some educators believe chatbots will make students better thinkers, because students can ask endless questions and receive instant feedback. Others worry that students will hand their thinking over to machines and lose the ability to solve problems on their own. What is your view? Will AI chatbots make students better or worse thinkers? Why?",
+ "david": "I think chatbots will make students better thinkers. In a class of forty students, it's hard to ask the teacher every question. A chatbot never gets tired of explaining, so curious students can keep asking 'why' until they really understand. It's like having a patient tutor who helps you go deeper into a topic.",
+ "mary": "I believe they will make students worse thinkers. Thinking is hard work, and when an easy answer is one click away, most people will take the shortcut. If a chatbot writes your summary or solves your math problem, your brain doesn't get any exercise. Over time, students may lose the habit of struggling with difficult questions.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "AI 聊天機器人會讓學生成為更好的思考者",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / better thinkers 更好的思考者 / used wisely 被明智地使用",
+     "sample": "[[I side with David that]] AI chatbots can make students **better thinkers**, as long as they are **used wisely**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / challenge 挑戰 / argue against 反駁 / weak points 弱點",
+     "sample": "[[What is more,]] a chatbot can **challenge** students' ideas. Students can ask it to **argue against** their opinions or find **weak points** in their essays. This kind of debate trains them to defend their views with logic and evidence, which is the heart of good thinking."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / history report 歷史報告 / questions 問題 / deeper 更深入",
+     "sample": "[[A case in point is]] my **history report** on the Industrial Revolution. Instead of asking the chatbot to write it, I asked it to give me **questions** about my draft, such as who benefited and who suffered. Answering them pushed my analysis much **deeper** than before."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Admittedly, Mary is right that 誠然 Mary 說得對 / shortcut 捷徑 / teach 教導",
+     "sample": "[[Admittedly, Mary is right that]] some students will take the **shortcut**, but schools can **teach** them to use AI as a thinking partner rather than an answer machine."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / curiosity 好奇心 / sharpen 磨練",
+     "sample": "[[For these reasons,]] chatbots can feed students' **curiosity** and **sharpen** their minds."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "AI 聊天機器人會讓學生成為更差的思考者",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / worse thinkers 更差的思考者 / effort 努力",
+     "sample": "[[I agree with Mary that]] chatbots are likely to make students **worse thinkers**, because real learning requires **effort** that AI makes easy to skip."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / judge 判斷 / errors 錯誤 / background knowledge 背景知識",
+     "sample": "[[On top of that,]] students who depend on AI cannot **judge** whether its answers are right. Chatbots often make **errors** in a confident tone, and only people with solid **background knowledge** can notice them. Without that knowledge, students simply accept whatever the machine says."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / classmate 同學 / summaries 摘要 / without help 沒有幫助的情況下",
+     "sample": "[[For instance,]] one of my **classmates** used AI to write all his reading **summaries** last semester. When our teacher asked us to summarize an article in class **without help**, he could hardly write a single sentence and felt completely lost."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 有道理 / patient 有耐心的 / most students 大多數學生",
+     "sample": "[[While David has a point that]] a chatbot is a **patient** tutor, **most students** will use it to finish homework quickly, not to ask deeper questions."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / limit 限制 / independent thinking 獨立思考",
+     "sample": "[[For these reasons,]] schools should **limit** chatbot use to protect **independent thinking**."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 43 — 優缺點分析＋個人經驗｜兩段式（論說＋記敘）｜ChatGPT 的優缺點與我如何使用"
+}

@@ -1,0 +1,87 @@
+{
+ "category": "Government & society",
+ "title": "Should Cities Use More Traffic Cameras to Fine Drivers?",
+ "zh": "城市是否應該裝設更多交通攝影機來開罰違規駕駛？",
+ "question": "Should cities install many more automated cameras to catch and fine drivers who speed, run red lights, or use their phones? Why or why not?",
+ "questionZh": "城市是否應該裝設更多自動攝影機，抓拍並開罰超速、闖紅燈或使用手機的駕駛？為什麼？",
+ "professor": "Traffic accidents remain one of the leading causes of injury in many countries, especially among young people. Some cities have responded by installing hundreds of automated cameras that can detect speeding, red-light running, and even drivers holding a phone. Supporters say the cameras change behavior because drivers know they will be caught. Critics argue that cameras mainly raise money for the government and do little to fix dangerous roads. Should cities install many more traffic cameras? Why or why not?",
+ "david": "Yes, cities should install more cameras. Police officers cannot be at every intersection, but cameras can watch the roads twenty-four hours a day. When drivers know that breaking the rules will definitely lead to a fine, they slow down and put their phones away. It is a simple, fair way to make everyone follow the same rules.",
+ "mary": "I'm not convinced. Drivers just slow down in front of the camera and speed up again right after it. If a road is so dangerous that it needs a camera, the city should fix the road instead, for example by adding sidewalks or narrowing the lanes. That kind of change protects people all the time.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "城市應該裝設更多交通攝影機",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / automated cameras 自動攝影機 / save lives 拯救生命",
+     "sample": "[[I side with David that]] cities should install more **automated cameras**, because they are one of the quickest ways to **save lives** on the road."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / phone use 使用手機 / hard to spot 難以察覺 / evidence 證據",
+     "sample": "[[What is more,]] modern cameras can detect **phone use**, which is extremely **hard to spot** with human eyes. Police officers cannot see inside every car, but a camera records clear **evidence** that drivers cannot argue with, so the rule finally becomes real."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / average-speed cameras 區間測速 / tunnel 隧道 / the whole section 整段路",
+     "sample": "[[A case in point is]] the **average-speed cameras** in a long highway **tunnel** near my hometown. Because they measure speed over **the whole section**, drivers cannot just brake for a moment. Since they were installed, the traffic there has become noticeably calmer and safer."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Admittedly, Mary is right that 誠然 Mary 說得對 / redesigning roads 改造道路 / years 好幾年 / meanwhile 在此同時",
+     "sample": "[[Admittedly, Mary is right that]] **redesigning roads** helps, but it takes **years** and huge budgets. **Meanwhile**, cameras protect people immediately."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / effective 有效的 / affordable 負擔得起的",
+     "sample": "[[For these reasons,]] more cameras are an **effective** and **affordable** step toward safer streets for everyone who uses them."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "城市不該只靠更多攝影機，應改善道路設計",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / root of the problem 問題根源 / road design 道路設計",
+     "sample": "[[I agree with Mary that]] cameras do not deal with the **root of the problem**, which is often poor **road design**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / trust 信任 / money-making 賺錢的 / resentment 不滿",
+     "sample": "[[On top of that,]] too many cameras can damage public **trust**. When drivers receive fines for driving a few kilometers over the limit on an empty road, they start to see cameras as a **money-making** tool. This **resentment** makes people less willing to support other safety measures."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / raised crosswalks 加高的行人穿越道 / speed bumps 減速丘 / naturally 自然地",
+     "sample": "[[For instance,]] the street outside my school used to be dangerous, but instead of adding a camera, the city built **raised crosswalks** and **speed bumps**. Now every car slows down **naturally**, day and night, and students can cross the road without fear."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 有道理 / police 警察 / only at that spot 只在那個地點",
+     "sample": "[[While David has a point that]] cameras work when the **police** are absent, they change behavior **only at that spot**, while better design protects the whole street."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / invest in 投資於 / safer roads 更安全的道路",
+     "sample": "[[For these reasons,]] cities should **invest in** **safer roads** rather than more cameras."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 42 — 問題解決 Problem–Solution Essay｜原因分析＋解決方法｜交通事故"
+}

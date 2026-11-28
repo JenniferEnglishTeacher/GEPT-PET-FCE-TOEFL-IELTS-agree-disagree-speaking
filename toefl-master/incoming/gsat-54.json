@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Should Parents Make Children Continue an Activity They Want to Quit?",
+ "zh": "孩子想放棄才藝或運動時，父母該堅持讓他們繼續嗎？",
+ "question": "When a child wants to quit an activity such as piano lessons or a sports team, should parents insist that the child continue, or should they let the child decide? Why?",
+ "questionZh": "當孩子想放棄鋼琴課或運動校隊等活動時，父母應該堅持要孩子繼續，還是讓孩子自己決定？為什麼？",
+ "professor": "Many adults say they are grateful that their parents did not let them quit music lessons or sports when they were young, because those skills later became a lifelong passion. Others remember being forced to practice and say it made them hate the activity. Psychologists also disagree: some stress the value of persistence, while others stress the importance of children's own motivation. So I want to hear your view. When a child wants to quit an activity, should parents insist that the child continue, or let the child decide?",
+ "david": "I think parents should insist, at least for a while. Every skill becomes boring or difficult at some point, and that is exactly when children want to quit. If parents always let them stop, children will never learn to push through difficulty. Many of my friends who stayed with their instruments are now glad they did.",
+ "mary": "I disagree. A passion has to come from inside. If children are forced to continue something they dislike, they may do the minimum and end up hating it. It is better to let them quit and try other activities until they find something they truly love, because then they will practice without being pushed.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "父母應先堅持讓孩子繼續",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / insist 堅持 / for a while 一段時間",
+     "sample": "[[I side with David that]] parents should **insist** that children continue an activity **for a while**, especially when the only problem is that it has become difficult."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / plateau 停滯期 / breakthrough 突破 / reward 回報",
+     "sample": "[[What is more,]] most skills include a **plateau**, a stage where practice seems useless. Children who quit at this point never experience the **breakthrough** that comes next, so they miss the real **reward** of hard work and may give up easily in other areas too."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / piano lessons 鋼琴課 / begged 懇求 / recital 發表會",
+     "sample": "[[For instance,]] I **begged** to stop my **piano lessons** when I was ten. My mother asked me to stay one more year, and after my first **recital**, I fell in love with the piano. Today, I practice every day by choice."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary is right that 雖然 Mary 說得對 / motivation 動機 / grow 成長 / effort 努力",
+     "sample": "[[Although Mary is right that]] **motivation** matters, it often **grows** after children put in **effort** and see progress, not before."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "In short, 簡言之 / persistence 毅力 / lifelong 終身的",
+     "sample": "[[In short,]] a little **persistence** in childhood can turn a difficult hobby into a **lifelong** passion."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "應讓孩子自己決定",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / decide 決定 / genuine 真正的",
+     "sample": "[[I agree with Mary that]] children should be allowed to **decide**, because a **genuine** passion cannot be created by pressure."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / relationship 親子關係 / conflict 衝突 / trust 信任",
+     "sample": "[[On top of that,]] forcing a child to continue often damages the parent-child **relationship**. Daily arguments about practice create **conflict**, and children may stop sharing their real feelings. When parents respect their choices instead, children learn to **trust** them and to take responsibility for their own decisions."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / violin 小提琴 / basketball 籃球 / court 球場",
+     "sample": "[[For example,]] my cousin cried before every **violin** lesson for three years. When his parents finally let him quit, he joined a **basketball** team, and now he is on the **court** every morning without being told. He has never once asked to quit."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 說得有道理 / persistence 毅力 / chosen 自己選擇的",
+     "sample": "[[While David has a point that]] **persistence** is important, children learn it best through goals they have **chosen** themselves."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / explore 探索 / support 支持",
+     "sample": "[[Therefore,]] parents should **support** their children to **explore** different activities until they find their own passion."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 54 — 仿 Dear Basketball｜經驗敘述＋理由（我熱愛的事物：為何熱愛＋如何培養）｜我的熱情 My Passion"
+}

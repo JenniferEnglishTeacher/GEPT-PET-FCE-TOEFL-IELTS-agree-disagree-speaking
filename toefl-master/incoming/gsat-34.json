@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Better Buildings or Better Teachers?",
+ "zh": "政府多出的教育經費，應該用來改善校舍設備，還是培訓與留住教師？",
+ "question": "If a government has extra money for education, should it spend it mainly on improving school buildings and equipment or on training and paying teachers?",
+ "questionZh": "如果政府有額外的教育經費，應該主要用於改善校舍與設備，還是用於培訓教師並提高待遇？",
+ "professor": "Governments around the world are under pressure to improve their schools, but their budgets are limited. Some experts point to old buildings, broken air conditioners, and outdated computers, and they say students cannot learn in poor conditions. Others argue that the quality of teachers matters far more than the quality of classrooms. Suppose your government has just received extra money for education. Should it spend that money mainly on improving school buildings and equipment, or on training and paying teachers? Explain your view.",
+ "david": "I'd spend it on buildings and equipment. Many schools are simply too hot, crowded, or unsafe. If students are sweating in a classroom with no air conditioning, even a great teacher can't keep them focused. Modern labs and computers also prepare students for future jobs.",
+ "mary": "I think the money should go to teachers. A skilled teacher can inspire students in any room, but a new building cannot teach anything by itself. Better salaries would also attract talented graduates into teaching, and training would help teachers use new methods.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "多出的經費應優先改善校舍與設備",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / buildings and equipment 校舍與設備 / extra money 額外經費",
+     "sample": "[[I side with David that]] the **extra money** should go mainly to school **buildings and equipment**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / long-lasting 持久的 / generations 世代 / one-time 一次性的",
+     "sample": "[[What is more,]] spending on facilities creates **long-lasting** benefits. A **one-time** investment in a safe building or a science lab can serve several **generations** of students, whereas salary increases must be paid again every single year and can disappear when budgets shrink."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / renovated 翻修過的 / attendance 出席率 / complaints 抱怨",
+     "sample": "[[A case in point is]] my old junior high school, which was **renovated** three years ago. After the leaking roofs were fixed and fans were installed, **attendance** improved, and teachers' **complaints** about sleepy classes almost disappeared. Clearly, a better environment helped the same teachers achieve far better results."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary has a point, 雖然 Mary 有道理 / talented 有才華的 / poor conditions 惡劣的環境",
+     "sample": "[[Although Mary has a point,]] even **talented** teachers often leave schools with **poor conditions**, so good buildings actually help schools keep their best staff for longer."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / foundation 地基 / effective 有效的",
+     "sample": "[[For these reasons,]] I believe better facilities are the **foundation** of **effective** education, and they should come first."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "多出的經費應優先培訓與留住教師",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / training 培訓 / paying teachers 提高教師待遇",
+     "sample": "[[I agree with Mary that]] the money should be spent on **training** and **paying teachers**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / reach 惠及 / every classroom 每間教室 / construction 建設工程",
+     "sample": "[[What is more,]] investing in teachers can **reach** students much faster than **construction**. A building project may take years to finish and only helps one school, but a training program can improve lessons in **every classroom** within a single semester."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / workshop 研習 / group discussions 小組討論 / engaged 投入的",
+     "sample": "[[A case in point is]] my English teacher, who attended a **workshop** on active learning last summer. She replaced long lectures with **group discussions** and short presentations, and our class became far more **engaged**, even though we still study in the same old room. Clearly, her new skills mattered far more than the building."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David has a point, 雖然 David 有道理 / basic repairs 基本維修 / bulk 大部分",
+     "sample": "[[Although David has a point,]] governments can fund **basic repairs** separately and still give the **bulk** of new money to the people who actually teach."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / heart 核心 / quality education 優質教育",
+     "sample": "[[For these reasons,]] I believe teachers remain the **heart** of **quality education**, so they deserve the investment first."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 34 — 議論文 Workbook｜二選一（設施 vs. 課程）＋讓步反駁｜政府教育預算該優先投入哪裡"
+}

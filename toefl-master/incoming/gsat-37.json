@@ -1,0 +1,87 @@
+{
+ "category": "Technology & AI",
+ "title": "Should Students Be Allowed to Use AI for Homework?",
+ "zh": "學校是否應該允許學生用 AI 工具完成作業？",
+ "question": "Should schools allow students to use AI tools such as chatbots when they do their homework? Why or why not?",
+ "questionZh": "學校是否應該允許學生在寫作業時使用聊天機器人等 AI 工具？為什麼？",
+ "professor": "Generative AI tools can now explain difficult concepts, correct grammar, and even write complete essays in a few seconds. Some schools have decided to welcome these tools and teach students how to use them responsibly. Others have banned AI for homework because they worry that students will stop thinking for themselves and that teachers will no longer know who really did the work. What is your view? Should schools allow students to use AI tools for homework? Why or why not?",
+ "david": "Yes, schools should allow it. AI is like a patient tutor that is available at midnight, when no teacher is. If a student is stuck on a math problem, a chatbot can explain each step. Students will use AI in their future jobs anyway, so school is the best place to learn how to use it properly.",
+ "mary": "I disagree. Homework exists so that students practice on their own. If a chatbot can write the essay or solve the problem, many students will simply copy the answer and learn nothing. Teachers also cannot grade fairly when they do not know who did the work. AI should stay out of homework.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "學校應允許學生用 AI 寫作業",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / allow 允許 / clear rules 清楚的規則",
+     "sample": "[[I side with David that]] schools should **allow** students to use AI for homework, as long as there are **clear rules**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / instant feedback 即時回饋 / mistakes 錯誤 / confidence 信心",
+     "sample": "[[What is more,]] AI gives students **instant feedback**. Instead of waiting a week for a corrected essay, a student can find her grammar **mistakes** the same evening, fix them while the lesson is still fresh, and gain **confidence** step by step."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / chat record 對話紀錄 / honest 誠實的 / improved 進步了",
+     "sample": "[[A case in point is]] my English class, where we may use a chatbot only to check our drafts and must attach the **chat record**. Our teacher says the essays have become more **honest**, and many students' writing has clearly **improved**."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary has a point, 雖然 Mary 有道理 / copying 抄襲 / in class 在課堂上",
+     "sample": "[[Although Mary has a point]] about **copying**, teachers can easily solve this problem by giving short quizzes **in class**, where students must show what they really know without any help."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / guided 有引導的 / partner 夥伴",
+     "sample": "[[For these reasons,]] **guided** AI use can turn homework into a better learning **partner** for every student."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "學校不應允許學生用 AI 寫作業",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / independent practice 獨立練習 / homework 作業",
+     "sample": "[[I agree with Mary that]] **homework** should remain a time for **independent practice**, so AI tools should not be allowed."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / struggle 掙扎、努力 / memory 記憶 / effort 努力",
+     "sample": "[[What is more,]] real learning often comes from **struggle**. When students spend twenty minutes solving a hard problem by themselves, the method stays in their **memory** for a long time. If a chatbot removes that **effort**, students may feel they understand the lesson, but they quickly forget it."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / offline exam 離線考試 / panicked 驚慌 / formulas 公式",
+     "sample": "[[A case in point is]] my classmate, who used AI for every physics assignment. During our **offline exam**, he **panicked** because he could not remember any of the basic **formulas** he had \"practiced.\""
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David has a point, 雖然 David 有道理 / future jobs 未來工作 / basics 基礎",
+     "sample": "[[Although David has a point]] about **future jobs**, students can learn AI skills in special lessons at school after they have fully mastered the **basics**."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / AI-free AI 不介入的 / skills 能力",
+     "sample": "[[For these reasons,]] keeping homework **AI-free** is the best way to build the **skills** that students truly need."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 37 — GEPT 中級／中高級 Unit 3｜問題解決（問題描述＋兩個解決方法＋呼籲行動）｜如何引導學生正確使用 AI 學習"
+}

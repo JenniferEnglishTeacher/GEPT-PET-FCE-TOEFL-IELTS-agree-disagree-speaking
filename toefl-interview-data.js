@@ -22501,5 +22501,7529 @@ window.TOEFL_INTERVIEW_SETS = [
     ]
    }
   ]
+ },
+ {
+  "number": 228,
+  "title": "School Events and Student Stalls",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about school events and extracurricular activities. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 01 — 112年第二次北模｜單圖描述＋同意／反對｜校慶園遊會：學生該不該擺攤賣飲食",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To begin, could you tell me about an event your school holds every year and what you usually do at it?",
+    "structure": [
+     "Answer: the event",
+     "Detail: what happens",
+     "Your role",
+     "Feeling"
+    ],
+    "patterns": [
+     "Every year, my school holds ...",
+     "What I usually do is ...",
+     "It's the one day when ..."
+    ],
+    "vocabulary": [
+     "anniversary fair",
+     "booth",
+     "relay race",
+     "festive"
+    ],
+    "modelAnswers": [
+     "Every December my school holds an anniversary fair. Each class runs a booth, there's a relay race in the morning, and guest singers perform in the afternoon. What I usually do is help at my class's stall, since I'm good at handling money. It's the one day when the whole campus feels relaxed and festive, so I always look forward to it."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe students learn useful real-world skills by running stalls at school fairs. Do you agree? Why or why not?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I mostly agree, because ...",
+     "When my class ..., we had to ...",
+     "Those are skills that ..."
+    ],
+    "vocabulary": [
+     "budget",
+     "set prices",
+     "divide the work",
+     "supervise"
+    ],
+    "modelAnswers": [
+     "I mostly agree, because running a stall is like running a tiny business. When my class sold sandwiches, we had to plan a budget, set prices and divide the work among thirty people. Those are skills that exams simply don't measure. I'd only add that teachers should supervise, especially when food is involved, because safety comes first."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Others worry that preparing for these events takes too much time away from studying. How could schools deal with this problem?",
+    "structure": [
+     "Acknowledge the problem",
+     "Solution",
+     "Why it works",
+     "Result"
+    ],
+    "patterns": [
+     "That's a fair point, because ...",
+     "I think the solution is ..., not ...",
+     "That way, students could ..."
+    ],
+    "vocabulary": [
+     "midterms",
+     "schedule",
+     "fall behind",
+     "workload"
+    ],
+    "modelAnswers": [
+     "That's a fair point, because our fair was held right before midterms and many of us felt exhausted. I think the solution is better scheduling, not cancelling the event. Schools could hold the fair after exams and give classes a few lessons to prepare. That way, students could enjoy the event fully without falling behind in their studies."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Hypothetical",
+    "timing": "45 sec",
+    "prompt": "If you could change one thing about your school's fair, what would it be and why?",
+    "structure": [
+     "The change",
+     "Reason",
+     "How it would work",
+     "Benefit"
+    ],
+    "patterns": [
+     "If I could change one thing, I would ...",
+     "The reason is that ...",
+     "It's a small change, but ..."
+    ],
+    "vocabulary": [
+     "environmentally friendly",
+     "plastic waste",
+     "reusable cup",
+     "discount"
+    ],
+    "modelAnswers": [
+     "If I could change one thing, I would make the fair more environmentally friendly. The reason is that last year we produced a huge amount of plastic waste. I'd ask every visitor to bring a reusable cup and give a small discount to those who do. It's a small change, but it would teach everyone a useful habit."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 229,
+  "title": "Teenagers and Pocket Money",
+  "category": "Interview Practice · Work & Money",
+  "intro": "You have agreed to take part in a research study about how young people manage money. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 02 — 111年第二次北模｜長條圖（百分比）描述＋個人比較｜高中生零用錢用途",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for taking part. First, could you tell me how you usually spend your allowance in a typical month?",
+    "structure": [
+     "Answer: main spending",
+     "Detail: other items",
+     "Saving habit",
+     "Feeling"
+    ],
+    "patterns": [
+     "Most of my allowance goes on ...",
+     "I also try to ...",
+     "Honestly, I wish I could ..."
+    ],
+    "vocabulary": [
+     "allowance",
+     "set aside",
+     "reference book",
+     "impulse buy"
+    ],
+    "modelAnswers": [
+     "Most of my allowance goes on food and drinks with friends after school. I also try to set aside a small part every month, and occasionally I buy English novels because I'm preparing for the GSAT. Honestly, I wish I could save more, but bubble tea is hard to resist after a long day of classes."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "A survey found that only about one in four students spends money on study materials. Why do you think that number is so low?",
+    "structure": [
+     "Main reason",
+     "Second reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I think the main reason is that ...",
+     "On top of that, ...",
+     "So it's not that students don't study; it's that ..."
+    ],
+    "vocabulary": [
+     "free resources",
+     "online lessons",
+     "tutoring",
+     "reference book"
+    ],
+    "modelAnswers": [
+     "I think the main reason is that so many study resources are free online now. Students can watch lessons on video platforms or ask AI tools for explanations. On top of that, parents usually pay for cram school separately. So it's not that students don't study; it's that they don't need to spend their own money on it."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say teenagers should save at least half of their pocket money. Do you agree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Alternative",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "Not completely. Saving is important, but ...",
+     "Teenagers also need to learn ...",
+     "I'd say ... is a more realistic goal."
+    ],
+    "vocabulary": [
+     "strict",
+     "realistic",
+     "spend wisely",
+     "freedom"
+    ],
+    "modelAnswers": [
+     "Not completely. Saving is important, but half seems too strict for most teenagers. Teenagers also need to learn how to spend wisely, and that requires some freedom to make mistakes. I'd say saving around twenty percent is a more realistic goal, because it builds the habit without taking all the fun out of life."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Hypothetical",
+    "timing": "45 sec",
+    "prompt": "Finally, if you suddenly received an extra five thousand dollars, what would you do with it?",
+    "structure": [
+     "The choice",
+     "Reason",
+     "Detail",
+     "Backup plan"
+    ],
+    "patterns": [
+     "I'd probably ...",
+     "because it's a skill I could ...",
+     "Whatever was left, I'd ..."
+    ],
+    "vocabulary": [
+     "online course",
+     "video editing",
+     "savings account",
+     "invest in"
+    ],
+    "modelAnswers": [
+     "I'd probably sign up for a short online course in video editing, because it's a skill I could use in school projects and maybe in a future job. I think investing in myself is better than buying things that I'll forget about in a month. Whatever was left, I'd put into my savings account."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 230,
+  "title": "Teenagers' Smartphone Habits",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about teenagers' smartphone use. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 03 — 111年北模改寫｜圓餅圖描述＋個人習慣與影響｜青少年手機使用時間",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for your time. To start, how many hours a day do you spend on your phone, and what do you mostly use it for?",
+    "structure": [
+     "Answer: hours",
+     "Main use",
+     "Honest detail",
+     "Feeling"
+    ],
+    "patterns": [
+     "Probably about ... on weekdays",
+     "A lot of that is ...",
+     "I'll admit that ..."
+    ],
+    "vocabulary": [
+     "screen time",
+     "group chat",
+     "short videos",
+     "scroll"
+    ],
+    "modelAnswers": [
+     "Probably about three hours on weekdays and more on weekends. A lot of that is messaging classmates in our group chat about homework, and I also use a vocabulary app on the MRT. But I'll admit that at least an hour goes to short videos, especially late at night, which I know isn't ideal."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Research shows teenagers spend only about twelve percent of their phone time on learning. Why do you think that is?",
+    "structure": [
+     "Main reason",
+     "Contrast",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I think it's because ...",
+     "while learning apps require ...",
+     "When you're tired, it's much easier to ..."
+    ],
+    "vocabulary": [
+     "addictive",
+     "notification",
+     "effort",
+     "scroll mindlessly"
+    ],
+    "modelAnswers": [
+     "I think it's because entertainment apps are designed to be addictive, while learning apps require effort. Short videos give you a quick reward every few seconds. When you're tired after school and cram school, it's much easier to scroll mindlessly than to open a vocabulary app and concentrate."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some parents set strict screen-time limits for their children. Is that a good idea?",
+    "structure": [
+     "Position",
+     "For whom",
+     "Better approach",
+     "Reason"
+    ],
+    "patterns": [
+     "It can be, especially for ...",
+     "But for high school students, I think ...",
+     "Otherwise, ..."
+    ],
+    "vocabulary": [
+     "screen-time limit",
+     "agree on",
+     "rules",
+     "get around"
+    ],
+    "modelAnswers": [
+     "It can be, especially for younger kids who can't control themselves yet. But for high school students, I think it works better when parents and teenagers agree on the rules together. Otherwise, teenagers just find ways to get around the limits, like borrowing a sibling's phone, and nobody learns anything."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Personal Change",
+    "timing": "45 sec",
+    "prompt": "What is one change you've made, or would like to make, to your phone habits?",
+    "structure": [
+     "The change",
+     "When / why",
+     "Result",
+     "Advice"
+    ],
+    "patterns": [
+     "I've started ...",
+     "At first it felt ..., but now ...",
+     "I'd recommend it to anyone who ..."
+    ],
+    "vocabulary": [
+     "charge",
+     "bedroom",
+     "fall asleep",
+     "groggy"
+    ],
+    "modelAnswers": [
+     "I've started leaving my phone to charge outside my bedroom at night. At first it felt strange, and I kept wanting to check it. But now I fall asleep much faster and I don't wake up groggy in the morning. I'd recommend it to anyone who stays up late scrolling."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 231,
+  "title": "AI in Students' Learning",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about artificial intelligence in education. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 04 — 111年北模改寫｜長條圖（百分比）描述＋個人反思｜學生使用AI的用途",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for participating. To begin, how do you personally use AI tools for your schoolwork?",
+    "structure": [
+     "Answer: main uses",
+     "Example",
+     "Your rule",
+     "Reason"
+    ],
+    "patterns": [
+     "Mostly for ... and ...",
+     "For example, last week I ...",
+     "I try not to ..., because ..."
+    ],
+    "vocabulary": [
+     "check grammar",
+     "explain a concept",
+     "direct answers",
+     "draft"
+    ],
+    "modelAnswers": [
+     "Mostly for checking my English writing and for explaining science concepts I don't understand. For example, last week I asked a chatbot to explain why my chemistry answer was wrong. I try not to ask for direct answers, though, because I learn much less that way and then I'm stuck in the real exam."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "A survey found that eighty percent of students use AI mainly to get homework answers. Does that surprise you?",
+    "structure": [
+     "Reaction",
+     "Reason",
+     "What it shows",
+     "Suggestion"
+    ],
+    "patterns": [
+     "Not really. ...",
+     "Students are under a lot of pressure, so ...",
+     "I think the number shows that ..."
+    ],
+    "vocabulary": [
+     "shortcut",
+     "pressure",
+     "tempting",
+     "redesign homework"
+    ],
+    "modelAnswers": [
+     "Not really. Students are under a lot of pressure and have too much homework, so taking a shortcut is very tempting. I think the number shows that schools need to redesign homework, for example by asking students to explain their reasoning, instead of just warning them not to use AI."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some schools have banned AI completely. Do you think that's the right approach?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Consequence",
+     "Better option"
+    ],
+    "patterns": [
+     "I don't think so.",
+     "Students will ... anyway, so ...",
+     "Teaching good habits is more realistic than ..."
+    ],
+    "vocabulary": [
+     "ban",
+     "responsibly",
+     "university",
+     "workplace"
+    ],
+    "modelAnswers": [
+     "I don't think so. Students will use AI at university and in the workplace anyway, so banning it now just means they'll never learn to use it responsibly. Many students also use it secretly, which is worse. Teaching good habits, like trying first and checking sources, is more realistic than a complete ban."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what advice would you give a younger student who has just started using AI?",
+    "structure": [
+     "Main advice",
+     "Why",
+     "Second tip",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I'd tell them to always ...",
+     "AI should be the second step, not ...",
+     "And they should double-check ..."
+    ],
+    "vocabulary": [
+     "try on your own",
+     "second step",
+     "double-check",
+     "mistake"
+    ],
+    "modelAnswers": [
+     "I'd tell them to always try a problem on their own first, even if it takes fifteen minutes. AI should be the second step, not the first, because the struggle is where the learning happens. And they should double-check anything important in a textbook, because AI can make mistakes while sounding very confident."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 232,
+  "title": "Living in an Aging Society",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about how young people view an aging society. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 05 — 111年北模改寫｜雙折線圖趨勢描述＋衝擊與因應｜台灣高齡化與少子化",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, how often do you spend time with older people, such as your grandparents?",
+    "structure": [
+     "Answer: how often",
+     "What you do together",
+     "Example",
+     "Feeling"
+    ],
+    "patterns": [
+     "I see my … about once a …",
+     "We usually … together.",
+     "Last weekend, for example, …"
+    ],
+    "vocabulary": [
+     "grandparents",
+     "visit",
+     "family dinner",
+     "share stories"
+    ],
+    "modelAnswers": [
+     "I see my grandparents about once a week, usually on Sunday. We have dinner together, and afterwards my grandfather likes to share stories about his childhood in the countryside. Last weekend, for example, I helped him set up video calls on his new phone. I really enjoy these visits because they make me feel connected to my family's history."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Taiwan's population is aging quickly. What do you think is the biggest problem this will cause?",
+    "structure": [
+     "Main problem",
+     "Reason",
+     "Example",
+     "Who is affected"
+    ],
+    "patterns": [
+     "I think the biggest problem is …",
+     "That's because …",
+     "This puts a lot of pressure on …"
+    ],
+    "vocabulary": [
+     "labor shortage",
+     "long-term care",
+     "pension",
+     "working-age"
+    ],
+    "modelAnswers": [
+     "I think the biggest problem is long-term care. That's because more and more seniors need daily help, but there aren't enough trained caregivers. My aunt, for example, had to quit her job to look after my grandmother. This puts a lot of pressure on working-age families, both emotionally and financially."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people suggest that robots should help care for the elderly. Would you be comfortable with that for your own grandparents?",
+    "structure": [
+     "Position",
+     "What robots can do",
+     "What they can't do",
+     "Balance"
+    ],
+    "patterns": [
+     "Partly, yes.",
+     "Robots could handle tasks like …",
+     "But they can't replace …"
+    ],
+    "vocabulary": [
+     "remind",
+     "lift",
+     "companionship",
+     "human touch"
+    ],
+    "modelAnswers": [
+     "Partly, yes. Robots could handle practical tasks like reminding my grandparents to take their medicine or helping a caregiver lift them out of bed. But they can't replace real companionship. My grandmother would feel lonely talking to a machine all day, so I'd accept robots as helpers, not as the main caregivers."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, if you could give the government one suggestion to encourage young couples to have children, what would it be?",
+    "structure": [
+     "Suggestion",
+     "Why",
+     "How it works",
+     "Expected result"
+    ],
+    "patterns": [
+     "My suggestion would be to …",
+     "Many couples worry about …",
+     "If …, I think more people would …"
+    ],
+    "vocabulary": [
+     "affordable childcare",
+     "public preschool",
+     "parental leave",
+     "financial burden"
+    ],
+    "modelAnswers": [
+     "My suggestion would be to make childcare much more affordable. Many couples worry about the cost of raising a child, especially when both parents work full-time. The government could open more public preschools near offices and MRT stations. If the financial burden were lighter, I think more young people would seriously consider starting a family."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 233,
+  "title": "School Lunch and Eating Habits",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about students' eating habits at school. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 06 — 112年第一次北模｜三圖比較＋三選一偏好｜學校午餐的三種形式",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for helping with our study. First, could you describe what you usually eat for lunch on a school day?",
+    "structure": [
+     "Answer: where/what",
+     "Typical meal",
+     "How you feel about it",
+     "Detail"
+    ],
+    "patterns": [
+     "On most school days, I …",
+     "It usually comes with …",
+     "To be honest, I …"
+    ],
+    "vocabulary": [
+     "set lunch",
+     "balanced",
+     "portion",
+     "picky"
+    ],
+    "modelAnswers": [
+     "On most school days, I eat the set lunch that's delivered to our classroom. It usually comes with rice, soup, three or four dishes, and some fruit, so it's quite balanced. To be honest, I'm a little picky, so I don't love every dish, but the portions are fair and it's much cheaper than buying food outside."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "In your opinion, should students be allowed to order food delivery to school at lunchtime?",
+    "structure": [
+     "Position",
+     "Reason 1",
+     "Reason 2",
+     "Condition"
+    ],
+    "patterns": [
+     "I think it should be allowed, but …",
+     "On the one hand, …",
+     "On the other hand, …"
+    ],
+    "vocabulary": [
+     "occasionally",
+     "plastic waste",
+     "safety",
+     "school gate"
+    ],
+    "modelAnswers": [
+     "I think it should be allowed, but only occasionally. On the one hand, students should have some choice, especially if they dislike the school meal. On the other hand, delivery creates a lot of plastic waste, and crowds at the school gate can be a safety problem. Maybe schools could allow it once a week."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "A lot of school food is thrown away every day. What do you think is the main reason for this?",
+    "structure": [
+     "Main reason",
+     "Explanation",
+     "Example",
+     "Solution"
+    ],
+    "patterns": [
+     "I think the main reason is that …",
+     "For example, in my class, …",
+     "One simple solution would be …"
+    ],
+    "vocabulary": [
+     "appetite",
+     "leftovers",
+     "fixed portions",
+     "serve yourself"
+    ],
+    "modelAnswers": [
+     "I think the main reason is that portions are fixed, but students' appetites are very different. For example, in my class, the boys on the basketball team are always hungry, while some girls only eat half. So leftovers end up in the bucket. One simple solution would be letting students serve themselves and come back for more if they want."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, if you could change one thing about lunch at your school, what would it be and why?",
+    "structure": [
+     "The change",
+     "Why",
+     "How",
+     "Benefit"
+    ],
+    "patterns": [
+     "If I could change one thing, I'd …",
+     "Right now, …",
+     "That way, students could …"
+    ],
+    "vocabulary": [
+     "lunch break",
+     "rush",
+     "nap",
+     "digest"
+    ],
+    "modelAnswers": [
+     "If I could change one thing, I'd make the lunch break a little longer. Right now, we only have about forty minutes for eating, cleaning up, and napping, so many students rush through their meals. Adding fifteen minutes would solve that. That way, students could eat slowly, digest properly, and still get some real rest before afternoon classes."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 234,
+  "title": "AI Agents in Everyday Life",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how people use AI agents in daily life. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 07 — 112年第三次北模｜三圖描述＋個人提案＋優缺點｜AI agent 三種功能與 SDGs 提案",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining. To begin, have you ever let an AI tool complete a task for you, such as planning or shopping? Tell me about it.",
+    "structure": [
+     "Answer: yes/no + task",
+     "What happened",
+     "Result",
+     "Feeling"
+    ],
+    "patterns": [
+     "Yes, once I asked an AI to …",
+     "It came up with …",
+     "I was surprised that …"
+    ],
+    "vocabulary": [
+     "itinerary",
+     "plan a trip",
+     "budget",
+     "adjust"
+    ],
+    "modelAnswers": [
+     "Yes, once I asked an AI to plan a two-day trip to Tainan for my family. It came up with a full itinerary, including restaurants, opening hours, and a budget. I was surprised that it was so detailed, but one museum was actually closed that day, so I had to adjust the plan myself. It saved time, but I still had to check."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Would you trust an AI agent to make purchases automatically with your credit card?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Risk",
+     "Condition"
+    ],
+    "patterns": [
+     "Not completely.",
+     "I'd let it …, but not …",
+     "Only if there were a spending limit …"
+    ],
+    "vocabulary": [
+     "spending limit",
+     "confirm",
+     "small purchases",
+     "mistake"
+    ],
+    "modelAnswers": [
+     "Not completely. I'd let it handle small purchases, like reordering shampoo, but not expensive things such as flight tickets. If it made a mistake, getting a refund could be difficult. Only if there were a strict spending limit and it asked me to confirm every big order would I feel comfortable using it."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people worry that AI agents will make young people lazy. What's your view?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Balance"
+    ],
+    "patterns": [
+     "It depends on how they're used.",
+     "If students just …, then …",
+     "But if they use it to …"
+    ],
+    "vocabulary": [
+     "lazy",
+     "shortcut",
+     "creativity",
+     "learn by doing"
+    ],
+    "modelAnswers": [
+     "It depends on how they're used. If students just let agents do their homework, then yes, they'll stop learning by doing. But if they use agents to try new things, like building a simple game, it can actually boost creativity. My friend learned basic coding by changing the code an AI wrote. So it's about using it as a starting point."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what's one rule you think everyone should follow when using AI agents?",
+    "structure": [
+     "The rule",
+     "Why",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I'd say the most important rule is …",
+     "That's because …",
+     "For example, …"
+    ],
+    "vocabulary": [
+     "double-check",
+     "personal data",
+     "verify",
+     "source"
+    ],
+    "modelAnswers": [
+     "I'd say the most important rule is to never share more personal data than necessary. That's because agents connect to many services, and leaks can happen. For example, a shopping agent doesn't need access to your messages or photos. And of course, people should verify important information from a reliable source before acting on it."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 235,
+  "title": "Holidays and Free Time",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about how young people spend their holidays. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 08 — 112年第三次北模｜三圖比較＋三選一偏好｜連假度假方式",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for participating. To begin, how did you spend your most recent long weekend?",
+    "structure": [
+     "Answer: what you did",
+     "Who with",
+     "Highlight",
+     "Feeling"
+    ],
+    "patterns": [
+     "During my last long weekend, I …",
+     "I spent most of the time …",
+     "The best part was …"
+    ],
+    "vocabulary": [
+     "long weekend",
+     "hang out",
+     "catch up on sleep",
+     "refreshed"
+    ],
+    "modelAnswers": [
+     "During my last long weekend, I mostly stayed in Taipei. I spent the first day catching up on sleep, because I'd just finished my midterms. Then I hung out with two friends at a photography exhibition. The best part was that I didn't have any fixed plans, so I came back to school feeling really refreshed."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Do you think it's better to travel during a long weekend or to rest at home? Why?",
+    "structure": [
+     "Position",
+     "Reason 1",
+     "Reason 2",
+     "Exception"
+    ],
+    "patterns": [
+     "Personally, I'd rather …",
+     "For one thing, …",
+     "Unless …"
+    ],
+    "vocabulary": [
+     "traffic jam",
+     "crowded",
+     "recharge",
+     "off-season"
+    ],
+    "modelAnswers": [
+     "Personally, I'd rather rest at home. For one thing, everyone travels during long weekends, so traffic jams and crowded attractions can make a trip stressful. For another, I really need time to recharge after school. Unless I can travel somewhere quiet, I think it's better to save trips for the off-season, when everything is cheaper too."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Many teenagers spend their holidays on their phones. Is that a problem, in your view?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Suggestion"
+    ],
+    "patterns": [
+     "It can be, if …",
+     "The problem isn't the phone itself, but …",
+     "A better idea would be …"
+    ],
+    "vocabulary": [
+     "screen time",
+     "scroll",
+     "short videos",
+     "offline"
+    ],
+    "modelAnswers": [
+     "It can be, if they do nothing else. The problem isn't the phone itself, but endless scrolling through short videos, which leaves you tired and unfocused. Last winter break, I realized I'd spent six hours a day on my phone. A better idea would be setting a daily screen-time limit and planning at least one offline activity every day."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what advice would you give a stressed student about how to use a long weekend well?",
+    "structure": [
+     "Main advice",
+     "Why",
+     "Practical tip",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I'd suggest that they …",
+     "That's because …",
+     "It also helps to …"
+    ],
+    "vocabulary": [
+     "balance",
+     "schedule",
+     "unwind",
+     "guilt-free"
+    ],
+    "modelAnswers": [
+     "I'd suggest that they divide the weekend into rest, fun, and a little study. That's because doing only one of these usually leads to stress or guilt. For example, they could sleep in on the first day, meet friends on the second, and review for two hours on the last. It also helps to switch off notifications so they can truly unwind."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 236,
+  "title": "Volunteering and Community Service",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about young people and volunteer work. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 09 — 113年第一次全模｜雙圖比較＋二選一偏好｜志工服務地點（安養院 vs. 圖書館）",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To start, can you tell me about any volunteer work you have done?",
+    "structure": [
+     "Where and when",
+     "What you did",
+     "One moment",
+     "What you gained"
+    ],
+    "patterns": [
+     "Last year, I volunteered at …",
+     "My main job was to …",
+     "What I gained most was …"
+    ],
+    "vocabulary": [
+     "volunteer",
+     "service hours",
+     "community center",
+     "sense of achievement"
+    ],
+    "modelAnswers": [
+     "Last year, I volunteered at a community center near my school. My main job was to help elementary students with their homework after class. One boy couldn't do fractions at all, but after a month he got a perfect score on a quiz and showed it to me proudly. What I gained most was a real sense of achievement, which I rarely get from tests. It made me realize I enjoy teaching."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Would you rather volunteer with children or with elderly people? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Brief contrast"
+    ],
+    "patterns": [
+     "I'd rather work with … because …",
+     "Another reason is that …",
+     "Although …, …"
+    ],
+    "vocabulary": [
+     "energetic",
+     "patient",
+     "companionship",
+     "storytelling"
+    ],
+    "modelAnswers": [
+     "I'd rather work with elderly people because many of them feel lonely and just want someone to talk to. Another reason is that they have amazing life stories; my grandfather's neighbor told me what Taipei looked like sixty years ago. Although children are fun and energetic, I think seniors need companionship more, and I'm naturally a patient listener. It also makes me appreciate my own grandparents more."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say that required volunteer hours make students care less about helping others. What do you think?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Suggestion"
+    ],
+    "patterns": [
+     "I partly agree, because …",
+     "For example, some classmates …",
+     "It would be better if …"
+    ],
+    "vocabulary": [
+     "requirement",
+     "box-ticking",
+     "motivation",
+     "meaningful"
+    ],
+    "modelAnswers": [
+     "I partly agree, because when service is required, some students treat it like box-ticking. For example, some classmates only stamp papers at the library for an hour and leave. However, the requirement also pushes people to try something new. It would be better if schools let students choose their own projects and reflect on them, so the experience feels meaningful. Then students would actually remember what they learned."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what advice would you give a student who wants to start volunteering but doesn't know where to begin?",
+    "structure": [
+     "Main advice",
+     "Why",
+     "Practical step",
+     "Encouragement"
+    ],
+    "patterns": [
+     "The first thing I'd suggest is …",
+     "That way, …",
+     "Don't worry if …"
+    ],
+    "vocabulary": [
+     "interest",
+     "sign up",
+     "local",
+     "commitment"
+    ],
+    "modelAnswers": [
+     "The first thing I'd suggest is starting with something you're already interested in, like animals, books, or sports. That way, you're more likely to keep going. A practical step is to check your local library or community center, since they often need weekend help and you can sign up online. Don't worry if it feels awkward at first; everyone improves quickly. Just keep showing up."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 237,
+  "title": "Social Media and Online Life",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how teenagers use social media. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 10 — 113年第一次北模｜三圖比較＋三選一偏好｜最常用的手機應用程式",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Habit",
+    "timing": "45 sec",
+    "prompt": "Thanks for taking part. To begin, how do you usually use social media in a typical day?",
+    "structure": [
+     "Which apps",
+     "When",
+     "What for",
+     "How you feel"
+    ],
+    "patterns": [
+     "I usually check … when …",
+     "Mostly, I use it to …",
+     "To be honest, …"
+    ],
+    "vocabulary": [
+     "group chat",
+     "post",
+     "feed",
+     "keep in touch"
+    ],
+    "modelAnswers": [
+     "I usually check social media on the bus to school and again after dinner. Mostly, I use it to keep in touch with friends and follow my class group chat, where people post homework reminders. I also watch a few cooking videos. To be honest, I sometimes scroll longer than I plan, especially at night, so I've started leaving my phone outside my bedroom."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Do you think the number of likes a post gets is important to teenagers? Why?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Your view"
+    ],
+    "patterns": [
+     "I think it matters more than it should, because …",
+     "For instance, …",
+     "Personally, I try to …"
+    ],
+    "vocabulary": [
+     "self-esteem",
+     "approval",
+     "pressure",
+     "hide like counts"
+    ],
+    "modelAnswers": [
+     "I think it matters more than it should, because likes feel like a quick measure of approval. For instance, a friend of mine deleted a photo she loved just because it got only a few likes. That kind of pressure can really hurt self-esteem. Personally, I try to hide like counts on my posts, so I can share what I enjoy without constantly checking numbers."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Comparison",
+    "timing": "45 sec",
+    "prompt": "Which is more useful for students, social media or AI chatbots? Please explain.",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Balance"
+    ],
+    "patterns": [
+     "For studying, I'd say … is more useful.",
+     "It allows students to …",
+     "That said, …"
+    ],
+    "vocabulary": [
+     "explain concepts",
+     "collaborate",
+     "reliable",
+     "fact-check"
+    ],
+    "modelAnswers": [
+     "For studying, I'd say AI chatbots are more useful. They can explain difficult concepts step by step and give instant feedback on writing. Social media, by comparison, is better for collaborating, like sharing notes in a group chat. That said, neither is completely reliable, so students should always fact-check information with textbooks or teachers before trusting it. Used together, though, they're powerful."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what is one rule you think every teenager should follow on social media?",
+    "structure": [
+     "The rule",
+     "Why",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "One rule I'd recommend is …",
+     "The reason is that …",
+     "If everyone did this, …"
+    ],
+    "vocabulary": [
+     "personal information",
+     "permanent",
+     "screenshot",
+     "think twice"
+    ],
+    "modelAnswers": [
+     "One rule I'd recommend is to think twice before posting anything personal. The reason is that online posts are almost permanent; even if you delete something, someone may already have taken a screenshot. For example, a photo in your school uniform can reveal where you study. If everyone followed this rule, there would be far fewer privacy problems and embarrassing moments."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 238,
+  "title": "Growing Up and Becoming Independent",
+  "category": "Interview Practice · People & Relationships",
+  "intro": "You have agreed to take part in a research study about how young people become independent. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 11 — 113年第三次北模｜文字提示＋活動提案與原因｜成年禮：畢業後最想做的紀念活動",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. First, can you describe a moment when you felt you had become more grown-up?",
+    "structure": [
+     "The moment",
+     "What happened",
+     "What you did",
+     "How you felt"
+    ],
+    "patterns": [
+     "I first felt grown-up when …",
+     "I had to … on my own.",
+     "After that, I realized …"
+    ],
+    "vocabulary": [
+     "on my own",
+     "handle",
+     "responsibility",
+     "mature"
+    ],
+    "modelAnswers": [
+     "I first felt grown-up when my mother was in the hospital for a week last year. My father worked late, so I had to take care of my younger brother on my own. I cooked simple meals, checked his homework, and made sure he went to bed on time. After that, I realized I could handle real responsibility, and my parents started treating me as more mature."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "In your opinion, what is the most important skill a young person needs to live independently?",
+    "structure": [
+     "The skill",
+     "Why",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I believe the most important skill is …",
+     "Without it, …",
+     "For instance, …"
+    ],
+    "vocabulary": [
+     "money management",
+     "budget",
+     "overspend",
+     "save"
+    ],
+    "modelAnswers": [
+     "I believe the most important skill is money management. Without it, young people can easily overspend and end up in debt, even if they have a good job. For instance, my cousin moved out for university and used up a month's budget in two weeks on food delivery. Learning to plan a budget and save a little every month makes independence much less stressful."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Would you prefer to live in a dormitory or at home when you go to university? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Drawback"
+    ],
+    "patterns": [
+     "I'd prefer to live in … because …",
+     "Besides, …",
+     "The only downside is …"
+    ],
+    "vocabulary": [
+     "dormitory",
+     "roommate",
+     "commute",
+     "independence"
+    ],
+    "modelAnswers": [
+     "I'd prefer to live in a dormitory because it would give me a real taste of independence. I'd have to do my own laundry, manage my schedule, and solve problems with roommates. Besides, I wouldn't waste two hours a day commuting. The only downside is that I'd miss my family's cooking, but I could always go home on weekends."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think parents today give their children enough freedom? Please explain.",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Suggestion"
+    ],
+    "patterns": [
+     "In many cases, I feel that …",
+     "This is partly because …",
+     "It would help if …"
+    ],
+    "vocabulary": [
+     "overprotective",
+     "make mistakes",
+     "trust",
+     "gradually"
+    ],
+    "modelAnswers": [
+     "In many cases, I feel that parents are a little overprotective. This is partly because they worry about safety and grades. For example, some of my friends aren't allowed to take a train to another city alone, even at seventeen. It would help if parents gave freedom gradually, letting teenagers make small mistakes, because that's how we learn to make good decisions."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 239,
+  "title": "Tourism and City Events",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about tourism and public events in cities. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 12 — 113年第二次全模｜三圖比較＋三選一提案與影響｜城市特別活動與觀光",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for participating. To begin, can you tell me about a public event you enjoyed in your city or another city?",
+    "structure": [
+     "The event",
+     "When / where",
+     "What you did",
+     "Why you enjoyed it"
+    ],
+    "patterns": [
+     "One event I really enjoyed was …",
+     "It was held …",
+     "What made it special was …"
+    ],
+    "vocabulary": [
+     "fireworks",
+     "riverside",
+     "atmosphere",
+     "crowded"
+    ],
+    "modelAnswers": [
+     "One event I really enjoyed was the New Year's Eve fireworks in Taipei last year. It was held around Taipei 101, and my friends and I arrived three hours early to get a good spot. The area was incredibly crowded, but everyone was counting down together. What made it special was the atmosphere; strangers were cheering and hugging like old friends."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "If your city could hold only one type of event, would you prefer a sports event, a cultural festival, or a light show? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Compare"
+    ],
+    "patterns": [
+     "I'd go for … because …",
+     "On top of that, …",
+     "Compared with …, …"
+    ],
+    "vocabulary": [
+     "cultural festival",
+     "tradition",
+     "local crafts",
+     "last longer"
+    ],
+    "modelAnswers": [
+     "I'd go for a cultural festival because it shows what makes our city unique, like local food, crafts, and temple traditions. On top of that, it can involve residents of all ages, from grandparents to kids. Compared with a light show, which is over in an hour, a festival can last several days, so visitors stay longer and spend more at local shops."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say that tourism makes cities too crowded and expensive for local residents. Do you agree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Solution"
+    ],
+    "patterns": [
+     "I agree to some extent, since …",
+     "For example, in …",
+     "One solution could be …"
+    ],
+    "vocabulary": [
+     "overtourism",
+     "rent",
+     "residents",
+     "spread out"
+    ],
+    "modelAnswers": [
+     "I agree to some extent, since too many tourists can push up prices and fill local streets. For example, in Jiufen, the narrow alleys are so packed on weekends that residents can barely walk to their own homes. One solution could be to spread tourists out by promoting less famous places and offering discounts on weekdays, so the benefits remain without the overcrowding."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what advice would you give a city government that wants to attract more young tourists?",
+    "structure": [
+     "Main idea",
+     "Why",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "My main suggestion would be to …",
+     "Young people tend to …",
+     "For instance, the city could …"
+    ],
+    "vocabulary": [
+     "photo spot",
+     "share online",
+     "interactive",
+     "affordable"
+    ],
+    "modelAnswers": [
+     "My main suggestion would be to create interactive and affordable experiences. Young people tend to choose places they've seen online, so events with great photo spots spread quickly. For instance, the city could organize a night scavenger hunt through old streets, with small prizes at local shops. If it's fun, cheap, and easy to share, young tourists will come and bring their friends."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 240,
+  "title": "Online Reviews and Everyday Choices",
+  "category": "Interview Practice · Home & Daily Life",
+  "intro": "You have agreed to take part in a research study about how people use online reviews when they make everyday choices. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 13 — 113年第四次北模｜文字提示＋優缺點分析＋個人經驗｜看網路評價決定餐廳或電影",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To begin, can you tell me about a time when an online review helped you make a decision?",
+    "structure": [
+     "The decision",
+     "What the review said",
+     "What happened",
+     "Result"
+    ],
+    "patterns": [
+     "Last …, I was trying to decide …",
+     "One review pointed out that …",
+     "Thanks to that, I …"
+    ],
+    "vocabulary": [
+     "star rating",
+     "detailed comment",
+     "headphones",
+     "return policy"
+    ],
+    "modelAnswers": [
+     "Last spring, I was trying to decide which wireless headphones to buy for my commute. Two models had similar star ratings, but one detailed comment pointed out that the cheaper pair stopped charging after a few months. Several other buyers said the same thing. Thanks to that, I chose the slightly more expensive model, and it still works perfectly a year later. That review probably saved me money in the long run."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "When you choose a restaurant, do you prefer to read online reviews or ask friends for recommendations? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Compare"
+    ],
+    "patterns": [
+     "I'd rather … because …",
+     "Besides, …",
+     "Whereas online reviews …, my friends …"
+    ],
+    "vocabulary": [
+     "taste",
+     "trustworthy",
+     "exaggerate",
+     "personal"
+    ],
+    "modelAnswers": [
+     "I'd rather ask my friends because they know my taste. For example, my best friend knows I can't handle spicy food, so she won't send me to a famous hot-pot place. Besides, friends have no reason to exaggerate, while some online reviewers are paid to praise a shop. Whereas online reviews are written for everyone, my friends' advice is personal, so I find it far more trustworthy."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people think review platforms should remove any review that cannot be proven to come from a real customer. Do you agree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Limit / condition"
+    ],
+    "patterns": [
+     "I partly agree, because …",
+     "For instance, …",
+     "That said, platforms should …"
+    ],
+    "vocabulary": [
+     "fake review",
+     "verify",
+     "receipt",
+     "honest criticism"
+    ],
+    "modelAnswers": [
+     "I partly agree, because fake reviews mislead customers and are unfair to honest shops. For instance, some restaurants get hundreds of five-star comments overnight, which is clearly suspicious. That said, platforms should be careful not to delete honest criticism just because a customer lost the receipt. A better approach might be to label verified reviews clearly, so readers can decide how much to trust each one."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what advice would you give a younger student who believes every five-star review?",
+    "structure": [
+     "Main advice",
+     "Why",
+     "Practical tip",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "The first thing I'd tell them is …",
+     "This is because …",
+     "A simple trick is to …"
+    ],
+    "vocabulary": [
+     "take with a grain of salt",
+     "recent",
+     "negative reviews",
+     "judgment"
+    ],
+    "modelAnswers": [
+     "The first thing I'd tell them is to take ratings with a grain of salt. This is because stars can be bought, and taste is personal. A simple trick is to read the most recent reviews and a few negative ones, since they usually describe real problems. Then compare two or three platforms. In the end, reviews should guide your choice, not replace your own judgment."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 241,
+  "title": "Festivals, Traditions and the Environment",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about traditional festivals and their impact on the environment. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 14 — 114年第一次全模｜雙圖描述＋贊成／反對＋個人經驗｜過年放鞭炮",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for taking part. To start, can you describe how your family usually celebrates an important festival?",
+    "structure": [
+     "The festival",
+     "Where / who",
+     "Main activities",
+     "Your feeling"
+    ],
+    "patterns": [
+     "The festival my family cares most about is …",
+     "We usually …",
+     "The part I enjoy most is …"
+    ],
+    "vocabulary": [
+     "Mid-Autumn Festival",
+     "barbecue",
+     "mooncakes",
+     "relatives"
+    ],
+    "modelAnswers": [
+     "The festival my family cares most about is the Mid-Autumn Festival. We usually have a barbecue on my aunt's rooftop with about fifteen relatives. The adults grill meat and vegetables, while the kids eat mooncakes and pomelos. The part I enjoy most is after dinner, when everyone stops talking and looks at the full moon together. It's peaceful, and it reminds me how lucky I am to have a big family."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Would you rather watch a large public fireworks show or celebrate quietly at home with your family? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Compare"
+    ],
+    "patterns": [
+     "Personally, I'd choose …",
+     "For one thing, …",
+     "Compared with …, …"
+    ],
+    "vocabulary": [
+     "crowded",
+     "public transport",
+     "cozy",
+     "conversation"
+    ],
+    "modelAnswers": [
+     "Personally, I'd choose to celebrate quietly at home. For one thing, public fireworks shows are extremely crowded, and getting home on public transport can take two hours. For another, at home we can actually talk to each other, play board games, and eat as much as we like. Compared with a ten-minute show that I mostly watch through other people's phones, a cozy evening with my family feels far more meaningful."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say traditional customs should change if they harm the environment. What is your opinion?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Balance"
+    ],
+    "patterns": [
+     "I believe customs can adapt …",
+     "After all, …",
+     "A good example is …"
+    ],
+    "vocabulary": [
+     "adapt",
+     "incense",
+     "pollution",
+     "meaning"
+    ],
+    "modelAnswers": [
+     "I believe customs can adapt without losing their meaning. After all, traditions were created by people, so people can update them. A good example is burning incense and paper money at temples. Many temples in Taiwan now ask visitors to use fewer incense sticks or offer prayers with flowers instead, which reduces air pollution. The spirit of respect remains, but the environmental cost becomes much smaller."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what could local governments do to make festival celebrations safer and cleaner?",
+    "structure": [
+     "Main suggestion",
+     "How it works",
+     "Second idea",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "The most effective step would be to …",
+     "This would mean …",
+     "In addition, they could …"
+    ],
+    "vocabulary": [
+     "designated area",
+     "volunteers",
+     "recycling bins",
+     "fine"
+    ],
+    "modelAnswers": [
+     "The most effective step would be to create designated areas for fireworks and firecrackers. This would mean that people celebrate in open spaces with fire safety staff nearby, instead of in narrow streets full of scooters. In addition, governments could place extra recycling bins and recruit student volunteers to clean up. If people who leave a mess are fined, everyone will think twice before littering."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 242,
+  "title": "Study Habits and Learning Spaces",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about students' study habits and the places where they learn best. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 15 — 114年第三次全模｜雙圖比較＋二選一偏好｜兩種讀書環境",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for participating. First, could you describe how you usually prepare for an important exam?",
+    "structure": [
+     "Timing",
+     "Place",
+     "Method",
+     "Result"
+    ],
+    "patterns": [
+     "I usually start preparing …",
+     "Most of the time, I study …",
+     "What works best for me is …"
+    ],
+    "vocabulary": [
+     "schedule",
+     "past papers",
+     "flashcards",
+     "review"
+    ],
+    "modelAnswers": [
+     "I usually start preparing about two weeks before an important exam. Most of the time, I study in the school library after class, because it's quiet and close to home. First, I make a schedule and divide the chapters into small parts. Then I review my notes and practice with past papers. What works best for me is using flashcards on the bus, so I can review even during short breaks."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Do you prefer to study in complete silence or with some background noise, such as music? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Exception"
+    ],
+    "patterns": [
+     "I find it easier to …",
+     "Another reason is that …",
+     "The only exception is …"
+    ],
+    "vocabulary": [
+     "instrumental music",
+     "lyrics",
+     "alert",
+     "distracting"
+    ],
+    "modelAnswers": [
+     "I find it easier to concentrate with some quiet instrumental music. Complete silence actually makes me nervous, and I start noticing every small sound around me. Another reason is that music helps me stay alert during long study sessions, especially in the evening. The only exception is when I'm memorizing English vocabulary or reading; then songs with lyrics are too distracting, so I switch to silence."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some schools keep their libraries open until late at night so that students can study there. Do you think this is a good idea?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Condition"
+    ],
+    "patterns": [
+     "I think it's a good idea, mainly because …",
+     "For example, …",
+     "However, schools should make sure …"
+    ],
+    "vocabulary": [
+     "crowded home",
+     "safe",
+     "supervise",
+     "rest"
+    ],
+    "modelAnswers": [
+     "I think it's a good idea, mainly because not every student has a quiet place at home. For example, one of my classmates shares a room with two younger brothers, so the library is the only place where he can focus. However, schools should make sure the building is safe and supervised, and they shouldn't push students to stay too late, since rest is also important for learning."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what advice would you give a new high school student who finds it hard to concentrate while studying?",
+    "structure": [
+     "Main advice",
+     "Why",
+     "Practical tip",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "My first piece of advice would be to …",
+     "That's because …",
+     "It also helps to …"
+    ],
+    "vocabulary": [
+     "phone",
+     "Pomodoro",
+     "short breaks",
+     "environment"
+    ],
+    "modelAnswers": [
+     "My first piece of advice would be to put your phone in another room. That's because even a single notification can break your concentration for several minutes. It also helps to study in short blocks, for example twenty-five minutes followed by a five-minute break. Finally, try a few different places, like a library or a café, and notice where you work best. Everyone's ideal environment is different."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 243,
+  "title": "Content Creators and Future Careers",
+  "category": "Interview Practice · Work & Money",
+  "intro": "You have agreed to take part in a research study about online content creators and young people's career plans. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 16 — 114年第二次北模｜單圖描述＋假設情境（我會拍的影片）｜當 YouTuber 要創作何種影片",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To begin, can you tell me about an online creator whose videos you enjoy watching?",
+    "structure": [
+     "The creator",
+     "Type of content",
+     "Why you watch",
+     "What you gained"
+    ],
+    "patterns": [
+     "One creator I really enjoy is …",
+     "Most of her videos are about …",
+     "What I've gained from watching is …"
+    ],
+    "vocabulary": [
+     "travel vlog",
+     "budget",
+     "editing",
+     "inspiring"
+    ],
+    "modelAnswers": [
+     "One creator I really enjoy is a young woman who makes travel vlogs around Taiwan on a small budget. Most of her videos are about hiking trails and small towns that tourists usually skip. I watch her because the editing is beautiful and she's very honest about costs. What I've gained from watching is the courage to plan trips by myself; last summer I visited Taitung using her tips."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Would you prefer to work as a full-time content creator or have a stable job at a company? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Possible plan"
+    ],
+    "patterns": [
+     "I'd prefer … because …",
+     "Another advantage is that …",
+     "Maybe I could …"
+    ],
+    "vocabulary": [
+     "steady income",
+     "algorithm",
+     "side project",
+     "benefits"
+    ],
+    "modelAnswers": [
+     "I'd prefer a stable job at a company because I want a steady income, especially in my twenties. A creator's earnings depend on algorithms that can change overnight. Another advantage is that companies offer health insurance and chances to learn from experienced colleagues. Maybe I could run a small channel as a side project on weekends, and if it grows, I could think about doing it full-time later."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe that schools should teach students how to create videos and manage social media. Do you agree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Limit"
+    ],
+    "patterns": [
+     "I agree, because these days …",
+     "For example, …",
+     "That said, schools shouldn't …"
+    ],
+    "vocabulary": [
+     "digital skills",
+     "presentation",
+     "copyright",
+     "online safety"
+    ],
+    "modelAnswers": [
+     "I agree, because these days digital skills are useful in almost every job. For example, even a small bakery needs someone who can film short videos and post them online. Students could also learn about copyright and online safety, which many teenagers know little about. That said, schools shouldn't encourage everyone to chase fame; the focus should be on communication skills, not on becoming an influencer."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what advice would you give a teenager who wants to start a YouTube channel?",
+    "structure": [
+     "Main advice",
+     "Why",
+     "Practical tip",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "The most important thing is to …",
+     "Otherwise, …",
+     "It's also a good idea to …"
+    ],
+    "vocabulary": [
+     "passion",
+     "consistent",
+     "privacy",
+     "schoolwork"
+    ],
+    "modelAnswers": [
+     "The most important thing is to choose a topic you're truly passionate about. Otherwise, you'll get bored after a few videos, especially if the view counts are low at first. It's also a good idea to protect your privacy, so never show your school, address, or full name. Finally, be consistent but realistic; one good video a month is better than rushing and letting your schoolwork suffer."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 244,
+  "title": "School Trips and Learning Outside the Classroom",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about school field trips and learning outside the classroom. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 17 — 114年第四次全模｜雙圖比較＋二選一偏好｜兩種校外教學（美術館 vs. 遊樂園）",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To start, can you tell me about a field trip you went on with your school?",
+    "structure": [
+     "Where and when",
+     "What you did",
+     "A memorable moment",
+     "What you learned"
+    ],
+    "patterns": [
+     "A trip I still remember is …",
+     "We spent most of the day …",
+     "What stayed with me was …"
+    ],
+    "vocabulary": [
+     "tea plantation",
+     "hands-on",
+     "guide",
+     "process"
+    ],
+    "modelAnswers": [
+     "A trip I still remember is a visit to a tea plantation in Pinglin in ninth grade. We spent most of the day picking tea leaves and learning how they are dried and rolled. The hands-on part was fun but harder than it looked. What stayed with me was the farmer's explanation of how much work goes into one cup of tea. Now I never waste tea at home."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Would you rather go on a field trip to a museum or to an amusement park? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Balance"
+    ],
+    "patterns": [
+     "I'd rather go to … because …",
+     "On top of that, …",
+     "That said, …"
+    ],
+    "vocabulary": [
+     "exam pressure",
+     "bond",
+     "teamwork",
+     "exhibition"
+    ],
+    "modelAnswers": [
+     "I'd rather go to an amusement park because high school students are under so much exam pressure that we really need a day to relax. On top of that, waiting in line and riding attractions together helps classmates bond, and group missions can even teach teamwork. That said, I understand why teachers prefer museums, so maybe schools could alternate between the two each year."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say field trips should be cancelled in the last year of high school so students can focus on exams. What do you think?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Suggestion"
+    ],
+    "patterns": [
+     "I disagree, mainly because …",
+     "For example, …",
+     "Instead of cancelling them, schools could …"
+    ],
+    "vocabulary": [
+     "burnout",
+     "motivation",
+     "half-day",
+     "nearby"
+    ],
+    "modelAnswers": [
+     "I disagree, mainly because seniors are the students who need a break the most. Studying nonstop without any rest often leads to burnout and lower motivation. For example, after our class trip last month, many of my classmates said they felt refreshed and studied better the following week. Instead of cancelling them, schools could organize shorter half-day trips to nearby places."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, if you could give teachers one piece of advice for planning a great field trip, what would it be?",
+    "structure": [
+     "Main advice",
+     "Why",
+     "Practical tip",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "My main advice would be to …",
+     "This way, …",
+     "It would also help to …"
+    ],
+    "vocabulary": [
+     "involve",
+     "vote",
+     "task",
+     "reflection"
+    ],
+    "modelAnswers": [
+     "My main advice would be to involve students in the planning. For instance, teachers could offer three destinations and let the class vote. This way, students feel responsible and are more likely to take the trip seriously. It would also help to give each group a small task, like making a short video, and to hold a reflection session afterwards so the fun turns into real learning."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 245,
+  "title": "Graduation and Looking Ahead",
+  "category": "Interview Practice · People & Relationships",
+  "intro": "You have agreed to take part in a research study about how students experience graduation and plan for the next stage of life. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 18 — 115年中模｜文字提示＋經驗敘述與心願｜畢業：難忘經驗與畢業前想完成的事",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. First, can you tell me about a moment in high school that changed you in some way?",
+    "structure": [
+     "The moment",
+     "What happened",
+     "How you felt",
+     "How you changed"
+    ],
+    "patterns": [
+     "One moment that really changed me was …",
+     "At first, I felt …",
+     "Since then, I have …"
+    ],
+    "vocabulary": [
+     "speech contest",
+     "stage fright",
+     "audience",
+     "confident"
+    ],
+    "modelAnswers": [
+     "One moment that really changed me was a speech contest in tenth grade. My teacher signed me up without asking, and at first I felt terrified, because I had serious stage fright. On the day, I forgot one whole paragraph, but the audience still clapped warmly. Since then, I have been much more confident about speaking in public, and I even volunteer to present group projects now."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "After graduation, would you prefer to go on a trip with your friends or spend time with your family? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Compromise"
+    ],
+    "patterns": [
+     "I'd prefer to … because …",
+     "Besides, …",
+     "Ideally, I'd …"
+    ],
+    "vocabulary": [
+     "farewell",
+     "scattered",
+     "grandparents",
+     "summer break"
+    ],
+    "modelAnswers": [
+     "I'd prefer to go on a trip with my friends, because after graduation we'll be scattered across different cities and countries. This trip would be a kind of farewell before our new lives start. Besides, my family and I will still see each other during every holiday. Ideally, I'd spend the first part of the summer break traveling and the rest at home helping my grandparents."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe graduation ceremonies are old-fashioned and unnecessary. Do you agree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Suggestion"
+    ],
+    "patterns": [
+     "I don't agree, because …",
+     "For instance, …",
+     "Maybe schools could …"
+    ],
+    "vocabulary": [
+     "milestone",
+     "ritual",
+     "gratitude",
+     "personalized"
+    ],
+    "modelAnswers": [
+     "I don't agree, because a graduation ceremony marks an important milestone. Rituals like this help students and parents feel that years of hard work have been recognized. For instance, at my cousin's ceremony, students bowed to their parents to show gratitude, and many people cried. Maybe schools could make ceremonies shorter and more personalized, with student performances instead of long speeches."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future Plan",
+    "timing": "45 sec",
+    "prompt": "Finally, what is one thing you hope to achieve in your first year after high school?",
+    "structure": [
+     "Goal",
+     "Why",
+     "How",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "One thing I hope to achieve is …",
+     "The reason is that …",
+     "To make it happen, I'll …"
+    ],
+    "vocabulary": [
+     "manage",
+     "budget",
+     "part-time job",
+     "routine"
+    ],
+    "modelAnswers": [
+     "One thing I hope to achieve is learning to manage my own life. The reason is that I'll be living in a dormitory, far from my parents, for the first time. To make it happen, I'll set a monthly budget, cook simple meals, and maybe find a part-time job on weekends. If I can build a healthy routine in my first year, I think the rest of university will be much easier."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 246,
+  "title": "Technology and Family Life",
+  "category": "Interview Practice · Home & Daily Life",
+  "intro": "You have agreed to take part in a research study about how technology affects family life at home. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 19 — 115年第一次北模｜雙圖對比（過去 vs. 現在）＋原因與看法｜科技與家庭互動",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To begin, can you describe what a typical evening at home looks like for your family?",
+    "structure": [
+     "Dinner",
+     "After dinner",
+     "Devices used",
+     "How you feel"
+    ],
+    "patterns": [
+     "On a typical evening, we …",
+     "After that, most of us …",
+     "I sometimes wish …"
+    ],
+    "vocabulary": [
+     "news",
+     "tablet",
+     "homework",
+     "chat"
+    ],
+    "modelAnswers": [
+     "On a typical evening, we have dinner together at around seven while the TV news plays in the background. After that, most of us go our separate ways: my mom watches dramas on her tablet, my dad answers work emails, and I do homework on my laptop. We do chat a little in the kitchen, but I sometimes wish we spent more time actually talking to each other."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Would you rather spend a weekend afternoon watching a movie with your family or doing something on your own device? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Condition"
+    ],
+    "patterns": [
+     "I'd rather … , mainly because …",
+     "Another reason is that …",
+     "As long as …"
+    ],
+    "vocabulary": [
+     "snacks",
+     "discuss",
+     "relax",
+     "pick"
+    ],
+    "modelAnswers": [
+     "I'd rather watch a movie with my family, mainly because it's one of the few chances we have to relax together. Another reason is that we always discuss the story afterwards, and I often learn what my parents think about things like friendship or work. As long as we take turns choosing the movie, everyone is happy, and we usually end up sharing snacks and laughing a lot."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say smartphones have damaged family relationships. Do you agree or disagree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I partly disagree, because …",
+     "For example, …",
+     "In the end, it depends on …"
+    ],
+    "vocabulary": [
+     "group chat",
+     "relatives",
+     "distract",
+     "balance"
+    ],
+    "modelAnswers": [
+     "I partly disagree, because smartphones can actually strengthen family ties. For example, my family group chat lets my aunt in Canada share photos with us every day, so we feel close even though we rarely meet. Of course, phones can distract us at dinner. In the end, it depends on how we use them, so families need to find a balance between online and face-to-face time."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Suggestion",
+    "timing": "45 sec",
+    "prompt": "Finally, what is one simple rule families could follow to spend better time together?",
+    "structure": [
+     "The rule",
+     "How it works",
+     "Benefit",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "One simple rule is …",
+     "For instance, …",
+     "This would help families …"
+    ],
+    "vocabulary": [
+     "phone-free",
+     "basket",
+     "conversation",
+     "habit"
+    ],
+    "modelAnswers": [
+     "One simple rule is to make dinner a phone-free time. For instance, everyone, including parents, could put their phones in a basket before sitting down. At first it might feel strange, but people would soon start real conversations about their day. This would help families notice each other's moods and problems, and over time it would become a healthy habit that everyone looks forward to."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 247,
+  "title": "Finding Information in the Digital Age",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how students search for information for their studies. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 20 — 115年第二次南一模｜三圖描述＋三選一偏好＋缺點與解決｜資料搜尋方式：圖書館、搜尋引擎、AI",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. First, can you tell me how you usually look for information when you do your homework?",
+    "structure": [
+     "First step",
+     "Main tool",
+     "Checking",
+     "Example"
+    ],
+    "patterns": [
+     "Usually, the first thing I do is …",
+     "If that doesn't work, I …",
+     "For instance, last week …"
+    ],
+    "vocabulary": [
+     "textbook",
+     "search engine",
+     "video",
+     "reliable"
+    ],
+    "modelAnswers": [
+     "Usually, the first thing I do is check my textbook and class notes, because they match what the teacher expects. If that doesn't work, I use a search engine and look for videos or articles from reliable websites, such as universities. For instance, last week I couldn't understand a physics formula, so I watched a short online lesson and finally figured it out."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "When you need information, do you prefer asking an AI chatbot or reading books in a library? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Limitation"
+    ],
+    "patterns": [
+     "I tend to prefer … since …",
+     "What's more, …",
+     "The downside, though, is …"
+    ],
+    "vocabulary": [
+     "follow-up",
+     "explanation",
+     "fact-check",
+     "in depth"
+    ],
+    "modelAnswers": [
+     "I tend to prefer an AI chatbot since it answers immediately and lets me ask follow-up questions until I understand. What's more, it can give simple explanations when a topic is new to me. The downside, though, is that it sometimes makes mistakes, so I always fact-check important details. When I need to study a topic in depth, I still go to the library."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some teachers believe students should not be allowed to use AI chatbots for research. What is your opinion?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Suggestion"
+    ],
+    "patterns": [
+     "I don't think a ban is the answer, because …",
+     "For example, …",
+     "A better idea would be to …"
+    ],
+    "vocabulary": [
+     "ban",
+     "skills",
+     "cite",
+     "responsibly"
+    ],
+    "modelAnswers": [
+     "I don't think a ban is the answer, because students will use AI anyway, and it will be an important tool in their future jobs. For example, my cousin uses AI at work every day to summarize documents. A better idea would be to teach students how to use it responsibly, such as checking facts, citing sources, and writing their own conclusions."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what advice would you give younger students about finding reliable information?",
+    "structure": [
+     "Main tip",
+     "Why",
+     "Second tip",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "My top tip would be to …",
+     "That's because …",
+     "Another useful habit is …"
+    ],
+    "vocabulary": [
+     "cross-check",
+     "author",
+     "date",
+     "fake news"
+    ],
+    "modelAnswers": [
+     "My top tip would be to cross-check everything with at least two sources. That's because a single website, or even an AI chatbot, can be wrong. Another useful habit is to look at the author and the date, since old or anonymous information is less trustworthy. If something sounds too shocking to be true, it might be fake news, so ask a teacher or librarian before sharing it."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 248,
+  "title": "Learning with AI Tutors",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about how high school students feel about using AI tutors and self-directed learning at school. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 21 — 學測模擬｜單圖描述＋經驗異同＋優缺點｜未來 AI 教室與自主學習",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To begin, could you describe a typical lesson at your school? How much time do you spend listening, and how much time do you spend working on your own?",
+    "structure": [
+     "Typical lesson",
+     "Listening time",
+     "Own work",
+     "Feeling"
+    ],
+    "patterns": [
+     "In a typical lesson, …",
+     "Most of the time, we …",
+     "Only occasionally do we …"
+    ],
+    "vocabulary": [
+     "lecture",
+     "take notes",
+     "group work",
+     "worksheet"
+    ],
+    "modelAnswers": [
+     "In a typical lesson, our teacher explains new material for about thirty minutes while we take notes. Most of the time, we then do a worksheet or practise questions from the textbook. Only occasionally do we have group work or choose our own topics. Honestly, I enjoy those lessons the most, because I feel more involved and I remember the content much better afterward."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "If you could choose, would you rather practise a subject with an AI tutor or with a human tutor? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Exception"
+    ],
+    "patterns": [
+     "Given the choice, I'd go with …",
+     "The main reason is that …",
+     "That said, …"
+    ],
+    "vocabulary": [
+     "patient",
+     "available",
+     "encourage",
+     "explain"
+    ],
+    "modelAnswers": [
+     "Given the choice, I'd go with a human tutor. The main reason is that a person can tell when I'm confused or losing confidence and can encourage me. A human tutor also explains things using examples from my own life. That said, an AI tutor is useful late at night, when nobody else is available, so I'd use it for quick practice questions."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some schools plan to give students one period a day for self-directed learning, with no teacher in charge. Do you think this is a good idea?",
+    "structure": [
+     "Position",
+     "Benefit",
+     "Risk",
+     "Condition"
+    ],
+    "patterns": [
+     "I think it's a good idea, as long as …",
+     "On the plus side, …",
+     "The risk, however, is that …"
+    ],
+    "vocabulary": [
+     "self-discipline",
+     "goals",
+     "distracted",
+     "check in"
+    ],
+    "modelAnswers": [
+     "I think it's a good idea, as long as students get some support. On the plus side, they would learn to set goals and manage their own time, which is essential at university. The risk, however, is that some students would get distracted by their phones. So I'd suggest that a teacher check in at the start and end of each period to review students' progress."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, how do you think classrooms will change in the next twenty years?",
+    "structure": [
+     "Main change",
+     "Example",
+     "What stays",
+     "Feeling"
+    ],
+    "patterns": [
+     "I expect that …",
+     "For example, students might …",
+     "Even so, I hope …"
+    ],
+    "vocabulary": [
+     "personalized",
+     "virtual reality",
+     "role",
+     "human connection"
+    ],
+    "modelAnswers": [
+     "I expect that lessons will become much more personalized, with AI programs giving every student different exercises. For example, students might explore ancient Rome through virtual reality instead of reading about it. Even so, I hope teachers will still play a central role, because human connection is what keeps students motivated. Technology should support teachers, not replace them."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 249,
+  "title": "Teamwork and Presentations at School",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about how students feel about group work and class presentations. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 22 — 學測模擬｜雙圖比較＋二選一偏好｜報告形式：個人報告 vs. 小組報告",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us today. First, could you tell me about the last presentation you gave at school?",
+    "structure": [
+     "Topic",
+     "Preparation",
+     "Delivery",
+     "Result"
+    ],
+    "patterns": [
+     "The last presentation I gave was about …",
+     "To prepare, I …",
+     "In the end, …"
+    ],
+    "vocabulary": [
+     "slides",
+     "rehearse",
+     "nervous",
+     "audience"
+    ],
+    "modelAnswers": [
+     "The last presentation I gave was about plastic waste in the ocean, for my biology class. To prepare, I made ten slides with photos and charts, and I rehearsed in front of my sister twice. I was quite nervous at the beginning, but once I saw my classmates paying attention, I relaxed. In the end, my teacher praised my clear examples, which made me really happy."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Do you prefer giving presentations alone or with a group? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Exception"
+    ],
+    "patterns": [
+     "I'd say I prefer … because …",
+     "On top of that, …",
+     "Unless …"
+    ],
+    "vocabulary": [
+     "control",
+     "deadline",
+     "fair",
+     "contribute"
+    ],
+    "modelAnswers": [
+     "I'd say I prefer presenting alone because I can control the content and work at my own pace. On top of that, the grade is fair, since it shows only my own effort. In group projects, some members don't contribute much, and that can be frustrating. Unless the topic is really big and needs many different skills, I'd rather work by myself."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some teachers think every member of a group should get the same grade. Others think students should be graded individually. What is your view?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Method",
+     "Benefit"
+    ],
+    "patterns": [
+     "Personally, I believe …",
+     "The problem with … is that …",
+     "One way to do this is …"
+    ],
+    "vocabulary": [
+     "individually",
+     "free rider",
+     "peer evaluation",
+     "motivate"
+    ],
+    "modelAnswers": [
+     "Personally, I believe students should be graded individually, at least partly. The problem with one shared grade is that free riders get the same score as hard-working members. One way to do this is to combine a group score with peer evaluations, where members rate each other's work. This would motivate everyone to do their part and make the system fairer."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what advice would you give a student who is afraid of speaking in front of the class?",
+    "structure": [
+     "Main tip",
+     "Why",
+     "Second tip",
+     "Encouragement"
+    ],
+    "patterns": [
+     "The best thing you can do is …",
+     "This works because …",
+     "It also helps to …"
+    ],
+    "vocabulary": [
+     "practise",
+     "familiar",
+     "eye contact",
+     "confidence"
+    ],
+    "modelAnswers": [
+     "The best thing you can do is practise out loud several times, ideally in front of a friend or family member. This works because the words become familiar, so you won't forget them under pressure. It also helps to focus on two or three friendly faces and make eye contact with them. Remember, everyone gets nervous, and confidence grows with every presentation you give."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 250,
+  "title": "Note-Taking and Study Tools",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about how students take notes and use digital tools in class. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 23 — 學測模擬｜雙圖對比（過去 vs. 現在）＋原因＋個人學習方式優缺點｜課堂筆記方式與科技",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for taking part. First, can you describe how you usually take notes in class?",
+    "structure": [
+     "Tool",
+     "Method",
+     "After class",
+     "Reason"
+    ],
+    "patterns": [
+     "In most classes, I …",
+     "What I usually do is …",
+     "After class, I …"
+    ],
+    "vocabulary": [
+     "notebook",
+     "highlight",
+     "abbreviation",
+     "summary"
+    ],
+    "modelAnswers": [
+     "In most classes, I use a paper notebook and two highlighters. What I usually do is write only the key words and use abbreviations, so I can keep listening to the teacher. After class, I turn those notes into a short summary in my own words. I do it this way because writing a summary shows me immediately what I haven't understood yet."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Some students type notes on a laptop or tablet, while others write by hand. Which do you prefer, and why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Drawback"
+    ],
+    "patterns": [
+     "I definitely prefer … because …",
+     "Another reason is that …",
+     "The only drawback is …"
+    ],
+    "vocabulary": [
+     "remember",
+     "distraction",
+     "searchable",
+     "slower"
+    ],
+    "modelAnswers": [
+     "I definitely prefer writing by hand because I remember the information much better afterward. Another reason is that a notebook has no distractions, so I don't end up checking messages during class. The only drawback is that handwriting is slower and my notes aren't searchable. To solve that, I sometimes take a photo of my notes and store them on my phone."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some teachers allow students to take photos of the slides instead of taking notes. Do you think this is a good idea?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Suggestion"
+    ],
+    "patterns": [
+     "I'm not sure it's a good idea, since …",
+     "For instance, …",
+     "It would be better if …"
+    ],
+    "vocabulary": [
+     "passive",
+     "process",
+     "illusion",
+     "combine"
+    ],
+    "modelAnswers": [
+     "I'm not sure it's a good idea, since taking photos is very passive. Students don't process the information, so they get the illusion of learning. For instance, a friend of mine had hundreds of slide photos before the final exam but had never looked at them. It would be better if teachers allowed photos only after students had written their own short notes first."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what tips would you give a new high school student who wants to study more effectively?",
+    "structure": [
+     "Tip 1",
+     "Why",
+     "Tip 2",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "The first thing I'd suggest is …",
+     "This helps because …",
+     "Besides that, try to …"
+    ],
+    "vocabulary": [
+     "review",
+     "schedule",
+     "focus mode",
+     "sleep"
+    ],
+    "modelAnswers": [
+     "The first thing I'd suggest is to review your notes on the same day, even for ten minutes. This helps because memories fade fastest right after class. Besides that, try to make a weekly schedule and switch your phone to focus mode while you study. And don't forget to sleep enough, because a tired brain can't learn anything, no matter which tools you use."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 251,
+  "title": "Helping People in Need",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about how young people respond to news about wars and refugees and how they help people in need. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 24 — 學測模擬｜單圖描述＋處境說明＋行動建議｜戰爭與難民：我們能如何幫忙",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. First, how do you usually learn about wars and other world events? How do you feel when you see such news?",
+    "structure": [
+     "Source",
+     "Frequency",
+     "Feeling",
+     "Response"
+    ],
+    "patterns": [
+     "I mostly get my news from …",
+     "Whenever I see …, I feel …",
+     "To cope with that, I …"
+    ],
+    "vocabulary": [
+     "headlines",
+     "upsetting",
+     "helpless",
+     "take a break"
+    ],
+    "modelAnswers": [
+     "I mostly get my news from short videos and news apps on my phone. Whenever I see images of families losing their homes, I feel upset and a little helpless, because I'm so far away. To cope with that, I try not to scroll through headlines late at night, and I talk about the news with my parents, which helps me understand what is really happening."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "If you wanted to help people affected by a war overseas, would you rather donate money or volunteer your time locally? Why?",
+    "structure": [
+     "Choice",
+     "Reason",
+     "Example",
+     "Balance"
+    ],
+    "patterns": [
+     "I'd probably choose to …",
+     "That's mainly because …",
+     "For example, …"
+    ],
+    "vocabulary": [
+     "donate",
+     "reputable",
+     "volunteer",
+     "directly"
+    ],
+    "modelAnswers": [
+     "I'd probably choose to donate money to a reputable organization. That's mainly because professional aid workers know exactly what people need and can buy supplies near the conflict area. For example, my class once raised money for blankets in refugee camps. Still, if refugees arrived in my city, I would love to volunteer directly, perhaps by helping children with their homework."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say that young people should not be shown too much news about war because it causes anxiety. Do you agree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Concern",
+     "Solution"
+    ],
+    "patterns": [
+     "I partly agree, but …",
+     "It's important for young people to …",
+     "The key is …"
+    ],
+    "vocabulary": [
+     "anxiety",
+     "informed",
+     "age-appropriate",
+     "discuss"
+    ],
+    "modelAnswers": [
+     "I partly agree, but I don't think young people should be kept away from the news completely. It's important for us to stay informed, because we are future voters and global citizens. However, graphic images can cause real anxiety. The key is to choose age-appropriate news sources and to discuss what we see with teachers or parents instead of watching alone."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Suggestion",
+    "timing": "45 sec",
+    "prompt": "Finally, what could your school do to help students understand the experiences of refugees?",
+    "structure": [
+     "Idea 1",
+     "Why",
+     "Idea 2",
+     "Outcome"
+    ],
+    "patterns": [
+     "One thing my school could do is …",
+     "This would help because …",
+     "Another idea would be to …"
+    ],
+    "vocabulary": [
+     "guest speaker",
+     "first-hand",
+     "documentary",
+     "empathy"
+    ],
+    "modelAnswers": [
+     "One thing my school could do is invite a guest speaker who has worked with refugees, or even a former refugee. This would help because first-hand stories are much more powerful than statistics. Another idea would be to watch a documentary in class and then hold a discussion. Activities like these would build empathy and help students see refugees as ordinary people."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 252,
+  "title": "Holiday Travel and Traffic",
+  "category": "Interview Practice · Home & Daily Life",
+  "intro": "You have agreed to take part in a research study about how families spend long holidays and how they deal with holiday traffic. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 25 — 106學測｜連環圖寫故事（三圖＋想像第四圖）｜全家出遊遇大塞車",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. First, how does your family usually spend long holidays, such as the Lunar New Year? Do you usually travel?",
+    "structure": [
+     "Usual plan",
+     "Where / who",
+     "Transportation",
+     "Feeling"
+    ],
+    "patterns": [
+     "During …, my family usually …",
+     "We normally get there by …",
+     "What I enjoy most is …"
+    ],
+    "vocabulary": [
+     "hometown",
+     "relatives",
+     "reunion dinner",
+     "long weekend"
+    ],
+    "modelAnswers": [
+     "During the Lunar New Year, my family usually drives to my grandparents' house in Chiayi for a reunion dinner with our relatives. We normally get there by car because there's no direct train to their village. The drive can take twice as long as usual, but what I enjoy most is seeing all my cousins at once, which only happens once a year."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Would you rather go on a trip during a long holiday or stay at home and relax? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "Given the choice, I'd rather …",
+     "For one thing, …; for another, …",
+     "That's why …"
+    ],
+    "vocabulary": [
+     "crowded",
+     "overpriced",
+     "recharge",
+     "off-peak"
+    ],
+    "modelAnswers": [
+     "Given the choice, I'd rather stay at home and relax during a long holiday. For one thing, tourist spots are extremely crowded, and hotels are often overpriced. For another, after a busy semester, I need time to recharge, read, and sleep in. That's why I'd save my trips for off-peak weekends, when I can actually enjoy the places I visit."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say companies and schools should let people choose their own holiday dates so that everyone does not travel at the same time. What do you think?",
+    "structure": [
+     "Opinion",
+     "Benefit",
+     "Problem",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I think it's a good idea in theory, but …",
+     "The main benefit would be …",
+     "On the other hand, …"
+    ],
+    "vocabulary": [
+     "flexible",
+     "spread out",
+     "traditional festivals",
+     "coordinate"
+    ],
+    "modelAnswers": [
+     "I think it's a good idea in theory, but it would be hard in practice. The main benefit would be that travel would spread out, so roads and attractions would be much less crowded. On the other hand, traditional festivals are about being together, and families would find it difficult to coordinate if everyone had different days off. Maybe a few flexible days would be a good compromise."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice",
+    "timing": "45 sec",
+    "prompt": "Finally, what advice would you give a family who is planning a road trip during a busy holiday?",
+    "structure": [
+     "Main advice",
+     "Before leaving",
+     "On the road",
+     "Attitude"
+    ],
+    "patterns": [
+     "The most important thing is to …",
+     "Before you leave, make sure …",
+     "Above all, try to …"
+    ],
+    "vocabulary": [
+     "traffic report",
+     "set off",
+     "snacks",
+     "patient"
+    ],
+    "modelAnswers": [
+     "The most important thing is to avoid the busiest hours. Before you leave, make sure you check the traffic report and set off early in the morning or late at night. It's also smart to pack snacks, water, and games for the kids in case you get stuck. Above all, try to stay patient, because getting angry won't make the cars move any faster."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 253,
+  "title": "Waiting in Line and Following Trends",
+  "category": "Interview Practice · Home & Daily Life",
+  "intro": "You have agreed to take part in a research study about how young people make shopping decisions, including how they respond to trends and long waiting lines. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 26 — 107學測｜文字提示＋現象描述＋個人看法｜排隊現象",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To start, can you tell me about the last time you waited in a long line? What were you waiting for?",
+    "structure": [
+     "When & where",
+     "What for",
+     "How long",
+     "Result"
+    ],
+    "patterns": [
+     "The last time I waited in a long line was …",
+     "I ended up waiting for about …",
+     "In the end, it was / wasn't worth it because …"
+    ],
+    "vocabulary": [
+     "queue",
+     "limited",
+     "crowded",
+     "worth the wait"
+    ],
+    "modelAnswers": [
+     "The last time I waited in a long line was at a night market in Taichung last month. My friends and I wanted to try a famous grilled squid stall, and we ended up waiting for about forty minutes. The line was crowded, but it moved steadily. In the end, it was worth the wait because the squid was fresh and the price was reasonable."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Habit",
+    "timing": "45 sec",
+    "prompt": "When you choose a restaurant or a new product, how do you usually decide? Do you check online reviews or follow what your friends recommend?",
+    "structure": [
+     "Main method",
+     "Reason",
+     "Example",
+     "Limit"
+    ],
+    "patterns": [
+     "I usually start by …",
+     "That's because …",
+     "The only exception is when …"
+    ],
+    "vocabulary": [
+     "ratings",
+     "reliable",
+     "recommend",
+     "sponsored"
+    ],
+    "modelAnswers": [
+     "I usually start by asking friends, and then I check online ratings. That's because friends know my taste, while reviews show me the overall picture. For instance, I chose my headphones after a classmate let me try his pair. The only exception is when a review looks sponsored. If an influencer is clearly being paid, I don't find the opinion very reliable."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say that a long line outside a shop is a sign of good quality. Do you agree? Why or why not?",
+    "structure": [
+     "Answer",
+     "Reason 1",
+     "Reason 2",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I partly agree, because …",
+     "On the other hand, …",
+     "So, to me, a long line only means …"
+    ],
+    "vocabulary": [
+     "hype",
+     "popularity",
+     "marketing",
+     "genuine"
+    ],
+    "modelAnswers": [
+     "I partly agree, because a shop that stays popular for years must be doing something right. On the other hand, some lines are created by hype or clever marketing. A new drink shop might give out free cups on opening day just to make the line look long. So, to me, a long line only means a shop is popular, not that its quality is genuine."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Society",
+    "timing": "45 sec",
+    "prompt": "Finally, many shops now offer online booking or apps that let you queue virtually. Do you think this is a positive change? Why?",
+    "structure": [
+     "Position",
+     "Benefit",
+     "Drawback",
+     "Overall view"
+    ],
+    "patterns": [
+     "Overall, I think it's a positive change because …",
+     "The main drawback is that …",
+     "As long as …, I believe …"
+    ],
+    "vocabulary": [
+     "convenient",
+     "virtual queue",
+     "elderly",
+     "accessible"
+    ],
+    "modelAnswers": [
+     "Overall, I think it's a positive change because virtual queues let people use their waiting time for something useful, like studying or running errands. The main drawback is that some elderly people aren't comfortable with apps, so they might be left out. As long as shops keep a simple option, such as a paper ticket, I believe online booking makes life more convenient for everyone."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 254,
+  "title": "Manners at Tourist Attractions",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about how young people behave at crowded tourist attractions and how such places should be managed. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 27 — 110學測｜單圖描述＋立場觀點（遊客或園主）｜花海賞花與遊客失序",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. First, tell me about a popular tourist spot you visited recently. What was it like?",
+    "structure": [
+     "Place",
+     "Time",
+     "Scene",
+     "Feeling"
+    ],
+    "patterns": [
+     "Recently, I visited …",
+     "What struck me most was …",
+     "Overall, I felt …"
+    ],
+    "vocabulary": [
+     "packed",
+     "scenery",
+     "long line",
+     "worth it"
+    ],
+    "modelAnswers": [
+     "Recently, I visited a flower farm in central Taiwan with my family during the spring holiday. The scenery was amazing, with colorful flowers covering the hills. What struck me most, however, was how packed it was. We waited in a long line just to buy a drink, and it was hard to take photos without strangers in them. Overall, I felt it was worth it, but I would go on a weekday next time."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Many visitors ignore signs at tourist spots, for example by walking on flowers or leaving trash. Why do you think this happens?",
+    "structure": [
+     "Main reason",
+     "Explanation",
+     "Second reason",
+     "Example"
+    ],
+    "patterns": [
+     "I think the main reason is …",
+     "On top of that, …",
+     "For example, …"
+    ],
+    "vocabulary": [
+     "peer pressure",
+     "perfect shot",
+     "anonymous",
+     "consequences"
+    ],
+    "modelAnswers": [
+     "I think the main reason is that people copy each other. When one person walks into a flower field, others assume it's fine and follow. On top of that, many visitors want the perfect shot for social media, so they forget about the rules. For example, at a farm I visited, the sign was right in front of everyone, but people still lay down among the flowers, probably because they felt anonymous in the crowd."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "Some people say strict rules and fines work best, while others say education works best. Which approach do you prefer, and why?",
+    "structure": [
+     "Choice",
+     "Reason",
+     "Example",
+     "Balance"
+    ],
+    "patterns": [
+     "I'd lean toward …",
+     "That's because …",
+     "That said, …"
+    ],
+    "vocabulary": [
+     "long-term",
+     "habit",
+     "deterrent",
+     "short-term"
+    ],
+    "modelAnswers": [
+     "I'd lean toward education. That's because rules only work when someone is watching, but good habits last a lifetime. For instance, after my class joined a beach clean-up, none of us could ever drop litter again, since we knew how hard it is to clean up. That said, fines can be a useful deterrent in the short term, especially at very crowded places, so I think both are needed at first."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Suggestion",
+    "timing": "45 sec",
+    "prompt": "Finally, if you could give one suggestion to the owner of a popular flower farm, what would it be?",
+    "structure": [
+     "Suggestion",
+     "How it works",
+     "Benefit",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "My suggestion would be to …",
+     "This way, …",
+     "In the end, …"
+    ],
+    "vocabulary": [
+     "photo spot",
+     "boardwalk",
+     "timed tickets",
+     "volunteer"
+    ],
+    "modelAnswers": [
+     "My suggestion would be to build a wooden boardwalk through the middle of the field with a few special photo spots. This way, visitors could get great pictures surrounded by flowers without stepping on any of them. The owner could also sell timed tickets online to control the crowd. In the end, both the visitors and the owner would be happier, and the flowers would survive the whole season."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 255,
+  "title": "How Students Spend Their Time",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about how high school students divide their time between studying, sleep, work, and free time. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 28 — 108學測｜長條圖描述＋個人比較｜美國高中生一天的時間分配",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To begin, could you describe how you usually spend a school day, from the time you wake up until you go to bed?",
+    "structure": [
+     "Morning",
+     "School hours",
+     "After school",
+     "Evening"
+    ],
+    "patterns": [
+     "My day usually starts at …",
+     "After school, I …",
+     "By the time I …, it's already …"
+    ],
+    "vocabulary": [
+     "commute",
+     "in a row",
+     "cram school",
+     "wind down"
+    ],
+    "modelAnswers": [
+     "My day usually starts at six thirty, and I commute to school by bus for about forty minutes. I have seven or eight classes in a row, with a short nap after lunch. After school, I usually go to cram school or the library until around eight. By the time I finish my homework, it's already eleven, so I only have a few minutes to wind down before bed."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe high school students should spend most of their time studying. Others think rest and social activities are just as important. What is your view?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I'd say that …",
+     "The main reason is that …",
+     "For instance, …"
+    ],
+    "vocabulary": [
+     "burnout",
+     "well-rested",
+     "concentration",
+     "balance"
+    ],
+    "modelAnswers": [
+     "I'd say that rest and social activities are just as important as studying. The main reason is that students who never take breaks often suffer from burnout. For instance, during my midterms I slept only five hours a night, and my concentration was terrible. When I'm well-rested and have time to chat with friends, I actually learn faster. So I think balance is the key."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Preference",
+    "timing": "45 sec",
+    "prompt": "If you had two extra free hours every day, would you rather use them for a part-time job or for a hobby or sport? Why?",
+    "structure": [
+     "Choice",
+     "Reason 1",
+     "Reason 2",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I'd rather …",
+     "First of all, …",
+     "On top of that, …"
+    ],
+    "vocabulary": [
+     "earn",
+     "pocket money",
+     "stress relief",
+     "teamwork"
+    ],
+    "modelAnswers": [
+     "I'd rather spend the extra time playing basketball. First of all, exercise is my best form of stress relief, and right now I hardly move all day. On top of that, team sports teach teamwork and help me make friends outside my class. A part-time job would let me earn some pocket money, but at this stage, my health and friendships matter more to me."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Suggestion",
+    "timing": "45 sec",
+    "prompt": "Finally, what is one change schools could make to help students manage their time better?",
+    "structure": [
+     "Suggestion",
+     "How it works",
+     "Benefit",
+     "Closing"
+    ],
+    "patterns": [
+     "One change I'd suggest is …",
+     "This would allow students to …",
+     "In the long run, …"
+    ],
+    "vocabulary": [
+     "homework load",
+     "schedule",
+     "prioritize",
+     "workshop"
+    ],
+    "modelAnswers": [
+     "One change I'd suggest is coordinating homework among teachers, so students don't get five big assignments on the same night. Schools could use a shared online schedule to see each class's homework load. This would allow students to plan ahead and prioritize. Schools could also run short time-management workshops. In the long run, students would sleep more and feel less stressed."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 256,
+  "title": "Student Housing Choices",
+  "category": "Interview Practice · Home & Daily Life",
+  "intro": "You have agreed to take part in a research study about how university students choose where to live. You will have a short interview with a researcher, who will ask you four questions. Answer each question in about 45 seconds.",
+  "source": "學測英文作文講義 Unit 29 — 議論文 Opinion Essay｜二選一偏好＋讓步反駁｜校內宿舍 vs. 校外租屋",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To start, could you describe the place where you live now and what you like or dislike about it?",
+    "structure": [
+     "Where & who",
+     "What it is like",
+     "Like",
+     "Dislike"
+    ],
+    "patterns": [
+     "At the moment, I live …",
+     "What I like most is …",
+     "The only drawback is …"
+    ],
+    "vocabulary": [
+     "apartment",
+     "neighborhood",
+     "commute",
+     "quiet"
+    ],
+    "modelAnswers": [
+     "At the moment, I live with my parents and my younger brother in a small apartment in New Taipei. What I like most is the neighborhood, because there's a park and a night market within walking distance. The only drawback is my commute: it takes me almost an hour to get to school by MRT and bus. Still, our home is quiet at night, so I can study well."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some universities require first-year students to live in campus dormitories. Do you think this is a good policy? Why or why not?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I think it's a good idea because …",
+     "This is especially true for …",
+     "For example, …"
+    ],
+    "vocabulary": [
+     "freshmen",
+     "adjust",
+     "homesick",
+     "support"
+    ],
+    "modelAnswers": [
+     "I think it's a good idea because freshmen need time to adjust to a completely new life. This is especially true for students who move to a new city and feel homesick. For example, my cousin lived in a dorm in her first year, and the floor activities helped her make friends quickly. Once students feel settled and supported, they can decide where to live in their second year."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many students who share a room or an apartment have conflicts with their roommates. What causes these conflicts, and how can students prevent them?",
+    "structure": [
+     "Cause 1",
+     "Cause 2",
+     "Solution",
+     "Result"
+    ],
+    "patterns": [
+     "Most conflicts come from …",
+     "Another common cause is …",
+     "The best way to prevent this is to …"
+    ],
+    "vocabulary": [
+     "cleanliness",
+     "schedule",
+     "ground rules",
+     "compromise"
+    ],
+    "modelAnswers": [
+     "Most conflicts come from differences in cleanliness, like leaving dirty dishes in the sink. Another common cause is different schedules, because one person wants to sleep while the other is still chatting online. The best way to prevent this is to set ground rules on the first day, such as quiet hours and a cleaning chart. If everyone is willing to compromise a little, small problems won't grow into big fights."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, how do you think student housing will change in the next ten to twenty years?",
+    "structure": [
+     "Prediction",
+     "Reason",
+     "Example",
+     "Personal view"
+    ],
+    "patterns": [
+     "In the future, I expect …",
+     "This is mainly because …",
+     "Personally, I hope …"
+    ],
+    "vocabulary": [
+     "rent",
+     "smart locks",
+     "shared spaces",
+     "affordable"
+    ],
+    "modelAnswers": [
+     "In the future, I expect more students to live in shared housing with private bedrooms and large shared spaces, like kitchens and study rooms. This is mainly because rent in big cities keeps rising. Technology will change things too; for example, smart locks and apps will let students report repairs instantly. Personally, I hope governments will help universities build more affordable dorms, so that money doesn't decide where students can study."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 257,
+  "title": "Studying Abroad or Studying at Home",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about why students choose to study abroad or stay at a university in their home country. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can in about 45 seconds.",
+  "source": "學測英文作文講義 Unit 30 — 議論文 Opinion Essay｜二選一偏好＋讓步反駁｜出國留學 vs. 本國大學",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To start, have you ever traveled or studied in another country, or would you like to? Tell me about it.",
+    "structure": [
+     "Answer",
+     "Where & when",
+     "What happened",
+     "Feeling"
+    ],
+    "patterns": [
+     "I had the chance to …",
+     "What surprised me most was …",
+     "Since then, I've …"
+    ],
+    "vocabulary": [
+     "summer program",
+     "host family",
+     "culture shock",
+     "broaden my horizons"
+    ],
+    "modelAnswers": [
+     "Yes, last summer I had the chance to join a three-week summer program in Brisbane, Australia. I stayed with a host family and took English classes every morning. What surprised me most was how direct people were in class discussions, which was a bit of a culture shock at first. But it really broadened my horizons. Since then, I've been thinking seriously about studying abroad for university."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Studying abroad can be very expensive. In your opinion, is it worth the cost for most students? Why or why not?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "In my view, …",
+     "The main reason is that …",
+     "Take … for example."
+    ],
+    "vocabulary": [
+     "tuition",
+     "scholarship",
+     "return on investment",
+     "career prospects"
+    ],
+    "modelAnswers": [
+     "In my view, it's worth the cost only if students plan carefully. The main reason is that tuition and rent abroad can be several times higher than at home, so families need a clear return on investment. Take my cousin for example. She chose Germany, where tuition is low, and she also got a scholarship. Her career prospects improved a lot. So I'd say it's worth it, but only with smart planning."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Comparison",
+    "timing": "45 sec",
+    "prompt": "What do you think is the biggest advantage of studying at a university in your own country compared with studying abroad?",
+    "structure": [
+     "Main advantage",
+     "Explanation",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "The biggest advantage is …",
+     "Compared with …, …",
+     "That's why …"
+    ],
+    "vocabulary": [
+     "support system",
+     "native language",
+     "local network",
+     "internship"
+    ],
+    "modelAnswers": [
+     "I think the biggest advantage is having a strong support system. Compared with students overseas, local students can go home when they feel stressed, and they study in their native language, so they feel more confident in class. They also build a local network. For example, my brother found an internship through his professor at a Taiwanese university. That's why staying home can be a smart choice."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Suggestion",
+    "timing": "45 sec",
+    "prompt": "Finally, what could high schools do to help students decide whether to study abroad or stay at home?",
+    "structure": [
+     "Suggestion 1",
+     "Suggestion 2",
+     "Reason",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "One thing schools could do is …",
+     "Another idea would be to …",
+     "This would help students …"
+    ],
+    "vocabulary": [
+     "alumni talk",
+     "career counselor",
+     "realistic picture",
+     "informed decision"
+    ],
+    "modelAnswers": [
+     "One thing schools could do is invite alumni who studied overseas and alumni who stayed in Taiwan to give talks. Hearing both sides would give students a realistic picture of costs, stress, and benefits. Another idea would be to offer meetings with a career counselor who can explain scholarships and admission requirements. This would help students make an informed decision instead of just following their friends."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 258,
+  "title": "Boarding Schools and Living Away from Home",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about high school students' living arrangements, such as boarding schools and day schools. You will have a short interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can in about 45 seconds.",
+  "source": "學測英文作文講義 Unit 31 — 議論文 Opinion Essay｜同意／反對＋讓步反駁｜就讀寄宿學校 vs. 走讀學校",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To start, could you tell me about your own school? Do you live at home or on campus, and how do you feel about it?",
+    "structure": [
+     "Situation",
+     "Daily routine",
+     "Feeling",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "At the moment, I …",
+     "On a typical day, …",
+     "What I like most is that …"
+    ],
+    "vocabulary": [
+     "commute",
+     "day school",
+     "routine",
+     "convenient"
+    ],
+    "modelAnswers": [
+     "At the moment, I attend a day school in Taipei, so I live at home with my parents. On a typical day, I commute by MRT for about thirty minutes, study until five, and have dinner with my family. What I like most is that I can talk to my parents whenever something goes wrong. The commute is a little tiring, but overall living at home feels comfortable and convenient."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say boarding schools make teenagers more independent. Others say teenagers can become independent at home. What do you think?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I'd say that …",
+     "The main reason is that …",
+     "For example, …"
+    ],
+    "vocabulary": [
+     "independent",
+     "chores",
+     "allowance",
+     "responsibility"
+    ],
+    "modelAnswers": [
+     "I'd say that teenagers can become independent at home if their parents give them real responsibility. The main reason is that independence comes from habits, not from where you sleep. For example, my parents make me do my own laundry, cook dinner once a week, and manage a monthly allowance. Boarding schools may speed up the process, but home can teach the same skills."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many students at boarding schools feel homesick during their first few months. What could schools do to help them?",
+    "structure": [
+     "Problem",
+     "Solution 1",
+     "Solution 2",
+     "Result"
+    ],
+    "patterns": [
+     "One thing schools could do is …",
+     "Another idea would be to …",
+     "That way, …"
+    ],
+    "vocabulary": [
+     "homesick",
+     "mentor",
+     "video call",
+     "adjust"
+    ],
+    "modelAnswers": [
+     "One thing schools could do is pair each new student with an older mentor who has been through the same experience. Another idea would be to set up a weekly video call time, so students can see their families regularly. Schools could also plan fun weekend activities so nobody sits alone in the dorm. That way, new students would adjust faster and feel less lonely."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction / Future",
+    "timing": "45 sec",
+    "prompt": "In the future, do you think more families in your country will choose boarding schools? Why or why not?",
+    "structure": [
+     "Prediction",
+     "Reason 1",
+     "Reason 2",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I don't expect …",
+     "One reason is that …",
+     "On the other hand, …"
+    ],
+    "vocabulary": [
+     "tuition",
+     "affordable",
+     "dual-income",
+     "trend"
+    ],
+    "modelAnswers": [
+     "I don't expect a big increase, but there may be a small rise. One reason is that boarding schools are expensive, and many families can't afford the tuition and housing fees. On the other hand, more parents now have demanding jobs, so some dual-income families may find boarding schools convenient. Overall, I think day schools will remain the main choice in Taiwan."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 259,
+  "title": "AI Actors and the Future of Entertainment",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how artificial intelligence is changing films, TV dramas, and online videos. You will have a short conversation with an interviewer. The interviewer will ask you four questions. For each question, you will have 45 seconds to answer.",
+  "source": "學測英文作文講義 Unit 32 — 議論文／GEPT｜優缺點分析＋表明立場｜AI 演員與 AI 戲劇能否取代真人演員",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To start, could you tell me about the kinds of dramas or videos you usually watch, and how often you watch them?",
+    "structure": [
+     "Type of content",
+     "When & where",
+     "Why you like it",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I'm really into …",
+     "I usually watch … on …",
+     "What I like most is that …"
+    ],
+    "vocabulary": [
+     "streaming platform",
+     "episode",
+     "short drama",
+     "binge-watch"
+    ],
+    "modelAnswers": [
+     "I'm really into short dramas and cooking videos. I usually watch them on a streaming platform on my phone, mostly on the bus or before I go to bed. Each episode is only a few minutes long, so it fits my busy schedule. What I like most is that the stories get straight to the point. On weekends, though, I sometimes binge-watch a longer family drama with my parents."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some online dramas are now performed entirely by AI-generated actors. Would you be interested in watching one? Why or why not?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "To be honest, I'd …",
+     "The main reason is that …",
+     "For instance, …"
+    ],
+    "vocabulary": [
+     "realistic",
+     "facial expressions",
+     "curious",
+     "emotional connection"
+    ],
+    "modelAnswers": [
+     "To be honest, I'd watch one out of curiosity, but probably not regularly. The main reason is that I need an emotional connection with the characters. For instance, I once saw an AI-made video clip, and even though the faces were realistic, the facial expressions felt a bit empty. So I might try an AI drama once, but I'd still choose stories with real actors most of the time."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Compare / Problem",
+    "timing": "45 sec",
+    "prompt": "Some people say AI actors will help small studios and young creators. Others worry that human actors will lose their jobs. Which concern do you think is more important?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I'd say the bigger issue is …",
+     "This matters because …",
+     "Take … for example."
+    ],
+    "vocabulary": [
+     "background actor",
+     "livelihood",
+     "opportunity",
+     "replace"
+    ],
+    "modelAnswers": [
+     "I'd say the bigger issue is the loss of jobs. This matters because actors need small roles to gain experience before they become famous. Take background actors, for example. If AI replaces them, they lose their livelihood, and the industry loses future stars. Helping young creators is important too, but I think we can support them in other ways, like cheaper equipment or government grants."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Suggestion",
+    "timing": "45 sec",
+    "prompt": "Finally, what rules, if any, do you think governments should make about using AI to copy an actor's face or voice?",
+    "structure": [
+     "Main suggestion",
+     "Reason",
+     "Second rule",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "First of all, governments should …",
+     "Otherwise, …",
+     "On top of that, …"
+    ],
+    "vocabulary": [
+     "consent",
+     "image rights",
+     "label",
+     "fair payment"
+    ],
+    "modelAnswers": [
+     "First of all, governments should require clear consent before anyone copies an actor's face or voice. Otherwise, actors could see themselves in projects they never agreed to. On top of that, studios should pay fair payment whenever an actor's likeness is reused. I'd also like AI dramas to carry a clear label, so viewers know what they are watching. Rules like these would protect image rights without stopping new technology."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 260,
+  "title": "Choosing the Right School",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about how students and families choose schools. You will have a short conversation with a researcher, who will ask you four questions about your experiences and opinions. Answer each question as fully as you can in about 45 seconds.",
+  "source": "學測英文作文講義 Unit 33 — 比較與對比 Workbook｜比較與對比（逐點比較法）＋表明偏好｜兩所寄宿學校：St. Edmund's vs. The King's School",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To begin, could you describe the school you attend now and tell me one thing you especially like about it?",
+    "structure": [
+     "Name & type of school",
+     "Size & location",
+     "One thing you like",
+     "Why it matters to you"
+    ],
+    "patterns": [
+     "I currently attend …",
+     "What I like most about it is …",
+     "This matters to me because …"
+    ],
+    "vocabulary": [
+     "public / private school",
+     "campus",
+     "club activities",
+     "supportive teachers"
+    ],
+    "modelAnswers": [
+     "I currently attend a public senior high school in New Taipei. It's fairly large, with about two thousand students, and the campus is close to an MRT station, so commuting is easy. What I like most about it is the variety of club activities. I'm in the debate club, and it has helped me become much more confident when I speak in front of others. This matters to me because I want to study law in the future."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Comparison",
+    "timing": "45 sec",
+    "prompt": "Some students prefer a strict school with a lot of homework, while others prefer a relaxed school with more freedom. Which type of school do you think is better for students, and why?",
+    "structure": [
+     "Position",
+     "Main reason",
+     "Example",
+     "Brief concession"
+    ],
+    "patterns": [
+     "In my view, a … school is better because …",
+     "For example, …",
+     "Of course, …, but …"
+    ],
+    "vocabulary": [
+     "self-discipline",
+     "pressure",
+     "curiosity",
+     "time management"
+    ],
+    "modelAnswers": [
+     "In my view, a school that is fairly strict is better for most teenagers, because clear rules help us build self-discipline. For example, when my teachers check our homework every day, I manage my time much better than during vacations, when nobody checks anything. Of course, too much pressure can kill students' curiosity, but I think a balance is possible: schools can be strict about deadlines while still giving us free time for clubs and hobbies."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion / Evaluation",
+    "timing": "45 sec",
+    "prompt": "When families choose a school, they often look at exam results and facilities. What else do you think they should consider, and why?",
+    "structure": [
+     "Extra factor",
+     "Reason",
+     "Personal example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I think families should also consider …",
+     "The reason is that …",
+     "In my case, …"
+    ],
+    "vocabulary": [
+     "school atmosphere",
+     "teacher-student relationship",
+     "commute",
+     "well-being"
+    ],
+    "modelAnswers": [
+     "I think families should also consider the school atmosphere, especially the relationship between teachers and students. The reason is that students spend most of their day at school, so feeling respected affects their well-being and motivation. In my case, I chose my high school after visiting it, because the teachers smiled and chatted with students in the hallway. A long commute is another factor, since spending two hours on a bus every day leaves little time for sleep."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Suggestion",
+    "timing": "45 sec",
+    "prompt": "Finally, if you could make one change to improve schools in your country, what would it be?",
+    "structure": [
+     "Main change",
+     "Why it is needed",
+     "How it would work",
+     "Expected result"
+    ],
+    "patterns": [
+     "If I could change one thing, I would …",
+     "At the moment, …",
+     "As a result, …"
+    ],
+    "vocabulary": [
+     "class size",
+     "individual attention",
+     "elective courses",
+     "hire more teachers"
+    ],
+    "modelAnswers": [
+     "If I could change one thing, I would reduce class sizes. At the moment, many classes in Taiwan have more than thirty-five students, so teachers can hardly give individual attention to quiet students. To make this work, the government would need to hire more teachers and build a few more classrooms in crowded areas. As a result, teachers could notice problems earlier, and students would feel more comfortable asking questions."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 261,
+  "title": "School Facilities and Learning",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about how school buildings, equipment, and teaching quality affect students' learning. You will have a short conversation with a researcher, who will ask you four questions. Answer each question as fully as you can in about 45 seconds.",
+  "source": "學測英文作文講義 Unit 34 — 議論文 Workbook｜二選一（設施 vs. 課程）＋讓步反駁｜政府教育預算該優先投入哪裡",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for coming in. To start, could you tell me about a place at your school where you learn best, and why?",
+    "structure": [
+     "The place",
+     "What it is like",
+     "What you do there",
+     "Why you learn best there"
+    ],
+    "patterns": [
+     "I learn best in …",
+     "It has …",
+     "The reason is that …"
+    ],
+    "vocabulary": [
+     "science lab",
+     "quiet",
+     "air-conditioned",
+     "hands-on"
+    ],
+    "modelAnswers": [
+     "I learn best in our school's science lab. It's bright, air-conditioned, and full of real equipment, like microscopes and test tubes. During biology class, we work in small groups and do experiments instead of just reading the textbook. The reason is that hands-on activities help me remember ideas much longer. For example, I still remember how we looked at onion cells under a microscope, even though that was over a year ago."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "If the government gave your school extra money, would you rather spend it on new equipment or on training teachers? Why?",
+    "structure": [
+     "Choice",
+     "Main reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I'd rather spend it on …",
+     "The main reason is that …",
+     "For instance, …"
+    ],
+    "vocabulary": [
+     "teacher training",
+     "teaching methods",
+     "equipment",
+     "make a difference"
+    ],
+    "modelAnswers": [
+     "I'd rather spend it on training teachers. The main reason is that even the best equipment is useless if teachers don't know how to use it well. For instance, my school bought interactive whiteboards two years ago, but most teachers still use them like ordinary blackboards. If they had received proper training, the boards would have made a real difference. So I think investing in teaching methods gives students more value for the money."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Effect",
+    "timing": "45 sec",
+    "prompt": "Some schools in Taiwan still have old buildings, small classrooms, or no air conditioning. How do you think these conditions affect students?",
+    "structure": [
+     "Main effect",
+     "Explanation",
+     "Example",
+     "Another effect"
+    ],
+    "patterns": [
+     "These conditions can make it hard for students to …",
+     "When …, …",
+     "On top of that, …"
+    ],
+    "vocabulary": [
+     "overheated",
+     "concentrate",
+     "absent",
+     "motivation"
+    ],
+    "modelAnswers": [
+     "These conditions can make it hard for students to concentrate. When a classroom is overheated in June, students get sleepy and irritable, and they stop paying attention after the first twenty minutes. My cousin's school in the south has no air conditioning, and she says some classmates even get headaches. On top of that, old and crowded buildings can lower students' motivation, because they feel that nobody really cares about their learning."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Suggestion",
+    "timing": "45 sec",
+    "prompt": "Finally, what is one thing governments could do to make education fairer between rich and poor areas?",
+    "structure": [
+     "Suggestion",
+     "Reason",
+     "How it works",
+     "Result"
+    ],
+    "patterns": [
+     "One thing governments could do is …",
+     "This is important because …",
+     "As a result, …"
+    ],
+    "vocabulary": [
+     "rural schools",
+     "allocate",
+     "online courses",
+     "equal opportunities"
+    ],
+    "modelAnswers": [
+     "One thing governments could do is allocate more money to rural schools instead of dividing it equally. This is important because schools in poor areas start with older buildings and fewer experienced teachers. The extra funding could pay for basic repairs and also give teachers a bonus for working in remote areas. In addition, the government could share high-quality online courses with every school. As a result, students would have more equal opportunities, wherever they live."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 262,
+  "title": "Typhoons and Public Safety",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about how people and businesses respond to typhoons and other extreme weather. You will have a short conversation with a researcher, who will ask you four questions. Answer each question as fully as you can in about 45 seconds.",
+  "source": "學測英文作文講義 Unit 35 — GEPT 中級／中高級 Unit 1｜同意／反對（優點＋缺點＋建議）｜颱風天商店與醫院該照常營業嗎",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To begin, could you tell me what you and your family usually do on a typhoon day?",
+    "structure": [
+     "Preparation",
+     "What you do at home",
+     "One memorable detail",
+     "How you feel"
+    ],
+    "patterns": [
+     "Before a typhoon, we usually …",
+     "On the day itself, …",
+     "What I remember most is …"
+    ],
+    "vocabulary": [
+     "stock up on",
+     "flashlight",
+     "power outage",
+     "stay indoors"
+    ],
+    "modelAnswers": [
+     "Before a typhoon, we usually stock up on instant noodles, bottled water, and batteries, and my dad ties down the plants on our balcony. On the day itself, we stay indoors and watch the news. What I remember most is a power outage two years ago, when we ate dinner by flashlight and told stories. Typhoon days can be a bit scary, but they also give my family rare time together."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Many convenience stores and department stores in Taiwan stay open on typhoon days. Do you think this is a good idea? Why or why not?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Exception"
+    ],
+    "patterns": [
+     "I think it depends on the type of store.",
+     "The main reason is that …",
+     "However, …"
+    ],
+    "vocabulary": [
+     "essential",
+     "clerk",
+     "put … at risk",
+     "unnecessary"
+    ],
+    "modelAnswers": [
+     "I think it depends on the type of store. Convenience stores are almost essential, because some people, like elderly neighbors, really need food or batteries during a blackout. However, department stores are different. People mostly go there for fun, so keeping them open puts clerks at risk for something unnecessary. I once saw a long line at a mall food court during a typhoon, and I felt sorry for the staff who had to travel there."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Workers such as nurses and delivery drivers often have to go out during storms. What could employers do to protect them?",
+    "structure": [
+     "Main solution",
+     "How it helps",
+     "Second solution",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "First, employers could …",
+     "This would …",
+     "Another idea is to …"
+    ],
+    "vocabulary": [
+     "shuttle bus",
+     "hazard pay",
+     "shorter shifts",
+     "flooded roads"
+    ],
+    "modelAnswers": [
+     "First, employers could provide shuttle buses for staff who must come to work. This would keep nurses off scooters on flooded roads, which are extremely dangerous in strong wind. Another idea is to offer shorter shifts and hazard pay, so workers feel respected rather than forced. Delivery platforms, for example, could simply pause orders when the wind reaches a certain speed. Small changes like these could prevent many injuries."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Suggestion",
+    "timing": "45 sec",
+    "prompt": "Finally, as extreme weather becomes more common, what should cities do to be better prepared?",
+    "structure": [
+     "Main suggestion",
+     "Reason",
+     "Second suggestion",
+     "Expected result"
+    ],
+    "patterns": [
+     "I believe cities should …",
+     "This is important because …",
+     "As a result, …"
+    ],
+    "vocabulary": [
+     "drainage system",
+     "disaster drills",
+     "early warning",
+     "resilient"
+    ],
+    "modelAnswers": [
+     "I believe cities should first upgrade their drainage systems. This is important because heavy rain now falls in a much shorter time, and old drains simply can't handle it, so streets flood within an hour. Second, schools and communities should hold regular disaster drills, so people know where shelters are and how to get early warnings. As a result, cities would become more resilient, and fewer people would be hurt when the next storm arrives."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 263,
+  "title": "Sleep and the School Day",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about students' sleep habits and school schedules. You will have a short conversation with a researcher, who will ask you four questions about your daily routine and your opinions. Answer each question as fully as you can in about 45 seconds.",
+  "source": "學測英文作文講義 Unit 36 — GEPT 中級／中高級 Unit 2｜同意／反對（個人經驗＋兩個理由＋建議）｜學校該延後上學、縮短上課時間嗎",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for taking part. To begin, could you describe a typical school day for you, from the time you wake up to the time you go to bed?",
+    "structure": [
+     "Morning",
+     "School hours",
+     "After school",
+     "Bedtime & sleep hours"
+    ],
+    "patterns": [
+     "I usually wake up at …",
+     "After school, I …",
+     "By the time I go to bed, …"
+    ],
+    "vocabulary": [
+     "alarm",
+     "cram school",
+     "commute",
+     "exhausted"
+    ],
+    "modelAnswers": [
+     "I usually wake up at six when my alarm goes off, and I take the MRT to school, which takes about forty minutes. Classes start at 7:30 and finish at five. After school, I go to cram school three nights a week, so I don't get home until nine thirty. Then I eat dinner and do homework. By the time I go to bed, it's usually after midnight, so I often feel exhausted in the morning."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some experts say high schools should start classes at nine instead of seven thirty. Do you agree? Why or why not?",
+    "structure": [
+     "Position",
+     "Main reason",
+     "Example",
+     "Condition"
+    ],
+    "patterns": [
+     "I partly agree, because …",
+     "For example, …",
+     "As long as …"
+    ],
+    "vocabulary": [
+     "body clock",
+     "concentrate",
+     "first period",
+     "well-rested"
+    ],
+    "modelAnswers": [
+     "I partly agree, because teenagers' body clocks really are different from adults'. For example, in my first period, at least a third of my classmates can hardly keep their eyes open, so the teacher's explanations are wasted. Starting at nine might be too big a change, though. I think eight thirty would be a good compromise, as long as schools don't simply make the day end later. Well-rested students would definitely learn more."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Cause & Effect",
+    "timing": "45 sec",
+    "prompt": "Besides early classes, what other things do you think make students tired, and how does this affect them?",
+    "structure": [
+     "Main cause",
+     "Second cause",
+     "Effect on students",
+     "Personal example"
+    ],
+    "patterns": [
+     "Another big reason is …",
+     "This means that …",
+     "In my case, …"
+    ],
+    "vocabulary": [
+     "smartphone",
+     "screen time",
+     "workload",
+     "grades"
+    ],
+    "modelAnswers": [
+     "Another big reason is smartphones. Many students scroll through social media in bed, and the bright screen makes it harder to fall asleep. Heavy workloads and cram school also push bedtime later. This means that students feel tired, become easily irritated, and their grades often drop. In my case, I noticed that when I put my phone in the living room at night, I fell asleep much faster and felt sharper the next day."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Suggestion",
+    "timing": "45 sec",
+    "prompt": "Finally, if you could design the ideal school timetable, what would it look like?",
+    "structure": [
+     "Start & finish time",
+     "Lesson length",
+     "Free time",
+     "Why it works"
+    ],
+    "patterns": [
+     "In my ideal timetable, school would …",
+     "There would also be …",
+     "This would help students …"
+    ],
+    "vocabulary": [
+     "timetable",
+     "break",
+     "elective",
+     "balance"
+    ],
+    "modelAnswers": [
+     "In my ideal timetable, school would start at eight thirty and finish at four. Lessons would be forty-five minutes long, with a fifteen-minute break every two periods, so students could move around and recharge. There would also be two afternoons a week for clubs and electives, like coding or music. This would help students keep a healthy balance between studying, resting, and developing their own interests."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 264,
+  "title": "AI and Learning",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how students use artificial intelligence for learning. You will have a short conversation with a researcher, who will ask you four questions. Answer each question as fully as you can.",
+  "source": "學測英文作文講義 Unit 37 — GEPT 中級／中高級 Unit 3｜問題解決（問題描述＋兩個解決方法＋呼籲行動）｜如何引導學生正確使用 AI 學習",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To start, could you tell me how you usually use AI tools, if at all, when you study?",
+    "structure": [
+     "Which tool & how often",
+     "Main use (explanations / checking)",
+     "One recent example",
+     "How useful it was"
+    ],
+    "patterns": [
+     "I mostly use … to …",
+     "For example, last week I …",
+     "It turned out to be …"
+    ],
+    "vocabulary": [
+     "chatbot",
+     "explanation",
+     "grammar check",
+     "step by step"
+    ],
+    "modelAnswers": [
+     "I use an AI chatbot about three times a week, mostly when I get stuck on math or English. For example, last week I didn't understand a geometry proof, so I asked the chatbot to explain it step by step. It turned out to be really helpful, because it gave me a simpler example first. I never ask it to do my homework, though. I only use it after I've tried the problem myself."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some teachers believe that students should not be allowed to use AI for homework at all. What is your opinion?",
+    "structure": [
+     "Position (partly disagree)",
+     "Reason 1: future skill",
+     "Reason 2: ban hard to enforce",
+     "Better solution"
+    ],
+    "patterns": [
+     "I partly disagree, because …",
+     "Instead of banning it, schools could …",
+     "That way, …"
+    ],
+    "vocabulary": [
+     "enforce",
+     "responsibly",
+     "in-class",
+     "guidelines"
+    ],
+    "modelAnswers": [
+     "I partly disagree. AI is going to be part of almost every job, so students need to learn how to use it responsibly. Also, a complete ban would be almost impossible to enforce, because students use their phones at home. Instead of banning it, schools could set clear guidelines and do important writing tasks in class. That way, teachers can still see what students can really do on their own."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "AI tools sometimes give answers that sound correct but contain mistakes. How can students protect themselves from this problem?",
+    "structure": [
+     "Admit the problem",
+     "Tip 1: cross-check sources",
+     "Tip 2: ask for references / think first",
+     "Result"
+    ],
+    "patterns": [
+     "The first thing students should do is …",
+     "Another good habit is to …",
+     "If they do this, …"
+    ],
+    "vocabulary": [
+     "fact-check",
+     "reliable source",
+     "made-up",
+     "cross-check"
+    ],
+    "modelAnswers": [
+     "That's a real problem, because AI can make up facts that sound very convincing. The first thing students should do is cross-check important information with a textbook or a reliable website. Another good habit is to try answering the question themselves before asking AI, so they can notice when something looks strange. If they do this, AI becomes a helper instead of a source of misinformation."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, how do you think AI will change the way students learn in the next ten years?",
+    "structure": [
+     "Overall prediction",
+     "Change 1: personal tutors",
+     "Change 2: new skills / teacher role",
+     "Personal hope"
+    ],
+    "patterns": [
+     "I expect that …",
+     "On the other hand, …",
+     "Personally, I hope …"
+    ],
+    "vocabulary": [
+     "personalized",
+     "tutor",
+     "critical thinking",
+     "coach"
+    ],
+    "modelAnswers": [
+     "I expect that every student will have a personalized AI tutor that adjusts lessons to their level. That could help students who are falling behind, especially in rural areas. On the other hand, schools will have to focus more on critical thinking, because finding answers will be easy but judging them will be hard. Personally, I hope teachers will act more like coaches who keep us curious and honest."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 265,
+  "title": "Self-Driving Vehicles",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about people's attitudes toward self-driving vehicles. You will have a short conversation with a researcher, who will ask you four questions. Answer each question as fully as you can.",
+  "source": "學測英文作文講義 Unit 38 — GEPT 中級／中高級 Unit 5｜優缺點＋立場（兩個安全疑慮＋建議）｜自動駕駛車安全嗎",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. First, how do you usually travel to school or work, and what do you like or dislike about it?",
+    "structure": [
+     "Main transport",
+     "Time & route",
+     "One thing I like",
+     "One thing I dislike"
+    ],
+    "patterns": [
+     "I usually take …, which takes about …",
+     "What I like most is …",
+     "The only downside is …"
+    ],
+    "vocabulary": [
+     "commute",
+     "MRT",
+     "scooter",
+     "rush hour"
+    ],
+    "modelAnswers": [
+     "I usually take the MRT and then walk for about ten minutes, so my commute takes around forty minutes. What I like most is that the MRT is always on time, and I can review vocabulary on the train. The only downside is rush hour, when the train is so crowded that I can hardly move. On rainy days, the walk from the station is also pretty unpleasant."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Would you feel comfortable riding in a car that has no human driver? Why or why not?",
+    "structure": [
+     "Answer (not yet / yes)",
+     "Reason 1",
+     "Reason 2",
+     "Condition that would change my mind"
+    ],
+    "patterns": [
+     "To be honest, I wouldn't feel completely comfortable, because …",
+     "Another reason is that …",
+     "I would feel safer if …"
+    ],
+    "vocabulary": [
+     "unexpected",
+     "sensors",
+     "safety driver",
+     "track record"
+    ],
+    "modelAnswers": [
+     "To be honest, I wouldn't feel completely comfortable yet, because I'm not sure the car could handle unexpected situations, like a child running into the street. Another reason is that heavy rain is common in Taiwan, and rain can confuse the sensors. I would feel safer if there were a safety driver on board, or if the cars had a long track record without serious accidents."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many people worry that self-driving cars could be hacked. What do you think carmakers and governments should do about this?",
+    "structure": [
+     "Agree it's serious",
+     "Carmakers: security",
+     "Government: rules & checks",
+     "Result: trust"
+    ],
+    "patterns": [
+     "It's a serious risk, so …",
+     "On top of that, the government should …",
+     "That way, …"
+    ],
+    "vocabulary": [
+     "encryption",
+     "emergency mode",
+     "inspection",
+     "regulations"
+    ],
+    "modelAnswers": [
+     "It's a serious risk, so carmakers should use strong encryption and update their software regularly. They could also add an emergency mode that stops the car safely if the system notices anything strange. On top of that, the government should set strict regulations and send independent experts to test the cars before they're allowed on the road. That way, passengers could trust the technology more."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think most cars will drive themselves in twenty years? Explain your view.",
+    "structure": [
+     "Prediction",
+     "Reason (technology improving)",
+     "Obstacle (laws / cost / trust)",
+     "Final view"
+    ],
+    "patterns": [
+     "I believe that …, but not all …",
+     "The main obstacle will be …",
+     "So overall, I think …"
+    ],
+    "vocabulary": [
+     "widespread",
+     "affordable",
+     "obstacle",
+     "gradually"
+    ],
+    "modelAnswers": [
+     "I believe that many cars will drive themselves in twenty years, but not all of them. The technology is improving quickly, and robotaxis are already working in some cities. The main obstacle will be cost and trust, because these cars are expensive and many people still prefer to control the wheel. So overall, I think self-driving taxis and buses will be widespread, while private cars will change more gradually."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 266,
+  "title": "Young People and Politics",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about young people's interest in politics and voting. You will have a short conversation with a researcher, who will ask you four questions. Answer each question as fully as you can.",
+  "source": "學測英文作文講義 Unit 39 — 議論文 Opinion Essay｜同意／反對（三個理由＋讓步）｜投票年齡是否應降至 15 歲",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for taking part. To begin, how do you usually learn about news and political issues?",
+    "structure": [
+     "Main source",
+     "How often",
+     "One recent topic",
+     "How I check if it's true"
+    ],
+    "patterns": [
+     "I mostly get my news from …",
+     "Recently, I read about …",
+     "Before I believe something, I …"
+    ],
+    "vocabulary": [
+     "news app",
+     "headline",
+     "fact-check",
+     "source"
+    ],
+    "modelAnswers": [
+     "I mostly get my news from a news app and sometimes from short videos on social media. I check the headlines almost every day on my way to school. Recently, I read about a plan to change the high school exam system, which really affects me. Before I believe something, I try to find the same story on at least two reliable websites, because social media posts are often exaggerated."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe that fifteen-year-olds should be allowed to vote. Do you agree or disagree? Why?",
+    "structure": [
+     "Position",
+     "Reason 1",
+     "Reason 2",
+     "Condition / compromise"
+    ],
+    "patterns": [
+     "I tend to disagree, mainly because …",
+     "Another concern is that …",
+     "However, I would support …"
+    ],
+    "vocabulary": [
+     "mature",
+     "influence",
+     "civic education",
+     "compromise"
+    ],
+    "modelAnswers": [
+     "I tend to disagree, mainly because most fifteen-year-olds are still learning how to judge complicated issues like taxes and energy. Another concern is that we are easily influenced by our parents, teachers, and even popular influencers. However, I would support a compromise, such as lowering the voting age to eighteen and giving students more practice through mock elections and civic education."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many young adults do not vote, even when they are allowed to. What could be done to encourage them?",
+    "structure": [
+     "Main cause",
+     "Solution 1: easier voting",
+     "Solution 2: relevant issues",
+     "Expected result"
+    ],
+    "patterns": [
+     "One big problem is that …",
+     "To solve this, the government could …",
+     "If …, more young people would …"
+    ],
+    "vocabulary": [
+     "registered",
+     "absentee voting",
+     "relevant",
+     "turnout"
+    ],
+    "modelAnswers": [
+     "One big problem is that many university students live far from where they are registered, so voting means a long trip home. To solve this, the government could allow absentee voting, so students could vote where they study. Politicians should also talk more about issues that matter to young people, like housing and jobs. If voting were easier and more relevant, more young people would turn out."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think young people will become more or less involved in politics in the future? Why?",
+    "structure": [
+     "Prediction",
+     "Reason: social media",
+     "Risk: misinformation",
+     "Final view"
+    ],
+    "patterns": [
+     "I think they will become more involved, because …",
+     "The risk is that …",
+     "Overall, …"
+    ],
+    "vocabulary": [
+     "involved",
+     "online campaign",
+     "misinformation",
+     "awareness"
+    ],
+    "modelAnswers": [
+     "I think they will become more involved, because social media makes it very easy to share opinions and join online campaigns about issues like climate change. The risk is that a lot of political content online is misleading, so young people may get excited about the wrong information. Overall, I believe awareness will grow, but schools will need to teach media literacy so that involvement leads to good decisions."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 267,
+  "title": "Social Media and Well-being",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about how social media affects young people's well-being. You will have a short conversation with a researcher, who will ask you four questions. Answer each question as fully as you can.",
+  "source": "學測英文作文講義 Unit 40 — 問題解決 Problem–Solution Essay｜兩個問題＋解決方法｜社群媒體帶來的問題",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. To start, could you describe how you usually use social media on a typical day?",
+    "structure": [
+     "Which apps",
+     "When & how long",
+     "Main purpose",
+     "One habit I'd like to change"
+    ],
+    "patterns": [
+     "I mainly use … to …",
+     "I usually check it when …",
+     "One habit I'd like to change is …"
+    ],
+    "vocabulary": [
+     "scroll",
+     "group chat",
+     "notifications",
+     "screen time"
+    ],
+    "modelAnswers": [
+     "I mainly use two apps: one for chatting with my classmates and one for watching short videos. I usually check them on the MRT and again after I finish my homework. Altogether, my screen time is around two hours a day. One habit I'd like to change is scrolling in bed, because I often end up sleeping much later than I planned."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say that social media does more harm than good to teenagers. Do you agree? Why or why not?",
+    "structure": [
+     "Position (partly agree)",
+     "Harm: comparison / sleep",
+     "Good: friends / creativity",
+     "Depends on how it is used"
+    ],
+    "patterns": [
+     "I partly agree, because …",
+     "On the other hand, …",
+     "In the end, it depends on …"
+    ],
+    "vocabulary": [
+     "self-esteem",
+     "compare",
+     "support",
+     "balance"
+    ],
+    "modelAnswers": [
+     "I partly agree, because many teenagers compare themselves with edited photos and lose self-esteem, and they also lose sleep. On the other hand, social media helps shy students make friends and lets creative people share their work. In the end, it depends on how it's used. If teenagers set limits and follow positive accounts, I think the benefits can outweigh the harm."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Cyberbullying is a serious problem in many schools. What do you think schools should do about it?",
+    "structure": [
+     "Why it's serious",
+     "Solution 1: easy reporting",
+     "Solution 2: education / bystanders",
+     "Result"
+    ],
+    "patterns": [
+     "It's serious because …",
+     "First, schools should …",
+     "They could also …"
+    ],
+    "vocabulary": [
+     "anonymous",
+     "report",
+     "bystander",
+     "counselor"
+    ],
+    "modelAnswers": [
+     "It's serious because the hurt follows victims home, and bullies can stay anonymous. First, schools should create an easy and anonymous way to report bullying, so victims aren't afraid to speak up. They could also teach students what to do as bystanders, like taking screenshots and telling a counselor instead of sharing the post. If more students act, bullies will lose their audience."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think governments will place more limits on social media in the future? Is that a good thing?",
+    "structure": [
+     "Prediction",
+     "Example (age limits)",
+     "Benefit",
+     "Concern"
+    ],
+    "patterns": [
+     "Yes, I think they will, because …",
+     "For example, …",
+     "However, I worry that …"
+    ],
+    "vocabulary": [
+     "age limit",
+     "regulation",
+     "freedom of speech",
+     "platform"
+    ],
+    "modelAnswers": [
+     "Yes, I think they will, because more and more parents are worried about their children's mental health. For example, Australia now requires platforms to keep children under sixteen off social media. That could protect younger kids. However, I worry that strict rules might also limit freedom of speech or be easy to get around. I think governments should focus on making platforms design safer products."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 268,
+  "title": "Screen Time and Digital Habits",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about young people's screen time and digital habits. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 41 — 議論文 Essay｜優缺點分析＋解決方法｜社群媒體成癮",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To begin, could you tell me how much time you usually spend on your phone and what you mostly use it for?",
+    "structure": [
+     "Amount of time",
+     "Main uses",
+     "When you use it most",
+     "One feeling about it"
+    ],
+    "patterns": [
+     "I'd say I spend about … a day on …",
+     "Most of that time goes to …",
+     "Honestly, I sometimes feel …"
+    ],
+    "vocabulary": [
+     "screen time",
+     "group chat",
+     "short videos",
+     "scroll"
+    ],
+    "modelAnswers": [
+     "I'd say I spend about four hours a day on my phone, which is more than I'd like. Most of that time goes to two things: chatting with classmates in our group chats and watching short videos. I use it most at night after I finish my homework. Honestly, I sometimes feel guilty when I realize an hour has disappeared while I was just scrolling."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say social media addiction is mainly the user's own fault. Others blame the way apps are designed. What do you think?",
+    "structure": [
+     "Position (mostly design)",
+     "Reason: features",
+     "Example",
+     "But users also responsible"
+    ],
+    "patterns": [
+     "I mostly blame …, because …",
+     "Features like … are designed to …",
+     "That said, users still need to …"
+    ],
+    "vocabulary": [
+     "addictive",
+     "autoplay",
+     "algorithm",
+     "self-control"
+    ],
+    "modelAnswers": [
+     "I mostly blame the design of the apps, because features like autoplay and endless feeds are made to keep us watching. For example, I often open an app to reply to one message and end up watching videos for thirty minutes. The algorithm knows exactly what I like. That said, users still need some self-control, especially when they know an app takes up too much of their time."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "What is one practical thing a student could do to reduce their screen time? Why would it work?",
+    "structure": [
+     "One clear method",
+     "How to do it",
+     "Why it works",
+     "Result"
+    ],
+    "patterns": [
+     "One simple thing is to …",
+     "This works because …",
+     "As a result, …"
+    ],
+    "vocabulary": [
+     "notifications",
+     "bedroom",
+     "temptation",
+     "habit"
+    ],
+    "modelAnswers": [
+     "One simple thing is to keep the phone outside the bedroom at night and use a normal alarm clock instead. This works because most of us scroll late at night when we're tired and have less self-control. If the phone isn't within reach, the temptation is gone. As a result, students would fall asleep earlier and feel more focused in class the next day. I tried it myself for a week and it really helped."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think tech companies will make their apps less addictive in the future? Why or why not?",
+    "structure": [
+     "Prediction (partly)",
+     "Reason: pressure from laws/parents",
+     "Example",
+     "Concern: profit"
+    ],
+    "patterns": [
+     "I think they will, but only partly, because …",
+     "We can already see …",
+     "The problem is that …"
+    ],
+    "vocabulary": [
+     "regulation",
+     "teen accounts",
+     "profit",
+     "advertising"
+    ],
+    "modelAnswers": [
+     "I think they will, but only partly, because governments and parents are putting more pressure on them. We can already see some apps offering teen accounts with time limits and quiet modes at night. The problem is that these companies make money from advertising, so they want us to stay on the app as long as possible. Real change will probably only come if there are clear laws."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 269,
+  "title": "Road Safety and Getting Around",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about road safety and how people travel around cities. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 42 — 問題解決 Problem–Solution Essay｜原因分析＋解決方法｜交通事故",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for participating. First, could you describe how you usually get to school and whether you feel safe on the way?",
+    "structure": [
+     "Way of commuting",
+     "Time / route",
+     "Safe or not",
+     "One specific danger"
+    ],
+    "patterns": [
+     "I usually get to school by …",
+     "The trip takes about …",
+     "Most of the way feels safe, except …"
+    ],
+    "vocabulary": [
+     "commute",
+     "MRT",
+     "intersection",
+     "scooters"
+    ],
+    "modelAnswers": [
+     "I usually get to school by MRT and then walk for about ten minutes. The whole trip takes around thirty-five minutes. Most of the way feels safe, except one busy intersection near the station. Many scooters turn right very quickly there, and they don't always stop for pedestrians, so I always wait an extra second and look carefully before I cross."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe that the main cause of traffic accidents is careless people, while others blame poor road design. Which view do you agree with more?",
+    "structure": [
+     "Position (both, mainly design)",
+     "Reason 1: people make mistakes",
+     "Reason 2: design prevents mistakes",
+     "Example"
+    ],
+    "patterns": [
+     "I'd say both matter, but mainly …",
+     "People will always …, so …",
+     "For example, …"
+    ],
+    "vocabulary": [
+     "careless",
+     "road design",
+     "sidewalk",
+     "slow down"
+    ],
+    "modelAnswers": [
+     "I'd say both matter, but mainly road design. People will always make mistakes, especially when they are tired or in a rush, so roads should be designed to make those mistakes less deadly. For example, a street with a proper sidewalk keeps pedestrians away from cars, even if a driver isn't paying attention. Good design protects people when good behavior fails."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many pedestrians use their phones while crossing the street. What could be done to reduce this problem?",
+    "structure": [
+     "Why it's dangerous",
+     "Solution 1: awareness",
+     "Solution 2: design / rules",
+     "Expected result"
+    ],
+    "patterns": [
+     "It's dangerous because …",
+     "One idea is to …",
+     "Another option would be to …"
+    ],
+    "vocabulary": [
+     "distracted",
+     "awareness campaign",
+     "warning lights",
+     "fine"
+    ],
+    "modelAnswers": [
+     "It's dangerous because distracted pedestrians don't notice turning cars or changing lights. One idea is to run awareness campaigns in schools, showing real videos of near-accidents. Another option would be to install warning lights in the ground at crossings, which some cities already use, so people looking down at their phones can still see when the light turns red. Together, these could prevent many accidents."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think roads will be safer in twenty years? Why or why not?",
+    "structure": [
+     "Prediction (yes, mostly)",
+     "Reason: technology",
+     "Reason: better planning",
+     "Remaining risk"
+    ],
+    "patterns": [
+     "I'm fairly optimistic, because …",
+     "Cities are also starting to …",
+     "However, there's still a risk that …"
+    ],
+    "vocabulary": [
+     "self-driving cars",
+     "sensors",
+     "bike lanes",
+     "public transport"
+    ],
+    "modelAnswers": [
+     "I'm fairly optimistic, because cars will have better sensors that can brake automatically before a crash. Cities are also starting to build more bike lanes and pedestrian-friendly streets. However, there's still a risk that people will trust technology too much and pay even less attention. So I think roads will be safer, but only if drivers and pedestrians stay alert."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 270,
+  "title": "Chatbots in Everyday Life",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how students use AI chatbots such as ChatGPT. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 43 — 優缺點分析＋個人經驗｜兩段式（論說＋記敘）｜ChatGPT 的優缺點與我如何使用",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To begin, could you tell me how you have used an AI chatbot for schoolwork?",
+    "structure": [
+     "Which tool",
+     "What you use it for",
+     "A specific example",
+     "Result"
+    ],
+    "patterns": [
+     "I mostly use … to …",
+     "For example, last week I …",
+     "It helped me …"
+    ],
+    "vocabulary": [
+     "chatbot",
+     "example sentences",
+     "grammar",
+     "feedback"
+    ],
+    "modelAnswers": [
+     "I mostly use a chatbot to study English. For example, last week I was learning words for a reading test, and I asked it to make two example sentences for each word. Then I wrote my own sentences and asked it to check my grammar. It helped me understand how the words are really used, and I got much quicker feedback than I would from a textbook."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people think AI chatbots make students lazy. Do you agree? Why or why not?",
+    "structure": [
+     "Position (depends on use)",
+     "Lazy: copying",
+     "Not lazy: practice & feedback",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I think it depends on how …",
+     "If students just …, then …",
+     "But if they …, it can actually …"
+    ],
+    "vocabulary": [
+     "copy",
+     "shortcut",
+     "practice",
+     "independent"
+    ],
+    "modelAnswers": [
+     "I think it depends on how students use them. If students just copy the answers for their homework, then yes, they'll become lazy and stop thinking. But if they use AI to get hints, practice, or feedback on their own work, it can actually make them work harder and learn faster. So the tool itself isn't the problem; the habit is."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "AI chatbots sometimes give wrong information. What should students do to avoid being misled?",
+    "structure": [
+     "Why it happens",
+     "Step 1: think first",
+     "Step 2: verify",
+     "Benefit"
+    ],
+    "patterns": [
+     "The problem is that …",
+     "First, students should …",
+     "After that, they should always …"
+    ],
+    "vocabulary": [
+     "misleading",
+     "verify",
+     "official website",
+     "source"
+    ],
+    "modelAnswers": [
+     "The problem is that chatbots can sound very confident even when they're wrong. First, students should think about the question themselves, so they can notice when an answer seems strange. After that, they should always verify important facts with a reliable source, such as an official website or a textbook. This habit takes a few extra minutes, but it can prevent serious mistakes."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, how do you think AI chatbots will change the way students learn in the next ten years?",
+    "structure": [
+     "Prediction",
+     "Change 1: personal tutor",
+     "Change 2: teachers' role",
+     "Concern"
+    ],
+    "patterns": [
+     "I believe that … will …",
+     "Teachers will probably …",
+     "The main concern is that …"
+    ],
+    "vocabulary": [
+     "personalized",
+     "tutor",
+     "critical thinking",
+     "rely on"
+    ],
+    "modelAnswers": [
+     "I believe that every student will have a personalized AI tutor that explains things at their own speed. Teachers will probably spend less time lecturing and more time guiding discussions and projects. The main concern is that some students may rely on AI too much and lose their critical thinking skills. So schools will need to teach students how to use AI wisely."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 271,
+  "title": "Travel Styles and Tourism",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about how young people choose to travel. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 44 — 比較對比 Compare & Contrast｜優缺點比較＋表明偏好｜自助旅行 vs. 跟團旅遊",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. First, could you tell me about a trip you really enjoyed and how it was organized?",
+    "structure": [
+     "Where & when",
+     "Who planned it",
+     "Best moment",
+     "Why you enjoyed it"
+    ],
+    "patterns": [
+     "One trip I really enjoyed was …",
+     "It was planned by …",
+     "The best part was …"
+    ],
+    "vocabulary": [
+     "itinerary",
+     "book",
+     "local food",
+     "relaxed"
+    ],
+    "modelAnswers": [
+     "One trip I really enjoyed was a four-day visit to Tainan with my two best friends last winter. We planned it ourselves, so we spent a week before the trip making an itinerary and booking a small guesthouse. The best part was trying different local snacks every few hours. I enjoyed it because we could change our plans whenever we found something interesting."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people think young people should travel alone at least once. Do you agree? Why or why not?",
+    "structure": [
+     "Position (agree)",
+     "Reason 1: independence",
+     "Reason 2: confidence",
+     "Condition: safety"
+    ],
+    "patterns": [
+     "I agree, because …",
+     "It also helps them …",
+     "As long as …, I think …"
+    ],
+    "vocabulary": [
+     "independent",
+     "solve problems",
+     "confidence",
+     "safety"
+    ],
+    "modelAnswers": [
+     "I agree, because traveling alone forces young people to become independent. They have to read maps, manage money, and solve problems without help. It also helps them build confidence, since they discover they can handle unfamiliar situations. As long as they choose a safe destination and keep their family informed, I think it's one of the best learning experiences a young person can have."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Group tours are sometimes criticized for being too rushed. How could travel agencies improve them?",
+    "structure": [
+     "The problem",
+     "Solution 1: fewer sites",
+     "Solution 2: free time",
+     "Benefit"
+    ],
+    "patterns": [
+     "The main problem is that …",
+     "One improvement would be to …",
+     "Agencies could also …"
+    ],
+    "vocabulary": [
+     "tight schedule",
+     "free time",
+     "fewer stops",
+     "satisfaction"
+    ],
+    "modelAnswers": [
+     "The main problem is that agencies try to include too many famous sites in one day. One improvement would be to visit fewer places but stay longer at each one, so travelers can really enjoy them. Agencies could also add a free afternoon in each city, when people can explore on their own. This would keep the safety of a tour but give travelers more freedom."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think more people will travel independently in the future? Why?",
+    "structure": [
+     "Prediction (yes)",
+     "Reason: apps & AI",
+     "Reason: more experience",
+     "But tours remain"
+    ],
+    "patterns": [
+     "Yes, I think so, mainly because …",
+     "Also, …",
+     "Still, I believe group tours will …"
+    ],
+    "vocabulary": [
+     "translation apps",
+     "online booking",
+     "AI planner",
+     "older travelers"
+    ],
+    "modelAnswers": [
+     "Yes, I think so, mainly because technology makes it much easier. Translation apps, online booking, and even AI trip planners can solve most problems that used to scare travelers. Also, young people today have more travel experience than their parents did. Still, I believe group tours will stay popular with older travelers and families who value safety and convenience."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 272,
+  "title": "Fans and Celebrities",
+  "category": "Interview Practice · People & Relationships",
+  "intro": "You have agreed to take part in a research study about how young people follow singers, actors, and other celebrities. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 45 — 學測模擬｜列舉理由＋影響（兩段式）｜我喜愛的偶像團體為何受歡迎、對我有何影響",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, could you tell me about a singer, group, or celebrity you like and how you became a fan?",
+    "structure": [
+     "Who",
+     "How you discovered them",
+     "What you enjoy",
+     "How you follow them now"
+    ],
+    "patterns": [
+     "The celebrity I like most is …",
+     "I became a fan when …",
+     "What I enjoy most is …"
+    ],
+    "vocabulary": [
+     "discover",
+     "catchy",
+     "behind-the-scenes",
+     "follow"
+    ],
+    "modelAnswers": [
+     "The celebrity I like most is a Taiwanese singer-songwriter who writes all his own songs. I became a fan when I heard one of his ballads in a convenience store and looked it up right away. What I enjoy most is that his lyrics tell real stories about growing up. These days, I follow him on social media and watch his behind-the-scenes videos after I finish my homework."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say that following celebrities is a waste of time for students. What's your opinion?",
+    "structure": [
+     "Your view",
+     "Reason 1",
+     "Reason 2",
+     "Condition / limit"
+    ],
+    "patterns": [
+     "I partly disagree with that idea because …",
+     "For one thing, …",
+     "As long as …"
+    ],
+    "vocabulary": [
+     "motivate",
+     "relieve stress",
+     "in moderation",
+     "priorities"
+    ],
+    "modelAnswers": [
+     "I partly disagree with that idea. For one thing, following a celebrity can motivate students; many fans study harder after seeing how much their idols practice. For another, music and videos help relieve stress after a long school day. However, it does become a waste of time when fans stay up all night watching live streams. As long as students enjoy it in moderation and keep their priorities clear, it can be healthy."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many teenage fans spend too much money on albums and merchandise. What could be done about this problem?",
+    "structure": [
+     "The problem",
+     "Solution 1: budget",
+     "Solution 2: companies / parents",
+     "Result"
+    ],
+    "patterns": [
+     "The problem is that …",
+     "One solution would be to …",
+     "Another idea is for … to …"
+    ],
+    "vocabulary": [
+     "allowance",
+     "monthly budget",
+     "limited edition",
+     "pressure"
+    ],
+    "modelAnswers": [
+     "The problem is that companies release many versions of the same album, so fans feel pressure to buy them all. One solution would be for fans to set a monthly budget and track their spending with an app. Another idea is for parents to talk openly with their kids about money instead of simply banning fandom. Companies could also sell digital photo cards, which would reduce both cost and waste."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think AI-created singers and virtual idols will become as popular as human stars in the future? Why or why not?",
+    "structure": [
+     "Your prediction",
+     "Reason 1",
+     "Reason 2",
+     "Final thought"
+    ],
+    "patterns": [
+     "I predict that …",
+     "One reason is that …",
+     "Even so, …"
+    ],
+    "vocabulary": [
+     "virtual idol",
+     "authentic",
+     "emotional connection",
+     "novelty"
+    ],
+    "modelAnswers": [
+     "I predict that virtual idols will become more popular, but they won't replace human stars. One reason is that AI singers can release songs constantly and never get tired, which attracts curious fans. However, part of loving a star is knowing their real story, such as their struggles as trainees. Fans want an authentic emotional connection, so I think human idols will stay at the top, while virtual ones remain a novelty."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 273,
+  "title": "Social Media Habits",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how high school students use social media. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 46 — 學測模擬｜長條圖趨勢描述＋個人習慣與理由｜台灣高中生社群媒體使用時間（2020–2023）",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. First, could you describe how you usually use social media on a typical school day?",
+    "structure": [
+     "Which apps",
+     "When you use them",
+     "What you do",
+     "How long"
+    ],
+    "patterns": [
+     "On a typical school day, I …",
+     "I usually check … when …",
+     "Altogether, I spend about …"
+    ],
+    "vocabulary": [
+     "check messages",
+     "scroll",
+     "on the bus",
+     "altogether"
+    ],
+    "modelAnswers": [
+     "On a typical school day, I use two apps: LINE and Instagram. I usually check LINE on the bus in the morning because our class group posts reminders about homework and tests. After dinner, I spend about twenty minutes on Instagram looking at photos from friends and a few artists I follow. Altogether, I spend around forty minutes a day on social media, which I think is reasonable."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe that short-video apps like TikTok are harmful to students' ability to concentrate. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Balance"
+    ],
+    "patterns": [
+     "I mostly agree because …",
+     "For example, …",
+     "That said, …"
+    ],
+    "vocabulary": [
+     "attention span",
+     "fast-paced",
+     "instant reward",
+     "educational"
+    ],
+    "modelAnswers": [
+     "I mostly agree. Short videos give us an instant reward every fifteen seconds, so slower activities like reading start to feel boring. For example, after an hour of scrolling, I find it really hard to focus on a long article for English class. That said, the problem is not the app itself but how we use it. Some accounts share educational content, and watching them for a short time can actually be useful."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many students stay up late using social media. What could students or schools do to solve this problem?",
+    "structure": [
+     "The problem",
+     "Solution 1: students",
+     "Solution 2: schools",
+     "Expected result"
+    ],
+    "patterns": [
+     "The main problem is that …",
+     "Students could …",
+     "Schools could also …"
+    ],
+    "vocabulary": [
+     "screen time",
+     "app timer",
+     "bedtime",
+     "awareness"
+    ],
+    "modelAnswers": [
+     "The main problem is that apps are designed to keep us watching, so we lose track of time at night. Students could set an app timer or simply charge their phones outside the bedroom. Schools could also run short workshops that show how lack of sleep affects memory and grades, because many students don't realize the real cost. If both sides take action, students would sleep more and concentrate better in class."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, the use of Facebook among teenagers has dropped sharply. Which platform do you think teenagers will use most in five years, and why?",
+    "structure": [
+     "Your prediction",
+     "Reason 1",
+     "Reason 2",
+     "Final thought"
+    ],
+    "patterns": [
+     "I predict that …",
+     "One reason is that …",
+     "In the end, …"
+    ],
+    "vocabulary": [
+     "trend",
+     "AI-generated",
+     "short-form",
+     "replace"
+    ],
+    "modelAnswers": [
+     "I predict that short-video platforms will still be the most popular, but they may be new apps we haven't heard of yet. One reason is that teenagers always move to places where their parents aren't. Another reason is that AI will make it easy for anyone to create short videos, so these apps will become even more attractive. In the end, I think the format will last longer than any single app."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 274,
+  "title": "School Clubs and Activities",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about high school students' clubs and after-school activities. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 47 — 學測模擬｜長條圖（男女比較）描述＋個人社團選擇與理由｜美國高中社團參與人數",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for taking part. To begin, could you tell me about a club or activity you've joined at school and what you do there?",
+    "structure": [
+     "The club",
+     "When it meets",
+     "Main activities",
+     "Something you enjoy"
+    ],
+    "patterns": [
+     "I'm a member of …",
+     "We usually meet …",
+     "What I enjoy most is …"
+    ],
+    "vocabulary": [
+     "meet weekly",
+     "exhibition",
+     "hands-on",
+     "members"
+    ],
+    "modelAnswers": [
+     "I'm a member of the arts and crafts club at my school. We usually meet every Wednesday afternoon for two hours. Most of the time, we try different techniques, such as watercolor, sketching, and clay modeling, and sometimes our teacher takes us to local exhibitions. What I enjoy most is that it's very hands-on; after a long day of tests, creating something with my hands helps me relax."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say students should choose clubs related to their future major. Others think they should choose clubs just for fun. What's your view?",
+    "structure": [
+     "Your choice",
+     "Reason",
+     "Example",
+     "Concession"
+    ],
+    "patterns": [
+     "In my view, students should …",
+     "The main reason is that …",
+     "Of course, …"
+    ],
+    "vocabulary": [
+     "future major",
+     "explore",
+     "burn out",
+     "genuine interest"
+    ],
+    "modelAnswers": [
+     "In my view, students should mainly choose clubs for fun. The main reason is that high school is already full of pressure, and a club is one of the few places where students can relax and follow their genuine interests. For example, my friend joined a science club for her application, but she felt bored and quit after a semester. Of course, if a club matches both your interest and your future major, that's even better."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "At many schools, some clubs attract mostly boys and others mostly girls. How could schools encourage a better balance?",
+    "structure": [
+     "The problem",
+     "Solution 1",
+     "Solution 2",
+     "Benefit"
+    ],
+    "patterns": [
+     "The problem is that …",
+     "Schools could …",
+     "Another idea would be to …"
+    ],
+    "vocabulary": [
+     "stereotype",
+     "open day",
+     "role model",
+     "welcoming"
+    ],
+    "modelAnswers": [
+     "The problem is that students avoid clubs where they would be the only boy or girl. Schools could hold an open day where everyone can try each club for an hour without signing up. Another idea would be to invite older students who break stereotypes, like a girl who races bikes, to share their experiences. That way, clubs would feel more welcoming, and students would choose based on interest instead of gender."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think school clubs will become more important or less important in the future? Why?",
+    "structure": [
+     "Your prediction",
+     "Reason 1",
+     "Reason 2",
+     "Final thought"
+    ],
+    "patterns": [
+     "I believe clubs will become …",
+     "One reason is that …",
+     "As a result, …"
+    ],
+    "vocabulary": [
+     "learning portfolio",
+     "soft skills",
+     "online",
+     "face-to-face"
+    ],
+    "modelAnswers": [
+     "I believe clubs will become even more important. One reason is that universities in Taiwan now look closely at learning portfolios, so club activities can show who you really are. Another reason is that more learning is moving online, which means clubs may be one of the few chances for face-to-face teamwork. As a result, I think schools will invest more in clubs, not less."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 275,
+  "title": "Dealing with Setbacks",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about how young people handle setbacks, such as illness or disappointment, in school life. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 48 — 學測模擬｜連環圖寫故事（三圖＋想像第四圖）｜舞蹈比賽前一天確診",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining us. First, can you tell me about a time when you got sick or hurt before an important event?",
+    "structure": [
+     "The event",
+     "What happened",
+     "What you did",
+     "Result"
+    ],
+    "patterns": [
+     "A few days before …, I …",
+     "I decided to …",
+     "In the end, …"
+    ],
+    "vocabulary": [
+     "sprain",
+     "rest",
+     "recover",
+     "disappointed"
+    ],
+    "modelAnswers": [
+     "A few days before our school sports day, I sprained my ankle during basketball practice. I was supposed to run in the relay, so I felt really disappointed. I decided to rest and follow the doctor's advice instead of forcing myself to run. On the day, I cheered for my team and helped the teacher record times. In the end, my team came second, and I felt happy to be part of it anyway."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some students keep going to practice or competitions even when they're sick. Do you think this shows dedication or poor judgment?",
+    "structure": [
+     "Your view",
+     "Reason 1",
+     "Reason 2",
+     "Exception"
+    ],
+    "patterns": [
+     "In my opinion, it's usually …",
+     "First, …",
+     "The only exception might be …"
+    ],
+    "vocabulary": [
+     "dedication",
+     "spread germs",
+     "make it worse",
+     "judgment"
+    ],
+    "modelAnswers": [
+     "In my opinion, it's usually poor judgment. First, when you're sick, you can spread germs to your teammates, which could ruin the whole team's performance. Second, pushing your body too hard can make an illness last longer, so you miss even more practice. The only exception might be a mild cold before a short event, but even then, students should talk to a coach or a doctor first."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "When a team member suddenly can't take part in a competition, what can the rest of the team do?",
+    "structure": [
+     "The problem",
+     "Solution 1",
+     "Solution 2",
+     "What the team learns"
+    ],
+    "patterns": [
+     "The biggest problem is that …",
+     "First, the team could …",
+     "Another option is to …"
+    ],
+    "vocabulary": [
+     "backup",
+     "rearrange",
+     "role",
+     "flexible"
+    ],
+    "modelAnswers": [
+     "The biggest problem is that everyone's role depends on that person, so the plan suddenly falls apart. First, the team could rearrange the roles and simplify the difficult parts. Another option is to prepare a backup member from the start, just like sports teams have substitutes. Either way, the team learns to be flexible, which is a skill they'll need in any group project or job in the future."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think more school competitions will allow students to take part online in the future? Why or why not?",
+    "structure": [
+     "Your prediction",
+     "Reason 1",
+     "Reason 2",
+     "Final thought"
+    ],
+    "patterns": [
+     "I think more competitions will …",
+     "One reason is that …",
+     "However, …"
+    ],
+    "vocabulary": [
+     "hybrid",
+     "technology",
+     "fairness",
+     "atmosphere"
+    ],
+    "modelAnswers": [
+     "I think more competitions will become hybrid. One reason is that the pandemic showed schools that online events can work, and the technology keeps getting better. It's also fairer for students who live far away or who get sick at the last minute. However, events like dance or sports contests need a live atmosphere, so I believe the finals will still be held in person."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 276,
+  "title": "Sharing Creative Work Online",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how young people share their creative work, such as drawings, music, and videos, on social media. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 49 — 四格連環圖｜看圖寫故事（四圖）＋社群媒體的影響｜上傳創作影片爆紅",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, have you ever posted something you created, like a drawing, a song, or a video, online? What happened?",
+    "structure": [
+     "What you posted",
+     "Where and why",
+     "The reaction",
+     "How you felt"
+    ],
+    "patterns": [
+     "Last year, I posted …",
+     "I wanted to …",
+     "To my surprise, …"
+    ],
+    "vocabulary": [
+     "post",
+     "feedback",
+     "followers",
+     "encouraging"
+    ],
+    "modelAnswers": [
+     "Last year, I posted a short cover of a pop song on Instagram. I wanted to see whether people outside my family would enjoy my singing. To my surprise, about two hundred people liked it, and a music teacher from another school left an encouraging comment with some useful feedback on my breathing. I felt nervous at first, but in the end it gave me a lot of confidence."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say the number of likes a post gets is a good way to judge whether the work is good. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason 1",
+     "Reason 2",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I don't really agree, because …",
+     "Besides, …",
+     "So in my view, …"
+    ],
+    "vocabulary": [
+     "algorithm",
+     "quality",
+     "trend",
+     "popular"
+    ],
+    "modelAnswers": [
+     "I don't really agree, because likes often depend on the algorithm rather than on quality. A beautiful painting may get only a few likes if it's posted at the wrong time. Besides, many popular posts simply follow a trend, like a funny filter or a dance challenge, so they get attention quickly but aren't very creative. So in my view, likes show what is popular, not what is good."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "What can young creators do if they receive rude or hurtful comments online?",
+    "structure": [
+     "The problem",
+     "Solution 1",
+     "Solution 2",
+     "Final advice"
+    ],
+    "patterns": [
+     "The main problem is that …",
+     "First, they can …",
+     "Another thing they can do is …"
+    ],
+    "vocabulary": [
+     "block",
+     "report",
+     "ignore",
+     "support"
+    ],
+    "modelAnswers": [
+     "The main problem is that rude comments can really hurt a young person's confidence. First, they can use the tools on the platform to block or report users who are being mean. Another thing they can do is talk to a friend, a parent, or a teacher instead of keeping the feelings to themselves. Finally, I'd advise them to focus on the people who support them, not the few who don't."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think more students will choose careers in art or design because of social media in the future?",
+    "structure": [
+     "Your prediction",
+     "Reason 1",
+     "Reason 2",
+     "A limitation"
+    ],
+    "patterns": [
+     "I think more students will …",
+     "That's because …",
+     "Still, …"
+    ],
+    "vocabulary": [
+     "career",
+     "portfolio",
+     "freelance",
+     "competition"
+    ],
+    "modelAnswers": [
+     "I think more students will choose creative careers. That's because social media lets them build an online portfolio and find clients even before they graduate. It also shows them that artists can earn money through freelance work, not just in galleries. Still, the competition will be tough, since millions of people are posting their work, so only those who keep improving their skills will succeed."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 277,
+  "title": "Courtesy on Public Transportation",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about manners and courtesy on public transportation, such as buses and the MRT. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 50 — 連環圖論說文｜看圖敘事（三圖）＋表明立場（保留或取消）｜捷運博愛座之爭",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, can you describe a time when you gave up your seat, or someone gave up a seat for you, on public transportation?",
+    "structure": [
+     "When and where",
+     "What happened",
+     "The other person's reaction",
+     "How you felt"
+    ],
+    "patterns": [
+     "Last month, on the …, I …",
+     "I noticed that …",
+     "It made me feel …"
+    ],
+    "vocabulary": [
+     "crowded",
+     "give up my seat",
+     "grateful",
+     "awkward"
+    ],
+    "modelAnswers": [
+     "Last month, on a crowded MRT train, I noticed a man with a cast on his leg standing near the door. I gave up my seat and asked him if he wanted to sit down. At first he looked a little awkward, but then he smiled and thanked me several times. It made me feel good, and it only cost me fifteen minutes of standing, which was nothing for me."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people think young passengers should never sit in priority seats, even when the train is empty. What do you think?",
+    "structure": [
+     "Your view",
+     "Reason 1",
+     "Reason 2",
+     "Condition"
+    ],
+    "patterns": [
+     "I don't think that's necessary, because …",
+     "Also, …",
+     "As long as …, …"
+    ],
+    "vocabulary": [
+     "empty",
+     "waste",
+     "invisible",
+     "stand up"
+    ],
+    "modelAnswers": [
+     "I don't think that's necessary, because leaving seats empty when nobody needs them is a waste of space. Also, some young passengers have invisible needs, like a sprained ankle or feeling sick, so they may really need to sit. As long as people stay alert and stand up quickly when someone who needs the seat gets on, I think it's perfectly fine to use priority seats."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Arguments about priority seats sometimes go viral online. How could transportation companies reduce these conflicts?",
+    "structure": [
+     "The problem",
+     "Solution 1",
+     "Solution 2",
+     "Expected result"
+    ],
+    "patterns": [
+     "The main problem is that …",
+     "One solution would be to …",
+     "They could also …"
+    ],
+    "vocabulary": [
+     "campaign",
+     "announcement",
+     "badge",
+     "misunderstanding"
+    ],
+    "modelAnswers": [
+     "The main problem is that people judge others by how they look, which leads to misunderstandings. One solution would be to give out free badges for people with hidden needs, like early pregnancy or a recent operation, so that others know they need a seat. They could also run campaigns and play announcements that encourage passengers to ask politely. That way, there would be fewer angry arguments."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, as Taiwan's population gets older, do you think public transportation will need to change? How?",
+    "structure": [
+     "Your prediction",
+     "Change 1",
+     "Change 2",
+     "Final thought"
+    ],
+    "patterns": [
+     "I definitely think …",
+     "For one thing, …",
+     "In the long run, …"
+    ],
+    "vocabulary": [
+     "aging society",
+     "accessible",
+     "elevator",
+     "design"
+    ],
+    "modelAnswers": [
+     "I definitely think it will need to change, because Taiwan is becoming an aging society. For one thing, there will need to be more seats and handrails for elderly passengers, maybe a whole car designed for people with limited mobility. Stations will also need more elevators and clearer signs. In the long run, making transportation accessible will help everyone, including parents with strollers and travelers with luggage."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 278,
+  "title": "Careers in Content Creation",
+  "category": "Interview Practice · Work & Money",
+  "intro": "You have agreed to take part in a research study about young people's attitudes toward careers as online content creators, such as YouTubers and streamers. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 51 — 學測模擬｜選擇做某事（受歡迎的原因＋我的選擇與做法＋影響）｜成為 YouTuber",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, is there a content creator who has influenced you in some way? Tell me about them.",
+    "structure": [
+     "Who",
+     "What they make",
+     "How they influenced you",
+     "Result"
+    ],
+    "patterns": [
+     "One creator who has influenced me is …",
+     "She mainly makes …",
+     "Because of her, I …"
+    ],
+    "vocabulary": [
+     "channel",
+     "tips",
+     "motivated",
+     "habit"
+    ],
+    "modelAnswers": [
+     "One creator who has influenced me is a study YouTuber from Korea. She mainly makes videos showing how she plans her week and studies for exams. Because of her, I started using a weekly planner and the Pomodoro method, where you study for twenty-five minutes and then take a short break. It really helped my concentration, and my grades improved last semester. Now it has become a daily habit."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some parents think that being a YouTuber is not a real job. Do you agree with them?",
+    "structure": [
+     "Your view",
+     "Reason 1",
+     "Reason 2",
+     "Balance"
+    ],
+    "patterns": [
+     "I partly disagree, because …",
+     "Not only that, but …",
+     "That said, …"
+    ],
+    "vocabulary": [
+     "skills",
+     "editing",
+     "business",
+     "risky"
+    ],
+    "modelAnswers": [
+     "I partly disagree, because successful YouTubers need many real skills, like writing scripts, filming, editing, and marketing. Not only that, but they also run a small business, dealing with sponsors, contracts, and taxes. That said, I understand why parents worry. It's a very risky career, and most channels never earn enough money, so I think it's wise to have another skill or job as a backup."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many full-time creators say they feel burned out. What could they do to protect their mental health?",
+    "structure": [
+     "The problem",
+     "Solution 1",
+     "Solution 2",
+     "Final advice"
+    ],
+    "patterns": [
+     "The main cause is …",
+     "One thing they could do is …",
+     "It would also help to …"
+    ],
+    "vocabulary": [
+     "schedule",
+     "break",
+     "team",
+     "boundaries"
+    ],
+    "modelAnswers": [
+     "The main cause is the pressure to upload constantly so the algorithm doesn't forget you. One thing they could do is set a realistic schedule, like one video a week, and tell their viewers about it. It would also help to build a small team, so editing and replying to comments aren't all on one person. Finally, they should set clear boundaries and keep some parts of their life offline."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think AI tools will make it easier or harder to become a successful creator in the future?",
+    "structure": [
+     "Your prediction",
+     "Easier because",
+     "Harder because",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I think it will be both …",
+     "On the one hand, …",
+     "On the other hand, …"
+    ],
+    "vocabulary": [
+     "AI-generated",
+     "compete",
+     "authentic",
+     "personality"
+    ],
+    "modelAnswers": [
+     "I think it will be both easier and harder. On the one hand, AI tools can write subtitles, edit clips, and even suggest ideas, so beginners will be able to make good videos much faster. On the other hand, there will be a huge amount of AI-generated content, so it will be harder to stand out. In the end, I think creators with an authentic personality will be the ones who succeed."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 279,
+  "title": "Coping with Stress and Failure",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about how high school students cope with stress, failure, and difficult moments in their lives. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 52 — 經驗心情類｜經驗敘述＋如何面對與對未來的影響（兩段式）｜無助的時刻 When I Felt Helpless",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. First, can you tell me about a time when you did worse than you expected on a test or a competition? How did you react?",
+    "structure": [
+     "What happened",
+     "Your first reaction",
+     "What you did next",
+     "Result"
+    ],
+    "patterns": [
+     "Last semester, I …",
+     "At first, I felt …",
+     "After that, I decided to …"
+    ],
+    "vocabulary": [
+     "disappointed",
+     "review",
+     "mistakes",
+     "improve"
+    ],
+    "modelAnswers": [
+     "Last semester, I got only fifty-five on a chemistry test, even though I had studied for a whole week. At first, I felt really disappointed and didn't want to look at the paper. After that, I decided to review every mistake with a classmate who is good at chemistry. I realized I had memorized formulas without understanding them. On the next test, I scored seventy-eight, which made me feel much better."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say failure is the best teacher. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason 1",
+     "Reason 2",
+     "Condition"
+    ],
+    "patterns": [
+     "I mostly agree, because …",
+     "Besides, …",
+     "But only if …"
+    ],
+    "vocabulary": [
+     "weak points",
+     "resilience",
+     "reflect",
+     "give up"
+    ],
+    "modelAnswers": [
+     "I mostly agree, because failure shows you exactly where your weak points are, while success can make you careless. Besides, getting through failure builds resilience, so the next problem feels less scary. But only if you take time to reflect on what went wrong. If you just feel bad and give up, failure doesn't teach you anything. So I'd say failure is a great teacher for people who are willing to learn."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Imagine a friend feels completely overwhelmed by schoolwork and family pressure. What advice would you give?",
+    "structure": [
+     "Understand the problem",
+     "Advice 1",
+     "Advice 2",
+     "When to get more help"
+    ],
+    "patterns": [
+     "First, I'd listen to …",
+     "Then I'd suggest …",
+     "If things don't get better, …"
+    ],
+    "vocabulary": [
+     "listen",
+     "break down",
+     "priorities",
+     "counselor"
+    ],
+    "modelAnswers": [
+     "First, I'd listen to my friend without judging, because sometimes people just need to be heard. Then I'd suggest breaking the work down into small tasks and choosing a few priorities for each day, so it feels less overwhelming. I'd also encourage them to talk honestly with their parents. If things don't get better after a week or two, I'd go with them to see the school counselor."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think students in the future will feel more stress or less stress than students today? Why?",
+    "structure": [
+     "Your prediction",
+     "Reason 1",
+     "Reason 2",
+     "Hope"
+    ],
+    "patterns": [
+     "I'm afraid students will feel …",
+     "One reason is …",
+     "On a positive note, …"
+    ],
+    "vocabulary": [
+     "competition",
+     "AI",
+     "awareness",
+     "mental health"
+    ],
+    "modelAnswers": [
+     "I'm afraid students will feel more stress. One reason is that competition for good universities and jobs is getting tougher, partly because AI can do many tasks people used to do. Another reason is that social media keeps comparing us with others. On a positive note, awareness of mental health is growing quickly, so future students may find it easier to ask for help and less embarrassing to talk about stress."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 280,
+  "title": "Dealing with Emergencies",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about how young people react to emergencies and unexpected situations. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 53 — 龍騰單字改寫｜經驗敘述（突發狀況＋當下反應＋反思）｜面對突發狀況的經驗",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, can you tell me about a time when something unexpected happened and you had to react quickly?",
+    "structure": [
+     "What happened",
+     "Your first reaction",
+     "What you did",
+     "Result"
+    ],
+    "patterns": [
+     "Last year, I was … when …",
+     "At first, I …",
+     "Luckily, …"
+    ],
+    "vocabulary": [
+     "suddenly",
+     "panic",
+     "react",
+     "relieved"
+    ],
+    "modelAnswers": [
+     "Last year, I was taking the MRT home when an old man next to me suddenly fainted. At first, I panicked and didn't know what to do. Then I pressed the emergency button and told the driver, while another passenger helped the man sit up. Luckily, the station staff arrived quickly and took care of him. I felt really relieved, and I learned that one small action can help a lot."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say that teenagers are too young to help in emergencies and should just call adults. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Limit"
+    ],
+    "patterns": [
+     "I partly agree, because …",
+     "For example, …",
+     "However, as long as …, …"
+    ],
+    "vocabulary": [
+     "call for help",
+     "basic",
+     "trained",
+     "dangerous"
+    ],
+    "modelAnswers": [
+     "I partly agree, because teenagers shouldn't do anything dangerous, like running into a fire. For example, the first thing anyone should do is call for help. However, as long as teenagers are trained, they can do a lot of basic things, such as performing CPR or guiding people to an exit. In many cases, they are the first ones on the scene, so their help really matters."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Suggestion",
+    "timing": "45 sec",
+    "prompt": "What could schools do to prepare students better for emergencies?",
+    "structure": [
+     "Main suggestion",
+     "How it works",
+     "Second idea",
+     "Benefit"
+    ],
+    "patterns": [
+     "I think schools should …",
+     "This way, …",
+     "Another idea is to …"
+    ],
+    "vocabulary": [
+     "first-aid course",
+     "drill",
+     "realistic",
+     "confident"
+    ],
+    "modelAnswers": [
+     "I think schools should make a short first-aid course part of PE class. This way, every student would learn CPR and how to use an AED, not just the ones who sign up. Another idea is to make fire and earthquake drills more realistic, for example by blocking one exit, so students have to think. These changes would make students feel much more confident in a real emergency."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Comparison",
+    "timing": "45 sec",
+    "prompt": "In your opinion, is it more important for a leader to be well-prepared or to be good at reacting quickly? Why?",
+    "structure": [
+     "Your choice",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "In my opinion, … is more important, because …",
+     "When I organized …, …",
+     "That's why …"
+    ],
+    "vocabulary": [
+     "prepared",
+     "prevent",
+     "react",
+     "Plan B"
+    ],
+    "modelAnswers": [
+     "In my opinion, being well-prepared is more important, because good preparation can prevent many problems before they happen. When I organized a class trip, I checked the weather and booked an indoor place as a Plan B, so when it rained, nobody panicked. Of course, quick reactions help, but you only need them when something has gone wrong. That's why I always prepare first."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 281,
+  "title": "Hobbies and Passions",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about how teenagers discover and develop their hobbies and passions. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 54 — 仿 Dear Basketball｜經驗敘述＋理由（我熱愛的事物：為何熱愛＋如何培養）｜我的熱情 My Passion",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for talking with us today. To begin, what is one activity you really love, and how did you first get into it?",
+    "structure": [
+     "The activity",
+     "How you started",
+     "First feeling",
+     "Now"
+    ],
+    "patterns": [
+     "One activity I really love is …",
+     "I first got into it when …",
+     "Ever since then, …"
+    ],
+    "vocabulary": [
+     "get into",
+     "hooked",
+     "recess",
+     "practice"
+    ],
+    "modelAnswers": [
+     "One activity I really love is playing basketball. I first got into it when I was in third grade. During recess, a classmate taught me how to shoot, and when I finally made a basket, I was completely hooked. Ever since then, I have played almost every day, and now I'm on my school team. It's the part of my day I look forward to most."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say high school students are too busy with exams to have serious hobbies. What's your opinion?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Personal example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I disagree, because …",
+     "For me, …",
+     "So in the end, …"
+    ],
+    "vocabulary": [
+     "balance",
+     "recharge",
+     "focus",
+     "efficient"
+    ],
+    "modelAnswers": [
+     "I disagree, because a hobby actually helps students study better. For me, playing basketball for an hour is a way to recharge after school. When I come home, I can focus much more on my homework, so I'm actually more efficient. Of course, students need balance and shouldn't spend all day on a hobby. So in the end, it's about time management, not about giving hobbies up."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Think about a time when you wanted to quit your hobby. What happened, and what made you continue?",
+    "structure": [
+     "The difficulty",
+     "Your feelings",
+     "What helped",
+     "Result"
+    ],
+    "patterns": [
+     "There was a time when …",
+     "I felt like …",
+     "What kept me going was …"
+    ],
+    "vocabulary": [
+     "sprain",
+     "frustrated",
+     "encourage",
+     "recover"
+    ],
+    "modelAnswers": [
+     "There was a time when I sprained my ankle badly and couldn't play for two months. I felt really frustrated and thought about quitting, because I was afraid I would fall behind my teammates. What kept me going was my coach. She encouraged me to do rehab exercises and watch our games, so I still felt part of the team. When I recovered, I actually played better than before."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Do you think your passion will still be part of your life ten years from now? Why or why not?",
+    "structure": [
+     "Your prediction",
+     "Reason",
+     "How it might change",
+     "Wish"
+    ],
+    "patterns": [
+     "I believe it will, because …",
+     "It might change, though; for example, …",
+     "I hope that …"
+    ],
+    "vocabulary": [
+     "adult",
+     "coach",
+     "community",
+     "pass on"
+    ],
+    "modelAnswers": [
+     "I believe it will, because basketball has become part of who I am. It might change, though. For example, as an adult I probably won't play in competitions, but I could join a community team on weekends. I also hope that I can coach young children someday and pass on what I've learned. That way, basketball will still be in my life, just in a different role."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 282,
+  "title": "Travel After the Pandemic",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about how people's travel habits have changed since the COVID-19 pandemic. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 55 — 111學測｜雙圖對比（封城空城 vs. 解封人潮）＋原因與影響｜報復性旅遊",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. First, can you describe a trip you or your family took after the pandemic restrictions ended? How did it feel?",
+    "structure": [
+     "Where and when",
+     "Who with",
+     "What you did",
+     "Feeling"
+    ],
+    "patterns": [
+     "After the restrictions ended, we …",
+     "We spent most of the time …",
+     "It felt …, because …"
+    ],
+    "vocabulary": [
+     "restrictions",
+     "finally",
+     "relaxing",
+     "freedom"
+    ],
+    "modelAnswers": [
+     "After the restrictions ended, my family finally went to Japan for a week. We spent most of the time walking around Kyoto, visiting temples and trying street food. It felt amazing, because we had been stuck at home for so long. I remember standing on a busy street and thinking how much I had missed simple things, like freedom and seeing new places."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say 'revenge travel' was good for the economy but bad for the environment. What do you think?",
+    "structure": [
+     "Your view",
+     "Economic side",
+     "Environmental side",
+     "Balance"
+    ],
+    "patterns": [
+     "I think both are true.",
+     "On the one hand, …",
+     "On the other hand, …"
+    ],
+    "vocabulary": [
+     "economy",
+     "jobs",
+     "waste",
+     "crowded"
+    ],
+    "modelAnswers": [
+     "I think both are true. On the one hand, hotels and restaurants had suffered for years, so the travel boom saved many jobs and helped the economy recover. On the other hand, so many people went to the same places that beaches and islands became crowded and full of waste. So I believe travel itself is good, but we need better planning to protect the environment."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Suggestion",
+    "timing": "45 sec",
+    "prompt": "What could tourists do to travel in a more responsible way?",
+    "structure": [
+     "Main idea",
+     "Example",
+     "Second idea",
+     "Result"
+    ],
+    "patterns": [
+     "The easiest thing tourists can do is …",
+     "For example, …",
+     "They could also …"
+    ],
+    "vocabulary": [
+     "off-peak",
+     "reusable",
+     "local",
+     "respect"
+    ],
+    "modelAnswers": [
+     "The easiest thing tourists can do is avoid the busiest times and travel off-peak. For example, visiting Kenting in October instead of July means fewer crowds and cheaper hotels. They could also bring reusable bottles and bags, and support local shops instead of big chains. If everyone made these small changes, popular places would stay clean and enjoyable for longer."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Comparison",
+    "timing": "45 sec",
+    "prompt": "Would you rather visit a famous tourist attraction or a quiet, little-known place? Why?",
+    "structure": [
+     "Your choice",
+     "Reason 1",
+     "Reason 2",
+     "Example"
+    ],
+    "patterns": [
+     "I'd rather …, because …",
+     "Another reason is that …",
+     "For instance, …"
+    ],
+    "vocabulary": [
+     "peaceful",
+     "authentic",
+     "lines",
+     "hidden gem"
+    ],
+    "modelAnswers": [
+     "I'd rather visit a quiet, little-known place, because I travel to relax, not to wait in long lines. Another reason is that small places often feel more authentic, and you can actually talk to local people. For instance, last year we skipped a famous night market and found a tiny fishing village nearby. It was peaceful, the food was great, and it felt like a hidden gem."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 283,
+  "title": "Movies and Streaming",
+  "category": "Interview Practice · Home & Daily Life",
+  "intro": "You have agreed to take part in a research study about how young people watch movies and series today. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 56 — 學生作品批改｜二選一偏好＋理由（電影院 vs. 串流平台）｜在哪裡看電影",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Habit",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, how do you usually watch movies, in a theater or on a streaming platform? Why?",
+    "structure": [
+     "Your habit",
+     "Reason 1",
+     "Reason 2",
+     "Exception"
+    ],
+    "patterns": [
+     "I usually …",
+     "The main reason is that …",
+     "But when …, I …"
+    ],
+    "vocabulary": [
+     "streaming",
+     "convenient",
+     "subscription",
+     "big screen"
+    ],
+    "modelAnswers": [
+     "I usually watch movies on a streaming platform at home. The main reason is that it's convenient; I can watch whenever I have free time, even for just thirty minutes. My family shares one subscription, so it's also much cheaper than buying tickets. But when a big superhero movie comes out, I always go to the theater with my friends, because it's more exciting on the big screen."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people think watching movies at home makes people less social. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I don't really agree, because …",
+     "For example, …",
+     "So I'd say …"
+    ],
+    "vocabulary": [
+     "social",
+     "share",
+     "watch party",
+     "discuss"
+    ],
+    "modelAnswers": [
+     "I don't really agree, because watching at home can be social too. For example, my friends and I sometimes have a watch party at someone's house. We order food, pause the movie to joke around, and discuss it afterwards, which we can't do in a quiet theater. So I'd say it depends on how people use streaming, not on where they watch the movie."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many students say they spend too much time binge-watching series. What advice would you give them?",
+    "structure": [
+     "The problem",
+     "Tip 1",
+     "Tip 2",
+     "Benefit"
+    ],
+    "patterns": [
+     "The problem is that …",
+     "First, I'd suggest …",
+     "Another tip is to …"
+    ],
+    "vocabulary": [
+     "binge-watch",
+     "autoplay",
+     "limit",
+     "reward"
+    ],
+    "modelAnswers": [
+     "The problem is that streaming platforms are designed to keep you watching. First, I'd suggest turning off autoplay, so the next episode doesn't start automatically. Another tip is to set a limit, like one episode per night, and use it as a reward after finishing homework. This way, students can still enjoy their favorite shows without losing sleep or falling behind at school."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "How do you think people will watch movies twenty years from now?",
+    "structure": [
+     "Prediction",
+     "Technology",
+     "What stays the same",
+     "Your feeling"
+    ],
+    "patterns": [
+     "I think in twenty years, …",
+     "For example, we might …",
+     "However, I believe …"
+    ],
+    "vocabulary": [
+     "virtual reality",
+     "headset",
+     "interactive",
+     "survive"
+    ],
+    "modelAnswers": [
+     "I think in twenty years, most people will watch movies through virtual reality headsets. For example, we might be able to stand inside a scene or even choose how the story ends, like in a game. However, I believe theaters will survive as special places for big events, just as concerts still exist even though we can stream music. I'm actually excited to see that future."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 284,
+  "title": "Parks and Public Spaces",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about how young people use parks and public green spaces. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 57 — 學測模擬｜雙圖比較＋理想公園（描述與理由）｜兩種公園",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Habit",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To begin, how often do you go to a park, and what do you usually do there?",
+    "structure": [
+     "How often",
+     "Activity 1",
+     "Activity 2",
+     "Why"
+    ],
+    "patterns": [
+     "I go to … about …",
+     "Usually, I …",
+     "The reason is that …"
+    ],
+    "vocabulary": [
+     "jog",
+     "green space",
+     "relieve stress",
+     "fresh air"
+    ],
+    "modelAnswers": [
+     "I go to the park near my home about twice a week. Usually, I jog around it in the evening when the weather is cooler, and on weekends I sometimes have a picnic there with my family. The reason is that I spend most of the day sitting in class or in front of a screen, so the park is where I relieve stress and get some fresh air."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say parks should be kept natural, with as few man-made facilities as possible. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I partly agree, because …",
+     "For example, …",
+     "So I think …"
+    ],
+    "vocabulary": [
+     "natural",
+     "facilities",
+     "balance",
+     "playground"
+    ],
+    "modelAnswers": [
+     "I partly agree, because the natural parts of a park, like trees and grass, are what make it relaxing. However, some facilities are necessary. For example, families with small children need a safe playground, and older people need benches and clean restrooms. So I think the best parks keep most of the space natural but put useful facilities in one area."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many parks in hot cities are almost empty in the summer afternoons. What could be done to solve this problem?",
+    "structure": [
+     "The problem",
+     "Solution 1",
+     "Solution 2",
+     "Result"
+    ],
+    "patterns": [
+     "The main problem is that …",
+     "One solution would be to …",
+     "Another idea is …"
+    ],
+    "vocabulary": [
+     "shade",
+     "drinking fountain",
+     "misting fan",
+     "evening events"
+    ],
+    "modelAnswers": [
+     "The main problem is that there isn't enough shade, so people simply can't stay outside. One solution would be to plant more large trees and build covered areas with misting fans and drinking fountains. Another idea is to move activities to the evening, like night markets or outdoor movies, and add good lighting. As a result, people could still enjoy the park even in the hottest months."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, how do you think parks will change in the next twenty years?",
+    "structure": [
+     "Prediction",
+     "Technology",
+     "Environment",
+     "Your feeling"
+    ],
+    "patterns": [
+     "I predict that …",
+     "We might also see …",
+     "Personally, I hope …"
+    ],
+    "vocabulary": [
+     "smart",
+     "solar-powered",
+     "sustainable",
+     "community"
+    ],
+    "modelAnswers": [
+     "I predict that parks will become smarter and greener. We might see solar-powered lights, benches that charge phones, and apps that show which areas are crowded. Because of climate change, cities will probably plant more trees to cool the streets. Personally, I hope parks also become places for community activities, like shared gardens, so that neighbors actually get to know each other."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 285,
+  "title": "School Electives",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about which courses high school students would like their schools to offer. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 58 — 110年北模｜文字提示＋提案與理由｜建議學校開設的選修課程",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. First, tell me about an elective course you have taken. What was it, and did you enjoy it?",
+    "structure": [
+     "The course",
+     "What you did",
+     "Feeling",
+     "What you learned"
+    ],
+    "patterns": [
+     "Last semester, I took …",
+     "In the class, we …",
+     "What I enjoyed most was …"
+    ],
+    "vocabulary": [
+     "elective",
+     "project",
+     "hands-on",
+     "teamwork"
+    ],
+    "modelAnswers": [
+     "Last semester, I took an elective on film making. In the class, we wrote short scripts, filmed scenes around the school, and edited them on our phones. What I enjoyed most was the hands-on work, because in most subjects we just listen and take notes. I also learned a lot about teamwork, since every member had a different job and we had to finish the film together on time."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people think high schools should offer fewer electives and spend more time on exam subjects. What is your opinion?",
+    "structure": [
+     "Your view",
+     "Reason 1",
+     "Reason 2",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I disagree, because …",
+     "Besides, …",
+     "So in my view, …"
+    ],
+    "vocabulary": [
+     "exam-oriented",
+     "interests",
+     "motivation",
+     "well-rounded"
+    ],
+    "modelAnswers": [
+     "I disagree, because electives help students discover their real interests, which is important when we choose a major in college. Besides, electives are often more practical and creative, so they keep students motivated during stressful exam years. So in my view, a good school should balance exam subjects with electives and help students become well-rounded people, not just good test takers."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Suggestion",
+    "timing": "45 sec",
+    "prompt": "If your school asked you to design one new elective, what would it be and how would it work?",
+    "structure": [
+     "Course name",
+     "Activity 1",
+     "Activity 2",
+     "Goal"
+    ],
+    "patterns": [
+     "I would design a course called …",
+     "First, students would …",
+     "The goal would be to …"
+    ],
+    "vocabulary": [
+     "media literacy",
+     "fact-check",
+     "fake news",
+     "AI tools"
+    ],
+    "modelAnswers": [
+     "I would design a course called Fact or Fake. First, students would compare how different news channels report the same event and discuss the differences. Then they would check AI-generated answers against reliable sources to see where AI makes mistakes. The goal would be to help students think critically, so they don't believe or share everything they see online."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, how do you think high school courses will change in the next ten years?",
+    "structure": [
+     "Your prediction",
+     "Reason 1",
+     "Reason 2",
+     "Final thought"
+    ],
+    "patterns": [
+     "I expect that …",
+     "One reason is that …",
+     "Still, I believe …"
+    ],
+    "vocabulary": [
+     "personalized",
+     "online",
+     "AI tutor",
+     "real-world"
+    ],
+    "modelAnswers": [
+     "I expect that courses will become more personalized. One reason is that AI tutors can adjust lessons to each student's level, so students won't all learn at the same speed. Another reason is that schools will focus more on real-world skills like coding, financial literacy, and media literacy. Still, I believe teachers will remain important, because students need human guidance and encouragement."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 286,
+  "title": "School Rules and Policies",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about how high schools make rules and policies. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 59 — 學測模擬｜假設語氣提案（政策＋做法＋理由）｜如果我是校長會實施的新政策",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, tell me about a school rule or policy that you think works well. What is it, and why does it work?",
+    "structure": [
+     "The rule",
+     "How it works",
+     "Why it works",
+     "Result"
+    ],
+    "patterns": [
+     "At my school, there is a rule that …",
+     "This works because …",
+     "As a result, …"
+    ],
+    "vocabulary": [
+     "policy",
+     "recycling",
+     "responsible",
+     "habit"
+    ],
+    "modelAnswers": [
+     "At my school, there is a rule that every class takes turns sorting the recycling for a week. This works because students see how much trash we actually produce, and nobody wants their class to be the messiest. As a result, most of us now bring our own cups and containers, and the amount of garbage on campus has dropped a lot. It has really changed our habits."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe students should help make school rules, while others think only teachers and principals should decide. What do you think?",
+    "structure": [
+     "Your view",
+     "Reason 1",
+     "Reason 2",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I believe students should …",
+     "First, …",
+     "That's why …"
+    ],
+    "vocabulary": [
+     "student council",
+     "have a say",
+     "respect",
+     "final decision"
+    ],
+    "modelAnswers": [
+     "I believe students should have a say, although teachers should make the final decision. First, students follow the rules every day, so they can point out which ones are unrealistic. Second, when students help create rules, they respect them more, because the rules feel like their own. That's why I think every school should let the student council discuss new policies before they start."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Suggestion",
+    "timing": "45 sec",
+    "prompt": "If you were the principal of your school for one year, what is one new policy you would introduce?",
+    "structure": [
+     "The policy",
+     "Detail 1",
+     "Detail 2",
+     "Goal"
+    ],
+    "patterns": [
+     "If I were the principal, I would …",
+     "For example, …",
+     "The goal would be to …"
+    ],
+    "vocabulary": [
+     "exchange program",
+     "sister school",
+     "online classes",
+     "global"
+    ],
+    "modelAnswers": [
+     "If I were the principal, I would set up a sister-school program with a school in Japan or Korea. For example, students from both schools could take online classes together every month and work on joint projects. Every summer, a few students could also spend two weeks living with host families. The goal would be to broaden our horizons and give us a real reason to practice English."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Comparison",
+    "timing": "45 sec",
+    "prompt": "Finally, which do you think improves a school more: spending money on new buildings, or spending money on new programs and activities?",
+    "structure": [
+     "Your choice",
+     "Reason 1",
+     "Reason 2",
+     "Example"
+    ],
+    "patterns": [
+     "I'd choose …",
+     "The main reason is that …",
+     "For instance, …"
+    ],
+    "vocabulary": [
+     "facilities",
+     "programs",
+     "experience",
+     "long-lasting"
+    ],
+    "modelAnswers": [
+     "I'd choose new programs and activities. The main reason is that students remember experiences much longer than buildings. Also, programs like clubs, exchanges, or workshops can change what students want to do in the future. For instance, my friend joined a robotics program last year and now wants to study engineering. A new building is nice, but it doesn't inspire people in the same way."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 287,
+  "title": "Online Safety and Scams",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how young people stay safe from online scams. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 60 — 時事改寫｜四格連環圖寫故事＋教訓｜柬埔寨高薪求職詐騙",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To begin, have you or someone you know ever received a suspicious message or offer online? What happened?",
+    "structure": [
+     "The message",
+     "What it asked",
+     "What you did",
+     "Result"
+    ],
+    "patterns": [
+     "Last year, I received …",
+     "It asked me to …",
+     "Instead, I …"
+    ],
+    "vocabulary": [
+     "suspicious",
+     "link",
+     "prize",
+     "report"
+    ],
+    "modelAnswers": [
+     "Last year, I received a text message saying I had won a free phone in a lucky draw. It asked me to click a link and enter my ID number and bank account to pay the shipping fee. That sounded strange, because I had never joined any lucky draw. Instead of clicking, I showed it to my dad, and we reported the number. Later we found out it was a common phishing scam."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people think schools should teach students how to recognize scams. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I strongly agree, because …",
+     "For example, …",
+     "So I think …"
+    ],
+    "vocabulary": [
+     "recognize",
+     "warning signs",
+     "real cases",
+     "life skill"
+    ],
+    "modelAnswers": [
+     "I strongly agree, because scams are becoming smarter, and many teenagers have their first part-time jobs online. For example, a short lesson on warning signs, like being asked to pay a deposit or keep a job secret, could stop students from making expensive mistakes. So I think recognizing scams should be taught as a basic life skill, just like traffic safety."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Fake job ads on social media are a growing problem. What can be done to stop them?",
+    "structure": [
+     "The problem",
+     "Solution 1",
+     "Solution 2",
+     "Benefit"
+    ],
+    "patterns": [
+     "The main problem is that …",
+     "First, platforms should …",
+     "Second, …"
+    ],
+    "vocabulary": [
+     "verify",
+     "platform",
+     "remove",
+     "anti-fraud hotline"
+    ],
+    "modelAnswers": [
+     "The main problem is that anyone can post a job ad without being checked. First, platforms should verify every company that posts job ads and remove fake ones quickly. Second, the government could put a warning and the anti-fraud hotline number next to every overseas job ad. That way, people would think twice before replying, and scammers would find it much harder to reach young job seekers."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think online scams will become more or less common in the future? Why?",
+    "structure": [
+     "Your prediction",
+     "Reason 1",
+     "Reason 2",
+     "Final thought"
+    ],
+    "patterns": [
+     "I'm afraid that …",
+     "One reason is that …",
+     "On the bright side, …"
+    ],
+    "vocabulary": [
+     "AI",
+     "deepfake",
+     "voice cloning",
+     "awareness"
+    ],
+    "modelAnswers": [
+     "I'm afraid that scams will become more common, at least for a while. One reason is that AI makes it easy to create deepfake videos and clone people's voices, so a scammer could sound exactly like your mother. Another reason is that more of our lives are online. On the bright side, people's awareness is also growing, and AI can help banks and platforms detect scams faster."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 288,
+  "title": "Friendship and Online Behavior",
+  "category": "Interview Practice · People & Relationships",
+  "intro": "You have agreed to take part in a research study about how teenagers treat each other online. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 61 — 書信寫作｜勸戒／鼓勵信（事件經過＋情感支持＋具體建議）｜網路霸凌",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To begin, tell me about a time when you saw someone being treated unkindly online. What did you do?",
+    "structure": [
+     "What you saw",
+     "How the person felt",
+     "What you did",
+     "Result"
+    ],
+    "patterns": [
+     "A few months ago, I saw …",
+     "I could tell that …",
+     "So I decided to …"
+    ],
+    "vocabulary": [
+     "group chat",
+     "mean comment",
+     "report",
+     "stand up for"
+    ],
+    "modelAnswers": [
+     "A few months ago, I saw a classmate post a mean comment about another girl's weight in our class group chat. Some people even added laughing emojis. I could tell that the girl was hurt, because she left the chat right away. So I decided to send her a private message to support her, and I also reported the comment to our class leader. The next day, the comment was deleted, and the classmate apologized."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say that if your friend does something wrong, you should tell them directly, even if it hurts their feelings. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I mostly agree, because …",
+     "For instance, …",
+     "So in my view, …"
+    ],
+    "vocabulary": [
+     "honest",
+     "hurt someone's feelings",
+     "in private",
+     "respect"
+    ],
+    "modelAnswers": [
+     "I mostly agree, because a real friend should be honest, not just nice. If no one points out a mistake, the person may keep repeating it. For instance, if my friend posted something rude online, I would tell her, but in private and in a calm way, so she wouldn't feel embarrassed. So in my view, honesty shows respect, as long as we choose the right time and words."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many students who are bullied online don't tell anyone. Why do you think this happens, and what could help?",
+    "structure": [
+     "Reason 1",
+     "Reason 2",
+     "Solution",
+     "Expected result"
+    ],
+    "patterns": [
+     "One reason is that …",
+     "Another reason is …",
+     "One solution would be …"
+    ],
+    "vocabulary": [
+     "ashamed",
+     "make things worse",
+     "anonymous",
+     "trust"
+    ],
+    "modelAnswers": [
+     "One reason is that victims often feel ashamed, as if the bullying were their fault. Another reason is that they're afraid telling an adult will make things worse. One solution would be an anonymous reporting system, such as an online form that only the school counselor can read. If students can ask for help without being seen, I think many more of them would speak up early."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, do you think young people will be kinder or less kind to each other online in the future? Why?",
+    "structure": [
+     "Prediction",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I'm fairly optimistic that …",
+     "This is mainly because …",
+     "Overall, I believe …"
+    ],
+    "vocabulary": [
+     "optimistic",
+     "digital citizenship",
+     "awareness",
+     "filter"
+    ],
+    "modelAnswers": [
+     "I'm fairly optimistic that young people will become kinder online. This is mainly because schools now teach digital citizenship, so students learn early that words online can hurt as much as words in person. In addition, many apps now use filters that warn users before they post an offensive comment. Overall, I believe awareness is growing, although there will always be a few people who misuse the internet."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 289,
+  "title": "Online Shopping Habits",
+  "category": "Interview Practice · Work & Money",
+  "intro": "You have agreed to take part in a research study about how young people shop online and deal with problems. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 62 — 書信寫作｜抱怨信（抱怨問題＋提出要求與建議）｜網購衣服品質與服務",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. First, tell me about the last thing you bought online. Were you happy with it?",
+    "structure": [
+     "What you bought",
+     "Why you chose it",
+     "Result",
+     "Feeling"
+    ],
+    "patterns": [
+     "The last thing I bought online was …",
+     "I chose it because …",
+     "Overall, I was …"
+    ],
+    "vocabulary": [
+     "discount",
+     "deliver",
+     "as described",
+     "satisfied"
+    ],
+    "modelAnswers": [
+     "The last thing I bought online was a backpack for school. I chose it because it was on a thirty percent discount and had lots of good reviews. It was delivered to a convenience store near my home in only two days, and it looked exactly as described. Overall, I was very satisfied, although the color was a little darker than in the photo."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Choice",
+    "timing": "45 sec",
+    "prompt": "If a product you ordered arrives damaged, would you rather ask for a refund or an exchange? Why?",
+    "structure": [
+     "Your choice",
+     "Reason 1",
+     "Reason 2",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I'd rather ask for …",
+     "First of all, …",
+     "That's why …"
+    ],
+    "vocabulary": [
+     "refund",
+     "exchange",
+     "reliable",
+     "hassle"
+    ],
+    "modelAnswers": [
+     "I'd rather ask for a refund in most cases. First of all, if a product arrives damaged, it shows that the shop may not be reliable, so I don't want to risk another bad delivery. Besides, with the money back, I can compare prices and buy from a better seller. That's why I usually choose a refund, unless the item is really special and hard to find elsewhere."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say online shopping makes young people spend too much money. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I partly agree, because …",
+     "For instance, …",
+     "So I think the key is …"
+    ],
+    "vocabulary": [
+     "impulse buying",
+     "one-click",
+     "budget",
+     "flash sale"
+    ],
+    "modelAnswers": [
+     "I partly agree, because online shops are designed to make spending easy. With one-click payment and flash sales, it's tempting to buy things we don't need. For instance, my friend once bought three phone cases in one night just because they were on sale. So I think the key is not to stop shopping online, but to set a monthly budget and wait a day before buying."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, how do you think shopping will change in the next ten years?",
+    "structure": [
+     "Prediction",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "In the next ten years, I expect …",
+     "One reason is that …",
+     "On the whole, …"
+    ],
+    "vocabulary": [
+     "virtual fitting",
+     "AI assistant",
+     "physical store",
+     "experience"
+    ],
+    "modelAnswers": [
+     "In the next ten years, I expect shopping to become even more personalized. One reason is that AI assistants will recommend products based on our habits and even our body size, and virtual fitting rooms will let us try on clothes at home. As a result, fewer items will be returned. On the whole, physical stores won't disappear, but they'll focus more on experiences than on selling products."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 290,
+  "title": "Teamwork at School",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about how students work in groups at school. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 63 — 書信寫作｜道歉信（事件經過＋道歉與彌補方式）｜小組報告拖累組員",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To begin, tell me about a group project you did at school. How did it go?",
+    "structure": [
+     "The project",
+     "Your role",
+     "What went well or badly",
+     "Result"
+    ],
+    "patterns": [
+     "Last semester, my group …",
+     "I was in charge of …",
+     "In the end, …"
+    ],
+    "vocabulary": [
+     "in charge of",
+     "divide the work",
+     "deadline",
+     "presentation"
+    ],
+    "modelAnswers": [
+     "Last semester, my group made a short video about food waste for our English class. I was in charge of editing, and the others wrote the script and did the interviews. At first we had problems because one member kept missing meetings, but we set clear deadlines in our group chat, and he caught up. In the end, our video got the highest score in the class."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Choice",
+    "timing": "45 sec",
+    "prompt": "Do you prefer working on school projects alone or in a group? Why?",
+    "structure": [
+     "Your choice",
+     "Reason 1",
+     "Reason 2",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I generally prefer …",
+     "The main reason is that …",
+     "On the other hand, …"
+    ],
+    "vocabulary": [
+     "ideas",
+     "share the workload",
+     "depend on",
+     "control"
+    ],
+    "modelAnswers": [
+     "I generally prefer working in a group. The main reason is that everyone brings different ideas, so the final project is usually more creative than anything I could do alone. We can also share the workload, which saves time. On the other hand, I don't like depending on people who are irresponsible. But overall, I think the benefits of teamwork are greater than the risks."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "In many groups, one member does very little work. What's the best way to deal with this problem?",
+    "structure": [
+     "The problem",
+     "Solution 1",
+     "Solution 2",
+     "Expected result"
+    ],
+    "patterns": [
+     "The first thing I'd do is …",
+     "If that doesn't work, …",
+     "This way, …"
+    ],
+    "vocabulary": [
+     "free rider",
+     "talk privately",
+     "peer evaluation",
+     "fair"
+    ],
+    "modelAnswers": [
+     "The first thing I'd do is talk to that member privately, because sometimes they have a personal problem we don't know about. We could also give them a smaller but clear task with a deadline. If that doesn't work, I'd ask the teacher to use peer evaluations, so each member's effort is reflected in the grade. This way, the situation becomes fair without creating a big argument."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Finally, some people believe group projects prepare students for the workplace. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I definitely agree, because …",
+     "For instance, …",
+     "That's why I believe …"
+    ],
+    "vocabulary": [
+     "communicate",
+     "compromise",
+     "colleague",
+     "workplace"
+    ],
+    "modelAnswers": [
+     "I definitely agree, because almost every job requires people to work with colleagues they didn't choose. In group projects, we learn to communicate, compromise and meet deadlines together. For instance, my cousin works at a tech company, and she says her daily work is basically one big group project. That's why I believe schools should keep group work, as long as the grading is fair."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 291,
+  "title": "Travel and Tourism",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about how young people travel and how tourism affects local communities. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can. You will have 45 seconds to respond to each question.",
+  "source": "學測英文作文講義 Unit 64 — 書信寫作｜分享旅遊經驗＋推薦信（經歷描述＋推薦理由）｜峇里島之旅",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, tell me about a memorable trip you have taken. What made it special?",
+    "structure": [
+     "Where and when",
+     "Who with",
+     "Highlight",
+     "Why special"
+    ],
+    "patterns": [
+     "One of my most memorable trips was …",
+     "The highlight was …",
+     "What made it special was …"
+    ],
+    "vocabulary": [
+     "memorable",
+     "highlight",
+     "scenery",
+     "local"
+    ],
+    "modelAnswers": [
+     "One of my most memorable trips was a three-day trip to Taitung with my family last winter. The highlight was watching the sunrise at Sanxiantai, where the bridge looks like a dragon on the sea. We also rode bikes along the coast and ate fresh seafood at a local market. What made it special was that my grandparents came with us, and it was their first trip in years."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Choice",
+    "timing": "45 sec",
+    "prompt": "When you travel, do you prefer to follow a tour group or plan the trip yourself? Why?",
+    "structure": [
+     "Your choice",
+     "Reason 1",
+     "Reason 2",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I'd much rather …",
+     "For one thing, …",
+     "For another, …"
+    ],
+    "vocabulary": [
+     "tour group",
+     "flexible",
+     "schedule",
+     "explore"
+    ],
+    "modelAnswers": [
+     "I'd much rather plan the trip myself. For one thing, it's more flexible. If I really like a place, I can stay longer instead of rushing to the next stop on a tour schedule. For another, planning is part of the fun: I enjoy reading blogs and finding small restaurants that tour groups never visit. Of course, for very long trips abroad, a tour group might be safer for beginners."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say tourists should pay an extra tax to protect popular destinations. Do you agree?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I agree, as long as …",
+     "For example, …",
+     "So overall, …"
+    ],
+    "vocabulary": [
+     "tourist tax",
+     "protect",
+     "transparent",
+     "environment"
+    ],
+    "modelAnswers": [
+     "I agree, as long as the money is really used to protect the place. Popular destinations suffer from litter, traffic and damage to nature, and local residents shouldn't pay for all of it. For example, a small fee could fund beach cleanups or protect coral reefs. So overall, I think a tourist tax is fair, but the government should be transparent about how the money is spent."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, how do you think the way people travel will change in the future?",
+    "structure": [
+     "Prediction",
+     "Reason",
+     "Example",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I believe that in the future, …",
+     "This is because …",
+     "In the end, …"
+    ],
+    "vocabulary": [
+     "eco-friendly",
+     "virtual reality",
+     "slow travel",
+     "carbon footprint"
+    ],
+    "modelAnswers": [
+     "I believe that in the future, more people will choose slow and eco-friendly travel. This is because young people are more aware of their carbon footprint, so they may take trains instead of planes and stay longer in one place. Virtual reality might also let us preview destinations before we go. In the end, though, I don't think anything can replace the feeling of actually being there."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 292,
+  "title": "Tests and International Rankings",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about how students feel about exams and international education rankings. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can in about 45 seconds.",
+  "source": "學測英文作文講義 Unit 65 — IELTS Writing Task 1｜雙圖表描述（排名長條圖＋趨勢折線圖）＋Task 2 延伸同意／反對｜PISA 頂尖國家與 OECD 成績下滑",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To begin, how do you usually prepare for a big exam?",
+    "structure": [
+     "Your main method",
+     "Detail or tool",
+     "A specific example",
+     "Result"
+    ],
+    "patterns": [
+     "The first thing I do is …",
+     "I also find it useful to …",
+     "For example, before my last exam, …"
+    ],
+    "vocabulary": [
+     "revision schedule",
+     "past papers",
+     "mock exam",
+     "weak points"
+    ],
+    "modelAnswers": [
+     "The first thing I do is make a revision schedule, so I know exactly what to study each day. I also find it useful to do past papers under timed conditions. For example, before my last maths exam, I did five past papers and noticed that I always lost points on geometry. So I focused on that, and my score went up by fifteen points."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say that international rankings, like PISA, put too much pressure on schools. What do you think?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Balanced conclusion"
+    ],
+    "patterns": [
+     "I partly agree, because …",
+     "This can lead to …",
+     "Still, I think rankings are useful when …"
+    ],
+    "vocabulary": [
+     "pressure",
+     "teach to the test",
+     "comparison",
+     "improvement"
+    ],
+    "modelAnswers": [
+     "I partly agree, because when a country's ranking falls, the government often reacts by adding more tests. This can lead to teachers teaching to the test instead of making lessons interesting. Still, I think rankings are useful when they're used to find real problems, like weak reading skills, rather than just to compete with other countries."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Average test scores in many countries have fallen in recent years. What do you think schools could do to help students learn better?",
+    "structure": [
+     "The problem",
+     "Solution 1",
+     "Solution 2",
+     "Expected result"
+    ],
+    "patterns": [
+     "One reason might be that …",
+     "Schools could …",
+     "Another idea is to …"
+    ],
+    "vocabulary": [
+     "screen time",
+     "reading habits",
+     "small classes",
+     "feedback"
+    ],
+    "modelAnswers": [
+     "One reason might be that students spend so much time on short videos that they find it hard to concentrate on long texts. Schools could set aside twenty minutes every day for silent reading of real books. Another idea is to give students faster, more personal feedback, perhaps with the help of AI tools. Together, these changes could rebuild focus and confidence."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Prediction",
+    "timing": "45 sec",
+    "prompt": "Finally, how do you think exams will change in the next twenty years?",
+    "structure": [
+     "Prediction",
+     "Reason",
+     "Example",
+     "Your feelings"
+    ],
+    "patterns": [
+     "I expect that …",
+     "This is mainly because …",
+     "Personally, I'd welcome …"
+    ],
+    "vocabulary": [
+     "computer-based",
+     "adaptive test",
+     "project-based",
+     "real-world skills"
+    ],
+    "modelAnswers": [
+     "I expect that most exams will be computer-based and adaptive, which means the questions become harder or easier depending on your answers. This is mainly because technology makes testing faster and more accurate. There may also be more project-based assessment of real-world skills. Personally, I'd welcome that, because one stressful day wouldn't decide everything."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 293,
+  "title": "Work Hours and Work-Life Balance",
+  "category": "Interview Practice · Work & Money",
+  "intro": "You have agreed to take part in a research study about working hours and work-life balance. You will have a short online interview with a researcher. The researcher will ask you four questions. Answer each question as fully as you can in about 45 seconds.",
+  "source": "學測英文作文講義 Unit 66 — IELTS Writing Task 2｜同意／反對（Agree or Disagree）＋學生作文批改｜縮短工作週、延長週末",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Habit",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To begin, how do you usually spend your weekends?",
+    "structure": [
+     "General routine",
+     "Activity 1",
+     "Activity 2",
+     "Why it matters to you"
+    ],
+    "patterns": [
+     "On weekends, I usually …",
+     "I also like to …",
+     "This helps me …"
+    ],
+    "vocabulary": [
+     "recharge",
+     "routine",
+     "catch up on",
+     "hang out"
+    ],
+    "modelAnswers": [
+     "On weekends, I usually catch up on sleep on Saturday morning, and then I play basketball with my friends in the afternoon. On Sunday, I spend a few hours reviewing schoolwork and preparing for the week. I also like to have dinner with my grandparents. This routine helps me recharge, so I start Monday feeling calm instead of stressed."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some companies are testing a four-day working week. Do you think this is a good idea?",
+    "structure": [
+     "Your view",
+     "Reason",
+     "Example",
+     "Condition or limit"
+    ],
+    "patterns": [
+     "I think it's a good idea, mainly because …",
+     "For example, …",
+     "That said, it may not work for …"
+    ],
+    "vocabulary": [
+     "productivity",
+     "trial",
+     "burnout",
+     "service industry"
+    ],
+    "modelAnswers": [
+     "I think it's a good idea, mainly because rested employees tend to work more efficiently. For example, my aunt's design company tried a four-day week last year, and they finished projects on time while staff took fewer sick days. That said, it may not work for the service industry, since hospitals and shops need people every day."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many workers say they cannot stop checking work messages after office hours. What could be done about this?",
+    "structure": [
+     "The problem",
+     "Solution for companies",
+     "Solution for individuals",
+     "Expected result"
+    ],
+    "patterns": [
+     "The main problem is that …",
+     "Companies could …",
+     "On a personal level, people can …"
+    ],
+    "vocabulary": [
+     "switch off",
+     "notification",
+     "right to disconnect",
+     "boundaries"
+    ],
+    "modelAnswers": [
+     "The main problem is that phones make it impossible to switch off completely. Companies could introduce a rule that no messages are sent after seven p.m., like the right-to-disconnect laws in some countries. On a personal level, people can turn off work notifications in the evening and set clear boundaries. As a result, they would rest better and work better."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Comparison",
+    "timing": "45 sec",
+    "prompt": "Finally, would you rather have a job with a high salary and long hours, or a lower salary and more free time? Why?",
+    "structure": [
+     "Your choice",
+     "Reason 1",
+     "Reason 2",
+     "Conclusion"
+    ],
+    "patterns": [
+     "I'd rather …",
+     "First of all, …",
+     "Besides, …"
+    ],
+    "vocabulary": [
+     "salary",
+     "free time",
+     "well-being",
+     "long-term"
+    ],
+    "modelAnswers": [
+     "I'd rather have a lower salary and more free time. First of all, health is more valuable than money, and long hours over many years can cause serious problems. Besides, free time lets me develop hobbies and keep up with friends and family. Of course, I need enough money to live comfortably, but beyond that, time matters more to me."
+    ]
+   }
+  ]
  }
 ];

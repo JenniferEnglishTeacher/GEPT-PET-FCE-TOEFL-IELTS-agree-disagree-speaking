@@ -1,0 +1,87 @@
+{
+ "category": "Technology & AI",
+ "title": "Should New Movies Be Released on Streaming Platforms and in Theaters at the Same Time?",
+ "zh": "新電影應該同步在串流平台與電影院上映嗎？",
+ "question": "Should film studios release new movies on streaming platforms on the same day they open in theaters, or should theaters get the movies first? Why?",
+ "questionZh": "電影公司應該讓新片在電影院上映的同一天就上架串流平台，還是應該讓電影院先播？為什麼？",
+ "professor": "Traditionally, a new movie played only in theaters for several months before it became available at home. During the pandemic, however, some studios began releasing films on streaming platforms on the same day they opened in theaters, and many viewers loved the choice. Theater owners warn that this practice could put them out of business and change movie culture forever. Others say audiences should be free to decide how they watch. What is your opinion? Should new movies be released in theaters and online at the same time?",
+ "david": "I think simultaneous release is the way to go. Not everyone lives near a theater, and tickets are expensive for families. If a movie is available online on day one, more people can enjoy it, and fewer people will watch illegal copies. Viewers should be free to choose the experience they prefer.",
+ "mary": "I disagree. If every new movie is online on the first day, many people will stop going to theaters, and theaters will close. Then we would lose the big-screen experience completely. Giving theaters a few weeks first protects jobs and keeps going to the movies a special event.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "新片應同步上架串流平台",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / simultaneous release 同步上映 / audiences 觀眾",
+     "sample": "[[I side with David that]] studios should choose a **simultaneous release**, because it gives **audiences** the freedom to watch new films in the way that suits them."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / accessible 容易取得的 / disabilities 身心障礙 / subtitles 字幕",
+     "sample": "[[What is more,]] online releases make movies more **accessible** to people who struggle to visit theaters, such as elderly viewers or people with **disabilities**. At home, they can adjust the volume, turn on **subtitles**, and take breaks whenever they need, so they can enjoy new films like everyone else."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / grandmother 祖母 / premiere 首映 / living room 客廳",
+     "sample": "[[For instance,]] my **grandmother** cannot sit through a two-hour film in a dark theater. Last year, she watched a new Taiwanese movie on its **premiere** day in our **living room**, pausing twice for tea, and she loved every minute of it."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary is right that 雖然 Mary 說得對 / experience 體驗 / fans 影迷 / still 仍然",
+     "sample": "[[Although Mary is right that]] the big-screen **experience** is special, true **fans** will **still** choose theaters for blockbusters."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "In short, 簡言之 / choice 選擇 / reach 觸及",
+     "sample": "[[In short,]] simultaneous release offers more **choice** and helps movies **reach** more people."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "應讓電影院先上映",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / theaters 電影院 / first 優先",
+     "sample": "[[I agree with Mary that]] **theaters** should get new movies **first**, because without them, the culture of going to the movies would slowly disappear."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / box office 票房 / budgets 預算 / ambitious 有企圖心的",
+     "sample": "[[On top of that,]] **box office** income helps studios pay for **ambitious** films with large **budgets**. If everyone waits to stream a movie at home for a low monthly fee, studios will earn less from each film, and they may stop making the spectacular movies that only work on the big screen."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / neighborhood 社區 / closed down 歇業 / gathering place 聚會場所",
+     "sample": "[[For example,]] the small **neighborhood** cinema where I watched my first film **closed down** last year. It used to be a lively **gathering place** for local families, and now the building stands empty."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 說得有道理 / expensive 昂貴的 / weeks 幾週 / patience 耐心",
+     "sample": "[[While David has a point that]] tickets are **expensive**, waiting a few **weeks** to stream a movie only requires a little **patience**."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / protect 保護 / jobs 工作機會 / special 特別的",
+     "sample": "[[Therefore,]] a short theater-only period would **protect** **jobs** and keep movie nights **special**."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 56 — 學生作品批改｜二選一偏好＋理由（電影院 vs. 串流平台）｜在哪裡看電影"
+}

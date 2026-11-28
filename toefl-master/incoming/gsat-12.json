@@ -1,0 +1,87 @@
+{
+ "category": "Government & society",
+ "title": "Public Money for Big City Events?",
+ "zh": "政府該花公帑辦大型城市活動嗎？",
+ "question": "Should city governments spend public money on large one-time events, such as drone shows and festivals, to attract tourists?",
+ "questionZh": "市政府應該花公帑舉辦無人機秀、節慶等大型一次性活動來吸引觀光客嗎？",
+ "professor": "This week we are examining how local governments use their budgets. More and more cities are spending large amounts of public money on spectacular events, such as drone shows, fireworks, and international festivals, hoping to attract tourists and media attention. Supporters claim that these events boost the local economy and city pride. Critics argue that the money would be better spent on long-term needs, such as public transportation, parks, or services for the elderly. Should city governments invest heavily in large one-time events? Explain your view.",
+ "david": "I believe these events are a smart investment. A single famous festival can bring hundreds of thousands of visitors, who spend money in hotels, restaurants, and shops. The media coverage also works like free advertising for the city. In the end, the extra tax income can be used to pay for other public services.",
+ "mary": "I don't think so. A drone show lasts only a few minutes, but the money could fix sidewalks or build a library that residents use every day. Many cities also exaggerate the number of visitors to justify the cost. Governments should focus on improving daily life for the people who actually live there.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "大型活動是值得的投資",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David 所說的 / large events 大型活動 / investment 投資",
+     "sample": "[[I agree with David that]] **large events** can be a wise **investment** of public money."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another point worth considering is that 另一個值得考慮的點是 / identity 認同 / pride 驕傲 / community 社區",
+     "sample": "[[Another point worth considering is that]] these events strengthen local **identity**. When residents gather to celebrate together, they feel **pride** in their city, and that sense of **community** encourages them to volunteer, support local shops, and take much better care of public spaces."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / Lantern Festival 燈會 / hosted 主辦 / visitors 遊客 / night markets 夜市",
+     "sample": "[[For example,]] when my hometown **hosted** the Taiwan **Lantern Festival**, millions of **visitors** came in just two weeks. Hotels were fully booked, **night markets** stayed busy until midnight, and many small shops said it was their best month in years."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary is concerned that …, but 雖然 Mary 擔心…，但 / daily needs 日常需求 / revenue 收入 / fund 資助",
+     "sample": "[[Mary is concerned that]] events take money from **daily needs**, [[but]] the extra **revenue** they bring can actually **fund** sidewalks, libraries, and buses that residents use every single day."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Ultimately, 最終 / planned carefully 審慎規劃 / benefit 造福",
+     "sample": "[[Ultimately,]] if they are **planned carefully**, big events can **benefit** both tourists and residents for many years to come."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "公帑應優先用於居民的長期需求",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I share Mary's view that 我和 Mary 看法相同 / long-term 長期的 / priority 優先事項",
+     "sample": "[[I share Mary's view that]] public money should go to **long-term** needs, which must remain the government's **priority**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "In addition to …, I would add that 除了…之外，我想補充 / environmental cost 環境代價 / waste 垃圾 / pollution 汙染",
+     "sample": "[[In addition to]] the financial cost, [[I would add that]] huge events carry a serious **environmental cost**. Fireworks cause air **pollution**, and crowds leave behind tons of plastic **waste** that the city must spend even more money to clean up."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … for instance 以…為例 / sidewalk 人行道 / scooters 機車 / wheelchair 輪椅 / millions 數百萬",
+     "sample": "[[Take]] my neighborhood [[for instance.]] The city spent **millions** on a two-night drone show, yet the **sidewalk** outside my school is still broken and blocked by **scooters**. My grandmother, who uses a **wheelchair**, has to ride on the road instead."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that …, he overlooks 雖然 David 說…沒錯，但他忽略了 / short-lived 短暫的 / hotel chains 連鎖飯店 / residents 居民",
+     "sample": "[[Although David is right that]] events attract visitors, [[he overlooks]] how **short-lived** the benefit is. Much of the profit goes to large **hotel chains**, while ordinary **residents** only face traffic and noise."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / livable 宜居的 / attract 吸引",
+     "sample": "[[For these reasons,]] cities should become more **livable** first, because a pleasant city will naturally **attract** visitors."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 12 — 113年第二次全模｜三圖比較＋三選一提案與影響｜城市特別活動與觀光"
+}

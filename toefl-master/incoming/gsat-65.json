@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Should Governments Use International Test Rankings to Shape Education Policy?",
+ "zh": "政府應該依國際測驗排名來制定教育政策嗎？",
+ "question": "Should governments use international test rankings, such as PISA, as the main guide when they reform their education systems? Why or why not?",
+ "questionZh": "政府在改革教育制度時，應該以 PISA 等國際測驗排名作為主要依據嗎？為什麼？",
+ "professor": "Every few years, the OECD publishes PISA results that compare fifteen-year-olds around the world in reading, mathematics and science. Recently, the OECD average has dropped sharply, and newspapers in many countries have responded with alarming headlines. Some governments now plan major reforms to climb back up the rankings, often by studying top performers such as Singapore. Others argue that a single test cannot capture what a good education really is. What do you think? Should international rankings be the main guide for education reform?",
+ "david": "Yes, I think they should. Rankings give us objective data that compares millions of students on the same questions. Without them, governments might believe their schools are doing fine when they are actually falling behind. Clear numbers create pressure to improve, and that pressure is healthy. Rankings also let us learn from the countries that are doing best.",
+ "mary": "I disagree. PISA only measures three subjects, so it ignores creativity, art, sports and students' mental health. If governments chase rankings, schools will simply teach to the test. Reforms should be based on what students and teachers in each country actually need. Every country has its own culture, so copying a ranking leader rarely works.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "應以國際排名作為改革主要依據",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / reliable 可靠的 / starting point 起點",
+     "sample": "[[I side with David that]] international rankings should guide education reform, because they provide the most **reliable** **starting point** that governments have."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / specific 具體的 / weaknesses 弱點 / target 鎖定 / resources 資源",
+     "sample": "[[What is more,]] the results do not just give a single number; they reveal **specific** **weaknesses**, such as poor reading among boys or rural students. This allows governments to **target** their limited **resources** where they are needed most."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / shock 震撼 / reform 改革 / within a decade 十年內",
+     "sample": "[[For instance,]] Germany suffered a national **shock** in 2000 when its scores were below average. It introduced a reading **reform** and extra support for immigrant children, and its results improved significantly **within a decade**. Without the clear evidence from the rankings, these changes might never have happened."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應 Mary",
+     "hints": "Although Mary has a point, 雖然 Mary 有道理 / narrow 狹隘的 / foundation 基礎 / skills 能力",
+     "sample": "[[Although Mary has a point]] that the test is **narrow**, reading and mathematics are the **foundation** for almost every other **skill**, including creative work."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / evidence-based 以證據為本的 / compass 指南針",
+     "sample": "[[Therefore,]] while rankings should not be the only measure, they should remain the main **compass** for **evidence-based** reform, because good intentions are not enough without reliable data."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "不應以國際排名作為改革主要依據",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / rankings 排名 / misleading 誤導的",
+     "sample": "[[I agree with Mary that]] **rankings** should not be the main guide for reform, because a single test can be deeply **misleading**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / short-term 短期的 / quick fixes 速成辦法 / long-term 長期的",
+     "sample": "[[On top of that,]] governments that chase rankings tend to choose **short-term** **quick fixes**, such as extra test practice, because these can raise scores before the next election. Meanwhile, **long-term** investments like teacher training are ignored."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / cram schools 補習班 / exhausted 精疲力盡的 / well-being 身心健康",
+     "sample": "[[For example,]] in my city, many students attend **cram schools** until ten o'clock at night. Our scores are high, but my classmates are often **exhausted**, and surveys show their **well-being** is low. High rankings clearly do not mean that students are happy or healthy."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應 David",
+     "hints": "While David is right that 雖然 David 說得對 / objective 客觀的 / complete picture 全貌",
+     "sample": "[[While David is right that]] the data is **objective**, objective numbers about three subjects still do not give a **complete picture** of a school."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / one tool 一種工具 / among many 眾多之一",
+     "sample": "[[For these reasons,]] rankings should be just **one tool** **among many**, alongside the voices of teachers, parents and students themselves, rather than the main guide for reform."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 65 — IELTS Writing Task 1｜雙圖表描述（排名長條圖＋趨勢折線圖）＋Task 2 延伸同意／反對｜PISA 頂尖國家與 OECD 成績下滑"
+}

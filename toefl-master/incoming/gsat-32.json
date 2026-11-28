@@ -1,0 +1,87 @@
+{
+ "category": "Technology & AI",
+ "title": "Should Studios Use AI Actors?",
+ "zh": "電影與電視公司應該被允許以 AI 生成的演員取代真人演員嗎？",
+ "question": "Should film and television studios be allowed to replace human actors with AI-generated performers?",
+ "questionZh": "電影與電視製作公司是否應被允許以 AI 生成的表演者取代真人演員？",
+ "professor": "Over the past few years, artificial intelligence has become able to create realistic faces, voices, and even complete performances. Several short online dramas have already been produced without a single human actor, and some of them have attracted millions of viewers. Supporters say this technology lowers costs and opens the industry to new creators, while many actors fear for their careers. For today's discussion, I'd like you to consider this question: Should film and television studios be allowed to replace human actors with AI-generated performers? Why or why not?",
+ "david": "I think studios should be allowed to use AI actors. Making a drama is extremely expensive, so only big companies can afford famous stars. AI performers would let small studios and students tell their own stories. AI can also handle dangerous stunts, which would protect real people from injuries. Audiences will simply choose whatever stories they enjoy.",
+ "mary": "I disagree. If studios can replace actors with AI, thousands of performers, especially extras and voice actors, will lose their jobs. Also, AI only copies expressions from old footage, so the emotions feel empty. Worst of all, AI can copy someone's face or voice without permission. Studios should use AI for special effects, not to replace people.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "應允許製作公司使用 AI 演員",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / allowed 被允許的 / AI-generated performers AI 生成的表演者",
+     "sample": "[[I side with David that]] studios should be **allowed** to use **AI-generated performers**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / creative freedom 創作自由 / portray 飾演 / impossible 不可能的",
+     "sample": "[[What is more,]] AI gives writers far more **creative freedom**. An AI actor can **portray** a character at the ages of ten, forty, and eighty in the same film, or appear in scenes that would be **impossible** to shoot with real people. This allows filmmakers to tell stories that were once limited by budgets and the human body."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / film club 電影社 / laptop 筆電 / festival 影展",
+     "sample": "[[A case in point is]] a high school **film club** in my city. Using free AI tools on one **laptop**, the students produced a short historical drama with more than twenty characters. It was later selected for a local youth **festival**, an achievement that would have been impossible a few years ago."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary has a point, 雖然 Mary 有道理 / consent 同意 / regulate 規範",
+     "sample": "[[Although Mary has a point,]] the solution is to **regulate** AI with strict **consent** laws, not to ban it."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / opportunities 機會 / responsibly 負責任地",
+     "sample": "[[For these reasons,]] allowing AI actors will create more **opportunities** for storytelling, as long as studios use them **responsibly**."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "不應允許以 AI 取代真人演員",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / replace 取代 / human actors 真人演員",
+     "sample": "[[I agree with Mary that]] studios should not be allowed to **replace** **human actors** with AI."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / trust 信任 / fake 偽造的 / real 真實的",
+     "sample": "[[What is more,]] widespread AI actors could damage the public's **trust** in what they see on screen. If realistic digital people become common in dramas, the same technology will be used for **fake** news videos and online scams. Viewers may soon find it hard to tell what is **real**, which is dangerous for society."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / voice actor 配音員 / advertisement 廣告 / agreed 同意",
+     "sample": "[[A case in point is]] a **voice actor** I read about who heard her own voice in an online **advertisement**. She had never **agreed** to the project and was never paid. Because there was no clear law to protect her, she could do almost nothing about it."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David has a point, 雖然 David 有道理 / affordable 負擔得起的 / livelihoods 生計",
+     "sample": "[[Although David has a point,]] making dramas more **affordable** should not cost thousands of actors their **livelihoods**."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / supporting tool 輔助工具 / protect 保護",
+     "sample": "[[For these reasons,]] AI should remain a **supporting tool** for special effects, and laws should **protect** the people behind every performance."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 32 — 議論文／GEPT｜優缺點分析＋表明立場｜AI 演員與 AI 戲劇能否取代真人演員"
+}

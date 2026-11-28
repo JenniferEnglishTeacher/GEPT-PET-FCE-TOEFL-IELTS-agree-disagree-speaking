@@ -1,0 +1,87 @@
+{
+ "category": "Social media & influencers",
+ "title": "Should Teachers Encourage Students to Share Their Work Online?",
+ "zh": "老師該鼓勵學生把作品公開分享到網路上嗎？",
+ "question": "Should teachers encourage students to post their creative work, such as drawings, music, or videos, on public social media platforms? Why or why not?",
+ "questionZh": "老師是否應該鼓勵學生把自己的創作（例如畫作、音樂或影片）公開發表在社群平台上？為什麼？",
+ "professor": "In many art and media classes, students' work used to be seen only by their teacher and classmates. Today, some teachers ask students to post their projects on public platforms such as Instagram or YouTube, arguing that a real audience motivates students and gives them valuable feedback. Other educators worry about negative comments, privacy, and the pressure to chase likes. Before our next class, I'd like you to think about this question: should teachers encourage students to share their creative work publicly online? Explain your view with reasons and examples.",
+ "david": "I think teachers should encourage it. When students know that real people will see their work, they put in much more effort. Feedback from a wider audience is also more varied than comments from one teacher. Besides, an online portfolio can help students get into university or find their first job.",
+ "mary": "I disagree. Teenagers are still learning, and public posts can attract cruel comments that destroy their confidence. Once something is online, it is very hard to delete, so a weak project might follow a student for years. School should be a safe place to make mistakes, not a stage for strangers to judge.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "老師應鼓勵學生公開分享作品",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / audience 觀眾 / motivate 激勵",
+     "sample": "[[I side with David that]] teachers should encourage students to share their work online, because a real **audience** can **motivate** them in ways a grade cannot."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / skills 能力 / communicate 溝通 / digital 數位的",
+     "sample": "[[What is more,]] posting work publicly teaches important **digital** **skills**. Students learn how to present their ideas clearly, write good descriptions, and **communicate** respectfully with people they have never met. These abilities are essential in almost every modern career."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / time-lapse 縮時影片 / comments 留言 / improve 進步",
+     "sample": "[[For instance,]] my classmate posted a **time-lapse** video of her watercolor painting for an art assignment. Several professional painters left **comments** suggesting how to mix colors, and her next painting showed that she had **improved** a lot."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary has a point that 雖然 Mary 說得有道理 / privacy settings 隱私設定 / guide 引導",
+     "sample": "[[Although Mary has a point that]] cruel comments exist, teachers can **guide** students to use **privacy settings**, turn off comments, or share only finished pieces they are proud of."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "All in all, 總而言之 / with support 在支持下 / benefits 好處 / risks 風險",
+     "sample": "[[All in all,]] **with support** from teachers, the **benefits** of sharing work online clearly outweigh the **risks**."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "老師不應鼓勵學生公開分享作品",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / safe 安全的 / experiment 嘗試",
+     "sample": "[[I agree with Mary that]] teachers should not push students to post their work publicly, because school should be a **safe** place to **experiment**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / likes 按讚數 / trends 潮流 / originality 原創性",
+     "sample": "[[On top of that,]] public posting can change the reason students create. Instead of exploring their own ideas, many begin to follow popular **trends** because they want more **likes**. Over time, this pressure can slowly kill the **originality** that art classes are supposed to develop."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / followers 追蹤者 / stopped 停止 / anxious 焦慮的",
+     "sample": "[[For example,]] a friend of mine gained many **followers** after one of her drawings went viral. Soon she felt **anxious** whenever a new post did not perform well, and she **stopped** drawing for almost three months."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David is right that 雖然 David 說得對 / feedback 回饋 / exhibition 展覽 / private 私人的",
+     "sample": "[[While David is right that]] **feedback** is valuable, students can get it from a school **exhibition** or a **private** class website without facing strangers."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / choice 選擇 / not required 非必要",
+     "sample": "[[For these reasons,]] sharing work online should be a student's personal **choice**, **not required** by teachers."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 49 — 四格連環圖｜看圖寫故事（四圖）＋社群媒體的影響｜上傳創作影片爆紅"
+}

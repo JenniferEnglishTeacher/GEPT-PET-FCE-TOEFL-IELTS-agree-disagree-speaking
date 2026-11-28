@@ -1,0 +1,87 @@
+{
+ "category": "Environment",
+ "title": "Should Popular Tourist Destinations Limit the Number of Visitors?",
+ "zh": "熱門觀光景點應該限制遊客人數嗎？",
+ "question": "Should popular tourist destinations, such as famous beaches and islands, limit the number of visitors each day? Why or why not?",
+ "questionZh": "熱門觀光景點（例如知名海灘與離島）是否應該限制每日遊客人數？為什麼？",
+ "professor": "After the pandemic, many destinations experienced a sudden flood of visitors, a trend often called revenge travel. Some places responded by setting daily visitor limits or requiring online reservations; for example, certain islands and national parks now allow only a fixed number of people each day. Supporters say these limits protect nature and local communities. Critics argue that they hurt local businesses and make travel harder for ordinary people. What do you think? Should popular destinations limit the number of visitors?",
+ "david": "Yes, I think limits are necessary. When too many people visit at once, beaches get covered in trash, coral reefs are damaged, and local residents cannot even get to work because of traffic. A reservation system spreads visitors out and keeps these places beautiful. Without limits, there may be nothing left to visit in twenty years.",
+ "mary": "I disagree. Visitor limits would hurt the small shops, restaurants, and hotels that depend on tourism, especially after they suffered so much during the pandemic. Limits also mean that only people who plan far ahead can visit. It would be better to invest in cleaning, public transport, and education for tourists.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "熱門景點應限制遊客人數",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / visitor limits 人數限制 / fragile 脆弱的",
+     "sample": "[[I side with David that]] popular destinations should set daily **visitor limits**, because **fragile** natural places cannot handle unlimited crowds."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / quality 品質 / experience 體驗 / satisfied 滿意的",
+     "sample": "[[What is more,]] limits actually improve the **experience** for tourists themselves. When a beach is not overcrowded, visitors can relax, take photos without strangers in every shot, and enjoy the scenery. Satisfied tourists are more likely to return and recommend the place, which supports its **quality** in the long run."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / reservation 預約 / island 島嶼 / clean 乾淨的",
+     "sample": "[[For instance,]] a small **island** near Taiwan now requires an online **reservation**. When I visited last year, the water was **clean**, and the guide had plenty of time to explain the local ecosystem to our small group."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Although Mary is right that 雖然 Mary 說得對 / businesses 商家 / steady 穩定的 / income 收入",
+     "sample": "[[Although Mary is right that]] local **businesses** need tourists, a **steady** flow of visitors gives them more stable **income** than a few crazy holidays."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "In short, 簡言之 / protect 保護 / future generations 後代",
+     "sample": "[[In short,]] visitor limits **protect** both nature and the travel experience for **future generations**."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "不應限制遊客人數",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / limits 限制 / livelihoods 生計",
+     "sample": "[[I agree with Mary that]] strict visitor **limits** are not the right answer, because they put the **livelihoods** of many local people at risk."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / unfair 不公平的 / students 學生 / last-minute 臨時的",
+     "sample": "[[On top of that,]] reservation systems are **unfair** to people with less flexible lives. Workers who get time off at the **last minute** and **students** who can only travel during school holidays would often find every slot already taken. Travel would slowly become a privilege for people who can plan months in advance."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example, 例如 / volunteers 志工 / beach clean-up 淨灘 / bins 垃圾桶",
+     "sample": "[[For example,]] a crowded beach in my hometown became much cleaner after the town added more **bins** and organized weekly **beach clean-ups** with **volunteers**, without turning a single visitor away."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 說得有道理 / damage 破壞 / manage 管理 / better 更好地",
+     "sample": "[[While David has a point that]] crowds can cause **damage**, the problem can be solved by **managing** visitors **better**, not by keeping them out."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, 因此 / invest 投資 / public transport 大眾運輸 / education 教育",
+     "sample": "[[Therefore,]] governments should **invest** in cleaning, **public transport**, and tourist **education** instead of setting strict limits."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 55 — 111學測｜雙圖對比（封城空城 vs. 解封人潮）＋原因與影響｜報復性旅遊"
+}

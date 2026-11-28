@@ -1,0 +1,87 @@
+{
+ "category": "Health & lifestyle",
+ "title": "Solo Travel or a Group Tour for a First Trip Abroad?",
+ "zh": "第一次出國旅行，應該自助旅行還是跟團？",
+ "question": "For a young person traveling abroad for the first time, which is better: traveling independently or joining an organized group tour? Why?",
+ "questionZh": "對第一次出國旅行的年輕人來說，哪一種比較好：自助旅行，還是參加有組織的旅行團？為什麼？",
+ "professor": "International travel among young people has grown rapidly, helped by cheap flights, booking apps, and social media. For a first trip abroad, however, many families still debate the best option. Some believe that traveling independently teaches young people valuable life skills, such as planning and problem-solving. Others argue that an organized group tour is safer and lets first-time travelers enjoy the experience without stress. For a young person's first trip abroad, which is the better choice, and why?",
+ "david": "I'd recommend traveling independently. Planning your own route, finding your way around a new city, and dealing with small problems are what make travel exciting. You learn more about yourself in one week alone than in a month on a tour bus. Besides, with smartphones and translation apps, it's much safer and easier than it used to be.",
+ "mary": "I think a group tour is better for a first trip. Young travelers don't yet know how to handle a lost passport or a cancelled flight, and a guide can help immediately. Tours also explain the history and culture of each place, which first-time visitors would miss. After one tour, they'll be ready to travel alone.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "第一次出國應該自助旅行",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with David that 我同意 David 的看法 / independently 獨立地 / first trip 第一次旅行",
+     "sample": "[[I side with David that]] young people should travel **independently**, even on their **first trip** abroad."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "What is more, 此外 / budget 預算 / hostels 青年旅館 / responsibility 責任感",
+     "sample": "[[What is more,]] independent travel teaches young people to manage a **budget**. Choosing between **hostels** and hotels, or between a taxi and the subway, forces them to make real decisions with real money. This sense of **responsibility** is something a prepaid tour can never provide."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "A case in point is 一個恰當的例子是 / my cousin 我的表姊 / Osaka 大阪 / missed the last train 錯過末班車",
+     "sample": "[[A case in point is]] **my cousin**, who traveled to **Osaka** alone after graduating. One night she **missed the last train**, so she used a map app and found a cheap guesthouse nearby. She told me that solving that problem made her feel truly grown up."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Admittedly, Mary is right that 誠然 Mary 說得對 / emergencies 緊急狀況 / embassy 大使館 / insurance 保險",
+     "sample": "[[Admittedly, Mary is right that]] **emergencies** happen, but travelers can prepare by buying **insurance** and saving the **embassy**'s phone number before they leave."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / life skills 生活技能 / confidence 自信",
+     "sample": "[[For these reasons,]] traveling alone is the best way to gain **life skills** and **confidence** for the future."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "第一次出國應該參加旅行團",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with Mary that 我同意 Mary 的看法 / group tour 旅行團 / first-time travelers 第一次出國的人",
+     "sample": "[[I agree with Mary that]] a **group tour** is the better choice for **first-time travelers**, because it lets them enjoy a new country safely."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "On top of that, 除此之外 / culture shock 文化衝擊 / overwhelmed 不知所措 / step by step 一步一步",
+     "sample": "[[On top of that,]] a first trip abroad often brings **culture shock**. Unfamiliar food, rules, and languages can leave young travelers feeling **overwhelmed**. On a tour, they can adjust **step by step** while a guide explains local customs, so the trip becomes a pleasure instead of a test."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance, 舉例來說 / Paris 巴黎 / strike 罷工 / rearranged 重新安排",
+     "sample": "[[For instance,]] when I visited **Paris** with a tour group, a train **strike** suddenly cancelled our trip to another city. Within an hour, our guide had **rearranged** everything and booked a bus. Alone, I would have been completely lost."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "While David has a point that 雖然 David 有道理 / apps 應用程式 / experience 經驗 / replace 取代",
+     "sample": "[[While David has a point that]] **apps** make travel easier, they cannot **replace** the **experience** of a guide when real problems happen."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, 基於這些理由 / first step 第一步 / travel alone later 之後再獨自旅行",
+     "sample": "[[For these reasons,]] a tour is the ideal **first step** before young people **travel alone later**."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 44 — 比較對比 Compare & Contrast｜優缺點比較＋表明偏好｜自助旅行 vs. 跟團旅遊"
+}
