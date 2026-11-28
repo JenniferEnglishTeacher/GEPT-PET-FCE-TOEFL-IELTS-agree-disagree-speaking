@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (148)
+## Discussion (153)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -226,6 +226,11 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 146 | Discussion | Technology & AI | Should teachers ban laptops and phones during lessons, or should students be free to use them for taking notes? 老師應該在上課時禁止使用筆電與手機，還是讓學生自由用它們做筆記？ (學測講義 Unit 23) | toefl-master/discussion-technology-ai.html
 147 | Discussion | Government & society | Should wealthy countries accept more refugees into their own societies, or should they focus on funding aid in the regions where refugees come from? 富裕國家應該接納更多難民進入本國社會，還是應專注於資助難民原居地附近的援助？ (學測講義 Unit 24) | toefl-master/discussion-government-society.html
 148 | Discussion | Environment | Should governments require supermarkets by law to donate their unsold food instead of throwing it away? 政府應該立法要求超市把賣不完的食物捐出去，而不是丟掉嗎？ | toefl-master/discussion-environment.html
+149 | Discussion | Government & society | Should governments charge drivers higher highway tolls during national holidays to reduce traffic jams? 政府是否應在國定假日提高高速公路通行費，以減少塞車？ (學測講義 Unit 25) | toefl-master/discussion-government-society.html
+150 | Discussion | Social media & influencers | Do influencer reviews help consumers make better choices, or do they mainly create hype? 網紅的評論是幫助消費者做出更好的選擇，還是主要只是在製造炒作？ (學測講義 Unit 26) | toefl-master/discussion-social-media-influencers.html
+151 | Discussion | Environment | Should popular natural attractions limit the number of visitors allowed each day? 熱門的自然景點應該限制每天可入場的遊客人數嗎？ (學測講義 Unit 27) | toefl-master/discussion-environment.html
+152 | Discussion | Education | Should high schools limit the amount of homework so that students have more time for sleep, sports, and part-time jobs? 高中是否應限制作業量，讓學生有更多時間睡覺、運動和打工？ (學測講義 Unit 28) | toefl-master/discussion-education.html
+153 | Discussion | Government & society | Should city governments rely mainly on tall apartment blocks to provide enough homes in large cities? 市政府應該主要靠興建高樓公寓，來為大城市提供足夠的住宅嗎？ | toefl-master/discussion-government-society.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
