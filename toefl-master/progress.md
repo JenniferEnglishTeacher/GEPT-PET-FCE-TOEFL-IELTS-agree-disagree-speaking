@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (138)
+## Discussion (143)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -216,6 +216,11 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 136 | Discussion | Education | Should high schools require students to stay at school for supervised evening study sessions? 高中應該要求學生留校參加有老師督導的晚自習嗎？ (學測講義 Unit 15) | toefl-master/discussion-education.html
 137 | Discussion | Work & economy | Is becoming a full-time content creator a wise career choice for young people today? 對現今年輕人而言，成為全職內容創作者是明智的職業選擇嗎？ (學測講義 Unit 16) | toefl-master/discussion-work-economy.html
 138 | Discussion | Technology & AI | Has technology improved the way people communicate with each other? 科技改善了人與人之間的溝通方式嗎？ | toefl-master/discussion-technology-ai.html
+139 | Discussion | Education | Are field trips worth the class time they take away from students? 校外教學值得占用學生的上課時間嗎？ (學測講義 Unit 17) | toefl-master/discussion-education.html
+140 | Discussion | Education | Is it better for students to attend a university far from home rather than one close to their family? 學生就讀離家遠的大學，是否比就讀離家近的大學更好？ (學測講義 Unit 18) | toefl-master/discussion-education.html
+141 | Discussion | Technology & AI | Has modern technology brought family members closer together or pushed them further apart? 現代科技讓家人更親近，還是更疏遠？ (學測講義 Unit 19) | toefl-master/discussion-technology-ai.html
+142 | Discussion | Education | Should schools continue to spend money on printed library books, or should they invest mainly in digital resources? 學校應繼續花錢購買圖書館紙本書，還是主要投資數位資源？ (學測講義 Unit 20) | toefl-master/discussion-education.html
+143 | Discussion | Social media & influencers | Is online activism, such as hashtag campaigns and online petitions, an effective way to bring about real social change? 主題標籤運動、線上連署等網路行動，是推動真正社會改變的有效方式嗎？ | toefl-master/discussion-social-media-influencers.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
