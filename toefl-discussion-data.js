@@ -4099,4 +4099,38 @@ window.TOEFL_DISCUSSIONS = [
       ] },
     ]
   },
+  {
+    no: 121, cat: "Government & society",
+    title: "Should Governments Host Major Sporting Events?", zh: "政府應該爭取主辦大型國際運動賽事嗎？",
+    question: "Should governments bid to host major international sporting events such as the Olympic Games?", questionZh: "政府應該爭取主辦奧運等大型國際運動賽事嗎？",
+    professor: "This week we are discussing how governments spend public money on large projects. Cities compete fiercely to host major international sporting events such as the Olympic Games or the FIFA World Cup. Supporters say that these events bring tourists, investment and national pride. Critics point out that they often cost far more than planned and leave the host city with heavy debts. In your opinion, should governments bid to host major international sporting events? Why or why not?",
+    david: "Yes, I think they should. Hosting an event like the Olympics puts a city on the world map. Millions of visitors come, and billions of people watch on television, which is advertising that money cannot buy. The event also creates thousands of jobs in construction, hotels and restaurants, so the whole economy benefits.",
+    mary: "I don't think so. These events almost always go over budget, and taxpayers are left to pay the bill. Montreal needed thirty years to pay off its debt from the 1976 Olympics. That money could have been spent on hospitals, schools and housing, which people need every day, not on a party that lasts only a few weeks.",
+    essays: [
+      { side: "David", label: "Essay A — Agree with David", zh: "贊成爭取主辦大型賽事", rows: [
+        { role: "Position", zh: "表明立場", hints: "I agree with David that 我同意 David 所說的 / bid to + V 爭取、申辦 / host 主辦 / sporting event 運動賽事",
+          sample: "[[I agree with David that]] governments [[should]] bid to **host** major international **sporting events**." },
+        { role: "New reason", zh: "補充新理由", hints: "Besides …, which David mentioned, I would add that 除了 David 提到的…之外，我想補充 / force sb to + V 迫使某人… / long-delayed 延宕已久的 / infrastructure 基礎建設 / fixed 固定的 / leave no room for excuses 不容任何藉口 / stadium 體育場 / continue to + V 持續… / facility 設施 / long after 在…之後很久",
+          sample: "[[Besides]] the tourism and jobs, [[which David mentioned, I would add that]] these events force governments to finish long-delayed **infrastructure** projects. A fixed opening date leaves no room for excuses, so subway lines and **stadiums** are completed on time. Residents [[continue to]] benefit from these **facilities** long after the athletes have gone home." },
+        { role: "Example", zh: "舉例", hints: "For example 舉例來說 / rebuild 重建 / waterfront 濱海區 / has since become 從那時起已成為 / one of the most + adj. + 複數名詞 最…的…之一 / tourist destination 旅遊勝地",
+          sample: "[[For example,]] Barcelona used the 1992 Olympics to rebuild its old **waterfront**, adding beaches and parks. The city has since become [[one of the most]] popular tourist **destinations** [[in]] Europe." },
+        { role: "Respond to Mary", zh: "回應對方", hints: "Mary argues that Mary 主張 / leave … in debt 使…負債 / This is a fair point; however, 這個觀點有道理；然而 / poor planning 規劃不良 / make a profit 獲利 / existing 現有的 / instead of + V-ing 而不是…",
+          sample: "[[Mary argues that]] these events leave cities in **debt**. [[This is a fair point; however,]] the problem is poor planning, not hosting itself. Los Angeles made a **profit** in 1984 by using existing stadiums [[instead of]] building new ones." },
+        { role: "Conclusion", zh: "結論", hints: "For these reasons, I believe that 基於這些理由，我認為 / carefully planned 規劃周詳的 / a wise investment in 對…的明智投資",
+          sample: "[[For these reasons, I believe that]] a carefully planned sporting event is [[a wise investment in]] a city's future." },
+      ] },
+      { side: "Mary", label: "Essay B — Agree with Mary", zh: "反對花公帑主辦大型賽事", rows: [
+        { role: "Position", zh: "表明立場", hints: "I share Mary's view that 我和 Mary 看法相同，認為 / public money 公帑 / host 主辦 / sporting event 運動賽事",
+          sample: "[[I share Mary's view that]] governments [[should not]] spend public money on **hosting** major international **sporting events**." },
+        { role: "New reason", zh: "補充新理由", hints: "One point Mary did not mention is that Mary 沒有提到的一點是 / venue 場館 / useless 無用的 / afterwards 之後 / 60,000-seat 六萬個座位的 / stadium 體育場 / once 一旦 / As a result 結果 / stand empty 閒置 / keep + V-ing 持續… / maintain 維護",
+          sample: "[[One point Mary did not mention is that]] the **venues** built for these events are often useless afterwards. A city rarely needs a 60,000-seat **stadium** or an Olympic pool once the **Games** are over. [[As a result,]] many of these buildings stand empty, yet the government must [[keep paying to]] **maintain** them." },
+        { role: "Example", zh: "舉例", hints: "For instance 例如 / abandon 廢棄 / within a few years 幾年之內 / Similarly 同樣地 / rarely 很少 / serve as 被當作 / parking lot 停車場",
+          sample: "[[For instance,]] several venues built for the 2004 Athens Olympics were **abandoned** within a few years. [[Similarly,]] some stadiums built for the 2014 World Cup in Brazil are rarely used, and one has even served as a bus parking lot." },
+        { role: "Respond to David", zh: "回應對方", hints: "David is right that …, but David 說…是對的，但 / attract 吸引 / boost 提振效果 / short-lived 短暫的 / whereas 然而、相對地 / debt 債務 / last for decades 持續數十年",
+          sample: "[[David is right that]] these events attract visitors, [[but]] the **boost** is short-lived. Tourists go home after a few weeks, [[whereas]] the **debt** can last for decades." },
+        { role: "Conclusion", zh: "結論", hints: "In conclusion 總之 / invest in 投資於 / taxpayer 納稅人 / rather than 而不是 / glory 榮耀",
+          sample: "[[In conclusion,]] governments [[should]] invest in what **taxpayers** need every day [[rather than]] in a few weeks of glory." },
+      ] },
+    ]
+  },
 ];
