@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (123)
+## Discussion (128)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -201,6 +201,11 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 121 | Discussion | Government & society | Should governments bid to host major international sporting events such as the Olympic Games? 政府應該爭取主辦奧運等大型國際運動賽事嗎？ | toefl-master/discussion-government-society.html
 122 | Discussion | Work & economy | Does advertising do more good than harm to society? 廣告對社會是利大於弊嗎？ | toefl-master/discussion-work-economy.html
 123 | Discussion | Health & lifestyle | Do pets significantly improve their owners' quality of life? 養寵物能明顯提升飼主的生活品質嗎？ | toefl-master/discussion-health-lifestyle.html
+124 | Discussion | Government & society | Should governments focus mainly on adapting society to an older population, for example through automation and long-term care, rather than on trying to raise the birthrate? 政府應該把重心放在讓社會適應高齡人口（例如自動化與長照），而不是設法提高生育率嗎？ (學測講義 Unit 05) | toefl-master/discussion-government-society.html
+125 | Discussion | Health & lifestyle | Should high schools ban students from ordering food delivery to campus at lunchtime? 高中應該禁止學生在午餐時間叫外送到校嗎？ (學測講義 Unit 06) | toefl-master/discussion-health-lifestyle.html
+126 | Discussion | Technology & AI | Should people allow AI agents to make everyday decisions for them, such as purchases and bookings, without checking each one? 人們應該讓 AI agent 替自己做日常決定（例如購物與訂位），而不逐一確認嗎？ (學測講義 Unit 07) | toefl-master/discussion-technology-ai.html
+127 | Discussion | Education | Should teachers give students homework during long holidays? 老師應該在連假期間出作業給學生嗎？ (學測講義 Unit 08) | toefl-master/discussion-education.html
+128 | Discussion | Ethics & culture | Are society's beauty standards harmful? 社會的審美標準是有害的嗎？ | toefl-master/discussion-ethics-culture.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
