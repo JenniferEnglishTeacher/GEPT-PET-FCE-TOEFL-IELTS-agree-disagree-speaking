@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (158)
+## Discussion (163)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -236,6 +236,11 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 156 | Discussion | Education | Do teenagers benefit more from attending a boarding school than from living at home and attending a day school? 比起住在家裡、就讀走讀學校，青少年就讀寄宿學校是否獲益更多？ (學測講義 Unit 31) | toefl-master/discussion-education.html
 157 | Discussion | Technology & AI | Should film and television studios be allowed to replace human actors with AI-generated performers? 電影與電視製作公司是否應被允許以 AI 生成的表演者取代真人演員？ (學測講義 Unit 32) | toefl-master/discussion-technology-ai.html
 158 | Discussion | Work & economy | Should parents pay their children pocket money for doing household chores? 父母應該因為孩子做家事而付零用錢嗎？ | toefl-master/discussion-work-economy.html
+159 | Discussion | Education | When choosing a high school, should students care more about academic quality or about facilities and extracurricular activities? 選擇高中時，學生應該比較重視學業品質，還是設施與課外活動？ (學測講義 Unit 33) | toefl-master/discussion-education.html
+160 | Discussion | Education | If a government has extra money for education, should it spend it mainly on improving school buildings and equipment or on training and paying teachers? 如果政府有額外的教育經費，應該主要用於改善校舍與設備，還是用於培訓教師並提高待遇？ (學測講義 Unit 34) | toefl-master/discussion-education.html
+161 | Discussion | Government & society | Should the government require all non-essential businesses to close when a typhoon or other severe storm hits? 颱風或其他強烈風暴來襲時，政府是否應該要求所有非必要的商家停止營業？ (學測講義 Unit 35) | toefl-master/discussion-government-society.html
+162 | Discussion | Health & lifestyle | Should high schools start classes later in the morning, even if this means the school day ends later in the afternoon? 高中是否應該延後早上的上課時間，即使這代表下午放學也會延後？ (學測講義 Unit 36) | toefl-master/discussion-health-lifestyle.html
+163 | Discussion | Health & lifestyle | Should the sale of energy drinks to people under 18 be banned? 應該禁止販售能量飲料給未滿 18 歲的青少年嗎？ | toefl-master/discussion-health-lifestyle.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
