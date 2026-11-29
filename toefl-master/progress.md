@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (163)
+## Discussion (168)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -241,6 +241,11 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 161 | Discussion | Government & society | Should the government require all non-essential businesses to close when a typhoon or other severe storm hits? 颱風或其他強烈風暴來襲時，政府是否應該要求所有非必要的商家停止營業？ (學測講義 Unit 35) | toefl-master/discussion-government-society.html
 162 | Discussion | Health & lifestyle | Should high schools start classes later in the morning, even if this means the school day ends later in the afternoon? 高中是否應該延後早上的上課時間，即使這代表下午放學也會延後？ (學測講義 Unit 36) | toefl-master/discussion-health-lifestyle.html
 163 | Discussion | Health & lifestyle | Should the sale of energy drinks to people under 18 be banned? 應該禁止販售能量飲料給未滿 18 歲的青少年嗎？ | toefl-master/discussion-health-lifestyle.html
+164 | Discussion | Technology & AI | Should schools allow students to use AI tools such as chatbots when they do their homework? 學校是否應該允許學生在寫作業時使用聊天機器人等 AI 工具？ (學測講義 Unit 37) | toefl-master/discussion-technology-ai.html
+165 | Discussion | Technology & AI | Should governments allow fully driverless cars to operate on public roads now, or should they wait until the technology is more developed? 政府應該現在就允許完全無人駕駛的車輛在一般道路上營運，還是應該等技術更成熟再說？ (學測講義 Unit 38) | toefl-master/discussion-technology-ai.html
+166 | Discussion | Government & society | Should the voting age for national elections be lowered to sixteen? 全國性選舉的投票年齡是否應該降到 16 歲？ (學測講義 Unit 39) | toefl-master/discussion-government-society.html
+167 | Discussion | Social media & influencers | Should governments ban children and teenagers under sixteen from using social media platforms? 政府是否應該禁止 16 歲以下的兒童與青少年使用社群媒體平台？ (學測講義 Unit 40) | toefl-master/discussion-social-media-influencers.html
+168 | Discussion | Ethics & culture | Do adult children have a moral duty to care for their elderly parents at home rather than move them into a nursing home? 成年子女有道德義務在家照顧年邁的父母，而不是把他們送進安養院嗎？ | toefl-master/discussion-ethics-culture.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
