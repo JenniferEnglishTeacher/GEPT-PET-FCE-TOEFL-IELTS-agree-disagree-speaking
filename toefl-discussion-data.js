@@ -6983,4 +6983,38 @@ window.TOEFL_DISCUSSIONS = [
       ] },
     ]
   },
+  {
+    no: 205, cat: "Social media & influencers",
+    title: "Should People Share Their Opinions on Controversial Issues Publicly on Social Media?", zh: "該在社群媒體上公開表達對爭議議題的看法嗎？",
+    question: "Should people share their opinions on controversial issues publicly on social media, or is it wiser to discuss them only in private? Why?", questionZh: "人們應該在社群媒體上公開發表自己對爭議性議題的看法，還是只在私下討論比較明智？為什麼？",
+    professor: "This week we are discussing public debate in the digital age. Social media allows anyone to share an opinion on a controversial issue, from politics to animal rights, with thousands of people in seconds. Some people believe that speaking up online is a healthy part of modern democracy. Others have become more careful: they worry about angry replies, damaged friendships, or posts that could be found by a future employer, so they discuss sensitive topics only with people they trust. What is your view? Should people share their opinions on controversial issues publicly on social media, or is it wiser to discuss them only in private?",
+    david: "I think people should speak up online. Social media gives ordinary people a voice that used to belong only to journalists and politicians. If everyone stays silent, only the loudest and most extreme users will be heard. Sharing your view in public also lets you meet people who think differently, which is how we learn.",
+    mary: "I'd rather keep those opinions private. A short post can't explain a complicated issue, so people often misunderstand it and react with anger. And nothing online ever really disappears: a comment you wrote at sixteen can be found years later by a university or an employer. A calm conversation with friends is safer and more useful.",
+    essays: [
+      { side: "David", label: "Essay A — Agree with David", zh: "應該在社群媒體上公開表達意見", rows: [
+        { role: "Position", zh: "表明立場", hints: "I agree with David that 我同意 David 的看法 / controversial issues 爭議性議題 / debate 辯論、討論 / healthy society 健全的社會",
+          sample: "[[I agree with David that]] people should share their views on **controversial issues** publicly, because open **debate** is something every healthy society needs." },
+        { role: "New reason", zh: "補充新理由", hints: "Another important point is that 另一個重點是 / When we know that 當我們知道… / audience 讀者、觀眾 / argument 論點 / check our facts 查證事實 / the opposite side 反方立場",
+          sample: "[[Another important point is that]] writing for a public **audience** makes us think more carefully. [[When we know that]] strangers may question our **argument**, we check our facts, consider the opposite side and choose our words with care, which rarely happens in a private chat with friends who already agree with us." },
+        { role: "Example", zh: "舉例", hints: "For example, 例如 / neighborhood 社區、鄰里 / residents 居民 / discussion 討論 / city council 市議會 / hold a public meeting 召開公聽會",
+          sample: "[[For example,]] last year I posted my opinion about a plan to close a small park in my **neighborhood**. Several **residents** replied with information I had never heard, and our online **discussion** eventually encouraged the city council to hold a public meeting." },
+        { role: "Respond to Mary", zh: "回應對方", hints: "Mary is right that Mary 說得對 / However, the solution is to 然而，解決之道是 / misunderstood 被誤解 / politely 有禮貌地 / responsibly 負責任地 / remain silent 保持沉默",
+          sample: "[[Mary is right that]] posts can be misunderstood and stay online for years. [[However, the solution is to]] write **politely** and **responsibly**, not to remain silent." },
+        { role: "Conclusion", zh: "結論", hints: "For these reasons, 基於這些理由 / speaking up 勇於發聲 / do more good than harm 利大於弊",
+          sample: "[[For these reasons,]] I believe that **speaking up** online [[does more good than harm]]." },
+      ] },
+      { side: "Mary", label: "Essay B — Agree with Mary", zh: "爭議議題私下討論比較明智", rows: [
+        { role: "Position", zh: "表明立場", hints: "I side with Mary because 我支持 Mary，因為 / sensitive 敏感的 / trust 信任 / strangers 陌生人",
+          sample: "[[I side with Mary because]] sensitive opinions are better shared with people we **trust** than with thousands of strangers online." },
+        { role: "New reason", zh: "補充新理由", hints: "On top of that, 除此之外 / reward 獎勵 / outrage 憤怒 / algorithms 演算法 / comment section 留言區 / change one's mind 改變想法",
+          sample: "[[On top of that,]] social media rewards **outrage** rather than understanding. **Algorithms** push the angriest posts to the top, so a public **comment section** quickly turns into a fight in which nobody listens and nobody changes their mind." },
+        { role: "Example", zh: "舉例", hints: "To illustrate, 舉例說明 / school uniform rule 校服規定 / screenshot 截圖 / context 前後文、脈絡 / rude messages 無禮的訊息 / achieve far more 成效大得多",
+          sample: "[[To illustrate,]] my cousin once posted a short comment about a new school uniform rule. Within a day, it had been **screenshotted** and shared without its **context**, and classmates she barely knew were sending her rude messages. She later said that a ten-minute talk with her teacher achieved far more." },
+        { role: "Respond to David", zh: "回應對方", hints: "Although David is right that 雖然 David 說得對 / deserve a voice 應該有發聲的機會 / be not the same as 不等於 / face-to-face 面對面的 / misunderstandings 誤會",
+          sample: "[[Although David is right that]] ordinary people deserve **a voice**, being heard [[is not the same as]] being understood. In a face-to-face conversation, we can ask questions and correct **misunderstandings** immediately." },
+        { role: "Conclusion", zh: "結論", hints: "Therefore, 因此 / in private 私下 / honest conversation 坦誠的對話",
+          sample: "[[Therefore,]] I believe that controversial topics are best discussed **in private**, where honest conversation is still possible." },
+      ] },
+    ]
+  },
 ];
