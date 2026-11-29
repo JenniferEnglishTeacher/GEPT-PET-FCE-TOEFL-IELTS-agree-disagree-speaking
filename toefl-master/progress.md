@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (183)
+## Discussion (188)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -261,6 +261,11 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 181 | Discussion | Work & economy | Is becoming a full-time online content creator, such as a YouTuber, a wise career choice for young people today? Why or why not? 對現在的年輕人來說，成為全職的網路內容創作者（例如 YouTuber）是明智的職涯選擇嗎？為什麼？ (學測講義 Unit 51) | toefl-master/discussion-work-economy.html
 182 | Discussion | Education | Should high schools require all students to take a course on coping with failure and stress, or should students learn these skills through their own experiences? Why? 高中是否應該要求所有學生修一門「面對失敗與壓力」的課程，還是應該讓學生從自己的經驗中學會這些能力？為什麼？ (學測講義 Unit 52) | toefl-master/discussion-education.html
 183 | Discussion | Social media & influencers | Should social media companies be held legally responsible for false information that users post on their platforms? 社群媒體公司應該為使用者在平台上發布的假訊息負法律責任嗎？ | toefl-master/discussion-social-media-influencers.html
+184 | Discussion | Education | Should high schools require every student to complete first-aid and emergency training before graduation? Why or why not? 高中是否應該要求每位學生在畢業前完成急救與緊急應變訓練？為什麼？ (學測講義 Unit 53) | toefl-master/discussion-education.html
+185 | Discussion | Education | When a child wants to quit an activity such as piano lessons or a sports team, should parents insist that the child continue, or should they let the child decide? Why? 當孩子想放棄鋼琴課或運動校隊等活動時，父母應該堅持要孩子繼續，還是讓孩子自己決定？為什麼？ (學測講義 Unit 54) | toefl-master/discussion-education.html
+186 | Discussion | Environment | Should popular tourist destinations, such as famous beaches and islands, limit the number of visitors each day? Why or why not? 熱門觀光景點（例如知名海灘與離島）是否應該限制每日遊客人數？為什麼？ (學測講義 Unit 55) | toefl-master/discussion-environment.html
+187 | Discussion | Technology & AI | Should film studios release new movies on streaming platforms on the same day they open in theaters, or should theaters get the movies first? Why? 電影公司應該讓新片在電影院上映的同一天就上架串流平台，還是應該讓電影院先播？為什麼？ (學測講義 Unit 56) | toefl-master/discussion-technology-ai.html
+188 | Discussion | Environment | Should schools require students to walk or cycle to school instead of being driven? 學校應該規定學生走路或騎腳踏車上學，而不是由家長開車或騎車接送嗎？ | toefl-master/discussion-environment.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
