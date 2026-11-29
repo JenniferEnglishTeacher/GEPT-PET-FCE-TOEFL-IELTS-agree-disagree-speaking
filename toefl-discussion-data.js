@@ -6949,4 +6949,38 @@ window.TOEFL_DISCUSSIONS = [
       ] },
     ]
   },
+  {
+    no: 204, cat: "Technology & AI",
+    title: "Should Tech Companies Be Required to Make Devices Easy to Repair?", zh: "政府應該要求科技公司讓產品容易維修嗎？",
+    question: "Should governments require technology companies to make their devices easy to repair? Why or why not?", questionZh: "政府應該立法要求科技公司讓電子產品容易維修嗎？為什麼？",
+    professor: "This week we are looking at the life cycle of electronic products. When a smartphone or laptop breaks today, repairing it is often difficult: batteries are glued in, spare parts are hard to find, and sometimes only the manufacturer's own shops can open the device. As a result, many people simply buy a new one. Some governments have therefore introduced \"right to repair\" laws, which force companies to sell spare parts and to design products that can be fixed. What is your view? Should governments require technology companies to make their devices easy to repair? Why or why not?",
+    david: "Yes, they should. If I pay a lot of money for a phone, I own it, and I should be able to fix it wherever I like. Right now, replacing a cracked screen can cost almost half the price of a new phone, so people throw away devices that still work. A law would save consumers money and give them real choice.",
+    mary: "I don't think a law is a good idea. Modern devices are thin, light and waterproof precisely because their parts are sealed tightly together. If companies must design everything to be opened easily, products may become thicker and less reliable. Besides, untrained people could damage a device or hurt themselves with a battery. Companies, not governments, should make design decisions.",
+    essays: [
+      { side: "David", label: "Essay A — Agree with David", zh: "政府應要求科技公司讓產品容易維修", rows: [
+        { role: "Position", zh: "表明立場", hints: "I agree with David that 我同意 David 的看法 / device 裝置 / repair 維修",
+          sample: "[[I agree with David that]] governments should require technology companies to make their **devices** easy to **repair**, [[because]] people deserve to keep using what they have paid for." },
+        { role: "New reason", zh: "補充新理由", hints: "Another reason David did not mention is that David 沒有提到的另一個理由是 / electronic waste 電子廢棄物 / battery 電池 / lifespan 使用壽命 / landfill 垃圾掩埋場",
+          sample: "[[Another reason David did not mention is that]] repairable products are better for the environment. Every discarded phone becomes **electronic waste**. If a simple **battery** replacement can add three years to a device's **lifespan**, far less waste ends up in **landfills**." },
+        { role: "Example", zh: "舉例", hints: "Take my own experience as an example 以我自己的經驗為例 / official shop 原廠維修店 / replace 更換 / drawer 抽屜",
+          sample: "[[Take my own experience as an example.]] When my laptop's battery died last year, the **official shop** said it could not be **replaced** and suggested buying a new computer. The laptop was only three years old, yet it ended up in a **drawer**." },
+        { role: "Respond to Mary", zh: "回應對方", hints: "Mary argues that Mary 主張 / However 然而 / water-resistant 防潑水的 / design 設計",
+          sample: "[[Mary argues that]] repairable devices would be less reliable. [[However,]] some brands already sell slim, **water-resistant** phones with replaceable batteries, so good **design** and easy repair can go together." },
+        { role: "Conclusion", zh: "結論", hints: "For these reasons 基於這些理由 / right-to-repair law 維修權法 / consumer 消費者",
+          sample: "[[For these reasons,]] I believe a **right-to-repair law** would benefit both **consumers** and the planet." },
+      ] },
+      { side: "Mary", label: "Essay B — Agree with Mary", zh: "不應立法強制規定產品的維修設計", rows: [
+        { role: "Position", zh: "表明立場", hints: "Personally, I side with Mary 我個人支持 Mary 的看法 / attractive 吸引人的 / design 設計",
+          sample: "[[Personally, I side with Mary.]] Easy repair sounds **attractive**, but governments should not tell technology companies how to **design** their products." },
+        { role: "New reason", zh: "補充新理由", hints: "What Mary did not mention is that Mary 沒有提到的是 / security 安全性 / manual 手冊 / component 零件 / personal data 個人資料",
+          sample: "[[What Mary did not mention is that]] such laws could threaten users' **security**. Phones now hold our bank details, photos and passwords. If every small shop can obtain parts and repair **manuals**, it becomes easier for dishonest people to install fake **components** or steal **personal data**." },
+        { role: "Example", zh: "舉例", hints: "For instance 舉例來說 / street stall 路邊攤 / fingerprint sensor 指紋辨識器 / overheat 過熱",
+          sample: "[[For instance,]] my uncle had his phone screen replaced at a cheap **street stall**. The new screen was a low-quality copy: the **fingerprint sensor** stopped working, and the battery soon began to **overheat**. He ended up paying the manufacturer to fix it properly." },
+        { role: "Respond to David", zh: "回應對方", hints: "David is right that David 說得對 / Even so 即使如此 / competition 競爭 / warranty 保固",
+          sample: "[[David is right that]] official repairs are expensive. [[Even so,]] the solution is more **competition** on price and longer **warranties**, not a law that controls how products are built." },
+        { role: "Conclusion", zh: "結論", hints: "In conclusion 總而言之 / innovation 創新 / safety 安全",
+          sample: "[[In conclusion,]] companies should be encouraged, not forced, to make repair easier, so that **innovation** and **safety** are not sacrificed." },
+      ] },
+    ]
+  },
 ];
