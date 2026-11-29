@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (201)
+## Discussion (202)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -279,6 +279,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 199 | Discussion | Education | Should governments use international test rankings, such as PISA, as the main guide when they reform their education systems? Why or why not? 政府在改革教育制度時，應該以 PISA 等國際測驗排名作為主要依據嗎？為什麼？ (學測講義 Unit 65) | toefl-master/discussion-education.html
 200 | Discussion | Work & economy | Should companies switch to a four-day working week with the same pay, or should they keep the traditional five-day week? Why? 公司應該改為薪水不變的四天工作週，還是維持傳統的五天工作週？為什麼？ (學測講義 Unit 66) | toefl-master/discussion-work-economy.html
 201 | Discussion | Health & lifestyle | Are advances in medical technology the main reason why people are living longer today? 醫療科技的進步是現代人壽命延長的主要原因嗎？ | toefl-master/discussion-health-lifestyle.html
+202 | Discussion | Ethics & culture | Should governments spend public money to keep endangered local languages alive? Why or why not? 政府應該花費公帑來保存瀕臨消失的本土語言嗎？為什麼？ | toefl-master/discussion-ethics-culture.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.

@@ -6881,4 +6881,38 @@ window.TOEFL_DISCUSSIONS = [
       ] },
     ]
   },
+  {
+    no: 202, cat: "Ethics & culture",
+    title: "Should Governments Spend Public Money to Save Endangered Languages?", zh: "政府應該花公帑搶救瀕危語言嗎？",
+    question: "Should governments spend public money to keep endangered local languages alive? Why or why not?", questionZh: "政府應該花費公帑來保存瀕臨消失的本土語言嗎？為什麼？",
+    professor: "This week we are looking at cultural heritage. Linguists estimate that about half of the world's roughly 7,000 languages may disappear by the end of this century, as young people switch to national or global languages. Some governments now pay for classes, television channels, and teacher training to keep small local languages alive. Supporters see this as protecting a culture's memory. Critics say the money would do more good elsewhere and that languages naturally come and go. What do you think? Should governments spend public money to keep endangered local languages alive? Why or why not?",
+    david: "Yes, they should. A language carries a community's stories, songs, and knowledge of the land, and once the last speakers die, all of that is lost forever. Families alone cannot save a language when school, work, and the media all use another one. Only governments have the resources to train teachers and fund programs on a large scale.",
+    mary: "I don't think so. Public budgets are limited, and hospitals, housing, and schools need the money more urgently. Besides, a language survives only if people choose to use it at home, and no government program can force that. Children's time is better spent on languages that will help them find jobs later.",
+    essays: [
+      { side: "David", label: "Essay A — Agree with David", zh: "政府應該出錢保存瀕危語言", rows: [
+        { role: "Position", zh: "表明立場", hints: "I agree with David that 我同意 David 的看法 / endangered language 瀕危語言 / heritage 文化遺產",
+          sample: "[[I agree with David that]] governments should invest public money in keeping **endangered languages** alive, [[because]] a language is a precious part of a nation's **heritage**." },
+        { role: "New reason", zh: "補充新理由", hints: "Another reason David did not mention is that David 沒有提到的另一個理由是 / mother tongue 母語 / identity 認同 / roots 根源",
+          sample: "[[Another reason David did not mention is that]] speaking a **mother tongue** strengthens young people's sense of **identity**. When children can talk with their grandparents in the family's own language, they feel closer to their **roots** and prouder of where they come from." },
+        { role: "Example", zh: "舉例", hints: "Take my cousin as an example 以我表妹為例 / government-funded 政府出資的 / immersion class 沉浸式課程 / storytelling contest 說故事比賽",
+          sample: "[[Take my cousin as an example.]] She joined a **government-funded** Hakka **immersion class** in elementary school. Before that, she could barely understand our grandmother. Now they chat for hours, and she has even won a **storytelling contest**." },
+        { role: "Respond to Mary", zh: "回應對方", hints: "Mary argues that Mary 主張 / However 然而 / fraction 一小部分 / die out 消失、滅絕",
+          sample: "[[Mary argues that]] the money is needed elsewhere. [[However,]] language programs cost only a tiny **fraction** of the national budget, while a language that **dies out** can never be bought back." },
+        { role: "Conclusion", zh: "結論", hints: "For these reasons 基於這些理由 / wise use 明智的運用 / generations to come 未來的世世代代",
+          sample: "[[For these reasons,]] I believe saving local languages is a **wise use** of public money that will benefit **generations to come**." },
+      ] },
+      { side: "Mary", label: "Essay B — Agree with Mary", zh: "保存語言不該靠政府花公帑", rows: [
+        { role: "Position", zh: "表明立場", hints: "Personally, I side with Mary 我個人支持 Mary 的看法 / taxpayers' money 納稅人的錢 / revive 復興",
+          sample: "[[Personally, I side with Mary.]] Although endangered languages are valuable, I do not think **taxpayers' money** is the right tool for **reviving** them." },
+        { role: "New reason", zh: "補充新理由", hints: "What Mary did not mention is that Mary 沒有提到的是 / school subject 學校科目 / memorize 背誦 / daily life 日常生活",
+          sample: "[[What Mary did not mention is that]] government programs often turn a living language into just another **school subject**. Students **memorize** word lists for tests and forget them afterwards. A language stays alive only when people need it in **daily life**, and classroom hours cannot create that need." },
+        { role: "Example", zh: "舉例", hints: "For instance 舉例來說 / compulsory 必修的 / hold a conversation 進行對話 / Mandarin 國語、華語",
+          sample: "[[For instance,]] we had one **compulsory** Taiwanese lesson a week throughout elementary school. Yet almost none of my classmates can **hold** a **conversation** in it today, because we all switched back to **Mandarin** the moment the bell rang." },
+        { role: "Respond to David", zh: "回應對方", hints: "David is right that David 說得對 / Even so 即使如此 / volunteer 志工 / pass on 傳承",
+          sample: "[[David is right that]] families cannot do everything alone. [[Even so,]] **volunteers**, community groups, and free online videos can **pass on** a language at very little public cost." },
+        { role: "Conclusion", zh: "結論", hints: "In conclusion 總而言之 / community 社群 / public funds 公共經費 / urgent 迫切的",
+          sample: "[[In conclusion,]] governments should leave languages to the **communities** that love them and spend limited **public funds** on more **urgent** needs." },
+      ] },
+    ]
+  },
 ];
