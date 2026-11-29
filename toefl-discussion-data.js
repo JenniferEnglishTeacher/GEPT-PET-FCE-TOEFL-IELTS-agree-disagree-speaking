@@ -6915,4 +6915,38 @@ window.TOEFL_DISCUSSIONS = [
       ] },
     ]
   },
+  {
+    no: 203, cat: "Education",
+    title: "Should Student Evaluations Affect Teachers' Pay and Promotion?", zh: "學生的教學評鑑應該影響教師的薪資與升遷嗎？",
+    question: "Should students' evaluations of their teachers play a part in decisions about teachers' pay and promotion? Why or why not?", questionZh: "學生對教師的教學評鑑，應該成為決定教師薪資與升遷的依據之一嗎？為什麼？",
+    professor: "Today we are discussing how teachers should be assessed. Many universities, and a growing number of high schools, ask students to fill in a survey about each teacher at the end of the term. In some places, the results are simply given to the teacher as feedback. In others, they help to decide who gets a pay rise or a promotion. Supporters say students know best what happens in the classroom, while critics say teenagers are not qualified to judge. What do you think? Should student evaluations play a part in decisions about teachers' pay and promotion? Why or why not?",
+    david: "Yes, I think they should. Students spend hundreds of hours with a teacher every year, so they see far more than a principal who visits one lesson. If evaluations have real consequences, teachers will prepare their lessons more carefully and listen to their students. In most other jobs, people are judged by those they serve, and teaching should be no different.",
+    mary: "I disagree. Many students give high scores to teachers who are funny or who give easy grades, not to those who teach well. A strict teacher who pushes students to work hard may be punished for doing a good job. Surveys are useful as private feedback, but pay and promotion should depend on professional judgment.",
+    essays: [
+      { side: "David", label: "Essay A — Agree with David", zh: "學生評鑑應納入教師薪資與升遷的考量", rows: [
+        { role: "Position", zh: "表明立場", hints: "I agree with David that 我同意 David 的看法 / evaluation 評鑑 / promotion 升遷",
+          sample: "[[I agree with David that]] student **evaluations** should count when schools decide on teachers' pay and **promotion**, [[because]] students are the ones who experience the teaching every day." },
+        { role: "New reason", zh: "補充新理由", hints: "Another reason David did not mention is that David 沒有提到的另一個理由是 / early warning 早期警訊 / anonymous 匿名的 / unprepared 沒有準備的",
+          sample: "[[Another reason David did not mention is that]] evaluations give schools an **early warning**. A principal may not learn for years that a teacher arrives **unprepared** or treats students unfairly, but an **anonymous** survey can reveal such problems within one term." },
+        { role: "Example", zh: "舉例", hints: "Take my own school as an example 以我自己的學校為例 / annual review 年度考核 / experiment 實驗 / class average 班級平均",
+          sample: "[[Take my own school as an example.]] Our physics teacher used to read aloud from his slides. After the survey results began to count towards his **annual review**, he added **experiments**, and our **class average** rose by ten points." },
+        { role: "Respond to Mary", zh: "回應對方", hints: "Mary argues that Mary 主張 / However 然而 / well-designed 設計良好的 / popularity 受歡迎的程度",
+          sample: "[[Mary argues that]] students simply reward easy teachers. [[However,]] **well-designed** surveys ask specific questions, such as whether the teacher explains clearly, so **popularity** alone cannot produce a high score." },
+        { role: "Conclusion", zh: "結論", hints: "For these reasons 基於這些理由 / factor 因素 / reward 獎勵",
+          sample: "[[For these reasons,]] I believe student evaluations should be one **factor**, though not the only one, in **rewarding** good teachers." },
+      ] },
+      { side: "Mary", label: "Essay B — Agree with Mary", zh: "學生評鑑不應影響教師的薪資與升遷", rows: [
+        { role: "Position", zh: "表明立場", hints: "Personally, I side with Mary 我個人支持 Mary 的看法 / feedback 回饋意見 / salary 薪資",
+          sample: "[[Personally, I side with Mary.]] Student surveys are helpful as **feedback**, but I do not think they should influence teachers' **salaries** or careers." },
+        { role: "New reason", zh: "補充新理由", hints: "What Mary did not mention is that Mary 沒有提到的是 / income 收入 / grade inflation 分數膨脹 / harm 傷害",
+          sample: "[[What Mary did not mention is that]] linking surveys to pay changes how teachers behave. To protect their **income**, some will give higher grades, set less homework and avoid difficult topics. This **grade inflation** **harms** the very students the system is supposed to help." },
+        { role: "Example", zh: "舉例", hints: "For instance 舉例來說 / contract 合約、聘約 / demanding 要求很高的 / graduate 畢業生",
+          sample: "[[For instance,]] my cousin's university uses evaluations to decide which lecturers keep their **contracts**. One lecturer set **demanding** writing assignments, received low scores and was replaced. Yet **graduates** later said his course had prepared them best for work." },
+        { role: "Respond to David", zh: "回應對方", hints: "David is right that David 說得對 / Even so 即使如此 / judge 評斷 / in the long run 長遠來看",
+          sample: "[[David is right that]] students see more lessons than any principal. [[Even so,]] seeing a lesson is different from **judging** it, since teenagers cannot always tell what will benefit them **in the long run**." },
+        { role: "Conclusion", zh: "結論", hints: "In conclusion 總而言之 / private advice 私下的建議 / professional judgment 專業判斷",
+          sample: "[[In conclusion,]] evaluations should remain **private advice** for teachers, while pay and promotion should rest on **professional judgment**." },
+      ] },
+    ]
+  },
 ];
