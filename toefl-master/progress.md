@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (178)
+## Discussion (183)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -256,6 +256,11 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 176 | Discussion | Education | Should high schools require every student to join at least one club or after-school activity? Why or why not? 高中是否應該要求每位學生至少參加一個社團或課後活動？為什麼？ (學測講義 Unit 47) | toefl-master/discussion-education.html
 177 | Discussion | Education | When schools give awards to students, should they mainly reward results, such as winning competitions and getting top grades, or mainly reward effort and improvement? Why? 學校頒獎給學生時，應該主要獎勵成果（例如比賽得名、成績頂尖），還是主要獎勵努力與進步？為什麼？ (學測講義 Unit 48) | toefl-master/discussion-education.html
 178 | Discussion | Technology & AI | Should children under twelve be allowed to have their own smartphones? 十二歲以下的兒童應該可以擁有自己的智慧型手機嗎？ | toefl-master/discussion-technology-ai.html
+179 | Discussion | Social media & influencers | Should teachers encourage students to post their creative work, such as drawings, music, or videos, on public social media platforms? Why or why not? 老師是否應該鼓勵學生把自己的創作（例如畫作、音樂或影片）公開發表在社群平台上？為什麼？ (學測講義 Unit 49) | toefl-master/discussion-social-media-influencers.html
+180 | Discussion | Government & society | Should cities keep special priority seats on buses and trains, or should they remove them and ask passengers to offer any seat to those in need? Why? 城市應該在公車和捷運上保留博愛座，還是取消博愛座、改為請乘客把任何座位讓給有需要的人？為什麼？ (學測講義 Unit 50) | toefl-master/discussion-government-society.html
+181 | Discussion | Work & economy | Is becoming a full-time online content creator, such as a YouTuber, a wise career choice for young people today? Why or why not? 對現在的年輕人來說，成為全職的網路內容創作者（例如 YouTuber）是明智的職涯選擇嗎？為什麼？ (學測講義 Unit 51) | toefl-master/discussion-work-economy.html
+182 | Discussion | Education | Should high schools require all students to take a course on coping with failure and stress, or should students learn these skills through their own experiences? Why? 高中是否應該要求所有學生修一門「面對失敗與壓力」的課程，還是應該讓學生從自己的經驗中學會這些能力？為什麼？ (學測講義 Unit 52) | toefl-master/discussion-education.html
+183 | Discussion | Social media & influencers | Should social media companies be held legally responsible for false information that users post on their platforms? 社群媒體公司應該為使用者在平台上發布的假訊息負法律責任嗎？ | toefl-master/discussion-social-media-influencers.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
