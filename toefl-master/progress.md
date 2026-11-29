@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (168)
+## Discussion (173)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -246,6 +246,11 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 166 | Discussion | Government & society | Should the voting age for national elections be lowered to sixteen? 全國性選舉的投票年齡是否應該降到 16 歲？ (學測講義 Unit 39) | toefl-master/discussion-government-society.html
 167 | Discussion | Social media & influencers | Should governments ban children and teenagers under sixteen from using social media platforms? 政府是否應該禁止 16 歲以下的兒童與青少年使用社群媒體平台？ (學測講義 Unit 40) | toefl-master/discussion-social-media-influencers.html
 168 | Discussion | Ethics & culture | Do adult children have a moral duty to care for their elderly parents at home rather than move them into a nursing home? 成年子女有道德義務在家照顧年邁的父母，而不是把他們送進安養院嗎？ | toefl-master/discussion-ethics-culture.html
+169 | Discussion | Ethics & culture | Who should be mainly responsible for preventing social media addiction: the users themselves, or the companies that design the apps? Why? 防止社群媒體成癮，主要應該由誰負責：使用者自己，還是設計 App 的公司？為什麼？ (學測講義 Unit 41) | toefl-master/discussion-ethics-culture.html
+170 | Discussion | Government & society | Should cities install many more automated cameras to catch and fine drivers who speed, run red lights, or use their phones? Why or why not? 城市是否應該裝設更多自動攝影機，抓拍並開罰超速、闖紅燈或使用手機的駕駛？為什麼？ (學測講義 Unit 42) | toefl-master/discussion-government-society.html
+171 | Discussion | Technology & AI | Will AI chatbots such as ChatGPT make students better thinkers or worse thinkers? Explain your view. 像 ChatGPT 這樣的 AI 聊天機器人，會讓學生成為更好的思考者，還是更差的思考者？請說明你的看法。 (學測講義 Unit 43) | toefl-master/discussion-technology-ai.html
+172 | Discussion | Health & lifestyle | For a young person traveling abroad for the first time, which is better: traveling independently or joining an organized group tour? Why? 對第一次出國旅行的年輕人來說，哪一種比較好：自助旅行，還是參加有組織的旅行團？為什麼？ (學測講義 Unit 44) | toefl-master/discussion-health-lifestyle.html
+173 | Discussion | Education | Should high school students be allowed to choose all of their own courses freely instead of following a fixed curriculum? 高中生應該可以自由選擇所有要修的課程，而不是照著固定的課表上課嗎？ | toefl-master/discussion-education.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
