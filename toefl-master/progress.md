@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (193)
+## Discussion (198)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -271,6 +271,11 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 191 | Discussion | Education | Should high school students be allowed to vote on important school policies, such as dress codes or phone rules, or should these decisions be left to teachers and principals? Why? 高中生應該可以對服裝、手機規定等重要校規投票，還是這些決定應該交給老師和校長？為什麼？ (學測講義 Unit 59) | toefl-master/discussion-education.html
 192 | Discussion | Government & society | Should social media and job websites be legally responsible when users are cheated by fake job ads on their platforms, or is it mainly the job seeker's responsibility to stay alert? Why? 當使用者被平台上的假求職廣告欺騙時，社群媒體和求職網站應該負法律責任，還是主要是求職者自己要提高警覺？為什麼？ (學測講義 Unit 60) | toefl-master/discussion-government-society.html
 193 | Discussion | Work & economy | Should the law give employees the right to ignore work messages outside working hours? 法律應該保障員工在下班時間不回覆工作訊息的權利嗎？ | toefl-master/discussion-work-economy.html
+194 | Discussion | Social media & influencers | Should schools have the right to punish students for cyberbullying that happens outside school hours, such as posts made at home on weekends? Why or why not? 學校是否有權懲處學生在校外時間（例如週末在家發文）所做的網路霸凌？為什麼？ (學測講義 Unit 61) | toefl-master/discussion-social-media-influencers.html
+195 | Discussion | Work & economy | Should governments require all online shops to offer free returns, or should shops be allowed to charge customers for returning items? Why? 政府應該要求所有網路商店提供免費退貨，還是應允許商店向顧客收取退貨費用？為什麼？ (學測講義 Unit 62) | toefl-master/discussion-work-economy.html
+196 | Discussion | Education | When students complete a group project, should all members receive the same grade, or should each student be graded individually? Why? 學生完成小組作業時，全組成員應該拿同樣的分數，還是應該個別評分？為什麼？ (學測講義 Unit 63) | toefl-master/discussion-education.html
+197 | Discussion | Environment | Should popular tourist destinations limit the number of visitors who can come each day, even if it reduces tourism income? Why or why not? 熱門觀光地是否應該限制每天的遊客人數，即使這會減少觀光收入？為什麼？ (學測講義 Unit 64) | toefl-master/discussion-environment.html
+198 | Discussion | Government & society | Should citizens be allowed to vote online in national elections? 應該讓公民在全國性選舉中透過網路投票嗎？ | toefl-master/discussion-government-society.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
