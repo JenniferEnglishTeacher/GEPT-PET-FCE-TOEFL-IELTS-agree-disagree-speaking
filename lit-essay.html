@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Literature Analysis Essays (Poems) | Jennifer Chen's Speaking &amp; Writing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="speaking-extra.css">
+    <link rel="stylesheet" href="sw-pages.css">
+    <style>
+      .le-group { margin: 14px 0 4px; padding: 6px 18px; font-size: 12.5px; font-weight: 800; color: #6d2e5a; letter-spacing: .01em; border-left: 4px solid #6d2e5a; background: #faf3f8; }
+      .le-filter { display: block; margin: 0 18px 10px; }
+      .le-filter select { width: 100%; padding: 8px 10px; border: 1px solid #c9d6d6; border-radius: 8px; font: inherit; font-size: 14px; background: #fff; }
+      .le-docs { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 4px; }
+      .le-doc { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 10px; font-weight: 800; font-size: 15px; text-decoration: none; border: 2px solid #6d2e5a; color: #6d2e5a; background: #fff; }
+      .le-doc.main { background: #6d2e5a; color: #fff; }
+      .le-doc small { font-weight: 600; opacity: .85; }
+      .le-doc { flex-wrap: wrap; max-width: 100%; box-sizing: border-box; }
+      .sw-main { min-width: 0; }
+      .le-nodoc { color: var(--muted); font-size: 14px; }
+      .le-q { margin-top: 12px; }
+      .le-q small { display: block; color: var(--muted); margin-top: 4px; }
+      .le-tw { margin: 8px 0 0; font-size: 14px; color: #8b1a1a; }
+      .le-poem { columns: 2 340px; column-gap: 28px; }
+      .le-poem p { margin: 0 0 6px; break-inside: avoid; font-size: 15.5px; line-height: 1.5; }
+      .le-poem .n { display: inline-block; width: 2.2em; color: #9aa; font-size: 12px; }
+      .le-poem .zh { display: block; margin-left: 2.2em; color: #777; font-size: 13px; }
+      .le-poem .sec { font-weight: 800; color: #6d2e5a; margin-top: 10px; font-size: 13.5px; }
+      .le-poem .gl { color: #8a8a8a; font-size: 12px; }
+      .le-plan td, .le-plan th { font-size: 14px; }
+      .le-plan td:first-child { white-space: nowrap; font-weight: 800; color: #6d2e5a; }
+      .le-grid { table-layout: fixed; }
+      .le-grid th:nth-child(1) { background: #6d2e5a; width: 24%; }
+      .le-grid th:nth-child(3) { width: 38%; }
+      .le-grid th:nth-child(3) { background: #8a5a00; }
+      .le-grid td:nth-child(1) { width: 24%; }
+      .le-grid td:nth-child(1) b { color: #6d2e5a; }
+      .le-grid td:nth-child(1) i { display: block; margin-top: 6px; font-size: 13px; color: #5d5d66; font-style: normal; }
+      .le-grid td:nth-child(1) i::before { content: "✎ "; }
+      .le-grid.hide-hints td:nth-child(1) i { display: none; }
+      .le-grid td:nth-child(2) { color: #222; font-size: 15px; line-height: 1.65; }
+      .le-grid td:nth-child(2) strong { color: #0b5e61; }
+      .le-grid td:nth-child(2) .th { color: #b4232a; font-weight: 700; }
+      .le-grid td:nth-child(2) .zh { display: block; margin-top: 4px; font-size: 13px; color: #888; }
+      .le-grid.hide-zh td:nth-child(2) .zh { display: none; }
+      .le-grid.hide-col2 td:nth-child(2) { color: transparent; background: repeating-linear-gradient(135deg,#f1f5f5,#f1f5f5 6px,#e6efee 6px,#e6efee 12px) !important; }
+      .le-grid.hide-col2 td:nth-child(2) * { color: transparent !important; }
+      .le-grid td:nth-child(3) { padding: 6px; background: #fffdf5 !important; width: 38%; }
+      .le-grid textarea { box-sizing: border-box; display: block; width: 100%; min-height: 84px; border: 1px dashed #c9b98a; border-radius: 6px; padding: 8px 10px; font: inherit; font-size: 15px; line-height: 1.55; resize: vertical; background: transparent; color: #222; margin: 0; }
+      .le-grid textarea:focus { outline: 2px solid #6d2e5a; border-style: solid; background: #fff; }
+      .le-grid tr.le-para td { background: #f6eef4 !important; border-top: 3px solid #6d2e5a; padding: 10px 12px; }
+      .le-para-h { font-weight: 800; color: #6d2e5a; font-size: 15.5px; }
+      .le-mm { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+      .le-mm span { background: #fff; border: 1px solid #e2cfdc; border-radius: 999px; padding: 2px 10px; font-size: 13px; }
+      .le-mm span.q { border-color: #c9d6e2; color: #1d4f8a; }
+      .le-mm span.t { border-color: #f0c4c4; color: #b4232a; font-weight: 700; }
+      .le-legend { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
+      .le-legend strong { color: #0b5e61; } .le-legend .th { color: #b4232a; font-weight: 700; }
+      #essayHost p { margin: 0 0 12px; }
+      @media (max-width: 760px) {
+        .le-grid, .le-grid tbody, .le-grid tr, .le-grid td { display: block; width: 100% !important; box-sizing: border-box; }
+        .le-grid thead { display: none; }
+        .le-grid tr { border-bottom: 2px solid #e2cfdc; }
+        .le-grid td { border: 0; }
+        .le-plan { font-size: 13px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell sw-two">
+      <aside class="question-sidebar" aria-label="Poems">
+        <div class="sidebar-head">
+          <div>
+            <p class="eyebrow">Poetry · T-PEAL + SALES · about 800 words</p>
+            <h1>Literature Analysis Essays 文學分析寫作</h1>
+            <a class="dash-link" href="dashboard.html" style="margin-top:8px">&larr; Dashboard</a>
+          </div>
+          <span class="count-pill" id="countPill">0</span>
+        </div>
+        <label class="search-box"><span>Search</span><input id="searchInput" type="search" placeholder="Dickinson, war, social media…" autocomplete="off"></label>
+        <label class="le-filter"><select id="themeSelect" aria-label="Theme"><option value="">All themes 全部主題</option></select></label>
+        <div id="topicList" class="question-list"></div>
+      </aside>
+
+      <main class="sw-main">
+        <p class="eyebrow" id="topicMeta"></p>
+        <h2 id="topicTitle"></h2>
+        <div class="le-docs" id="docHost"></div>
+        <div class="sw-prompt le-q" id="topicPrompt"></div>
+        <p class="le-tw" id="themeWords"></p>
+        <p class="sw-sub" style="margin:10px 0 0">Step 1 — open the <b>teacher's analysis doc</b> and read the poem. Step 2 — study the <b>essay plan</b>. Step 3 — write row by row in column 3: use the <b>✎ idea</b> in column 1 and borrow the <b>bold sentence patterns</b> from the sample in column 2. Step 4 — join your rows into one essay and check it.</p>
+
+        <section class="sw-section">
+          <h3><span>Poem 原文與翻譯</span><span><button id="poemButton" class="small-button" type="button">Show</button></span></h3>
+          <div id="poemHost" hidden></div>
+        </section>
+
+        <section class="sw-section">
+          <h3><span>1. Essay Plan 心智圖 <small style="color:var(--muted);font-weight:600">(from the sample essay)</small></span></h3>
+          <div class="sw-table-wrap">
+            <table class="sw-grid le-plan" id="plan">
+              <thead><tr><th>Paragraph</th><th>Focus 重點</th><th>Topic sentence 主題句</th><th>Evidence 引證</th><th>Key words 主題字</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="sw-section">
+          <h3><span>2. Writing Grid 寫作表</span>
+            <span><button id="hideHints" class="small-button" type="button">Hide ✎ ideas</button> <button id="hideZh" class="small-button" type="button">Show 中文</button> <button id="hideCol2" class="small-button" type="button">Hide Column 2</button></span></h3>
+          <p class="le-legend">Column 2: <strong>bold = reusable sentence pattern 句型</strong> · <span class="th">red = theme word 主題字</span></p>
+          <div class="sw-table-wrap">
+            <table class="sw-grid le-grid hide-zh" id="grid">
+              <thead><tr><th>Mind map 心智圖 · ✎ idea</th><th>Sample essay 範文</th><th>My writing 我的寫作</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <div class="sw-actions" style="margin-top:10px">
+            <button id="buildButton" class="small-button primary-action" type="button">&#11015; Put my sentences into one essay</button>
+          </div>
+        </section>
+
+        <section class="sw-section">
+          <h3><span>Sample Essay 範文 <small id="essayWords" style="color:var(--muted);font-weight:600"></small></span>
+            <span><button id="essayButton" class="small-button" type="button">Show</button> <button id="listenButton" class="small-button" type="button">&#128264; Listen</button></span></h3>
+          <div id="essayHost" hidden></div>
+        </section>
+
+        <section class="sw-section sw-your-turn">
+          <h3><span>My Essay 我的作文</span><span id="timerHost"></span></h3>
+          <textarea id="writeBox" class="sw-write" spellcheck="true" placeholder="In this poem, … employs … to illustrate that … (saved automatically on this device)"></textarea>
+          <div class="sw-meta"><span id="saveStatus">Aim for about 800 words · 6 paragraphs (introduction, 4 body paragraphs, conclusion)</span><span id="wordCount">0 words</span></div>
+          <div class="sw-actions">
+            <button id="reviewButton" class="small-button primary-action" type="button">&#9989; Check My Writing</button>
+            <button id="aiButton" class="small-button" type="button">&#129302; Copy for AI Feedback</button>
+            <button id="clearButton" class="small-button" type="button">Clear</button>
+          </div>
+          <div id="feedback" class="sw-feedback" hidden></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="lit-essay-data.js"></script>
+    <script src="speaking-kit.js?v=20261125ot"></script>
+    <script src="writing-kit.js"></script>
+    <script src="lit-essay.js"></script>
+    <script>window.RewardGamesConfig=Object.assign({quietBadge:true},window.RewardGamesConfig||{})</script>
+    <script src="typing-hook.js?v=20261129-1" defer></script>
+    <script src="/high-school-blank-translation-quiz/typing-trainer.js?v=20261129-1" defer></script>
+    <script src="/high-school-blank-translation-quiz/reward-games.js?v=20261129-2" defer></script>
+  </body>
+</html>
