@@ -43,8 +43,12 @@
       .le-grid td:nth-child(2) .th { color: #b4232a; font-weight: 700; }
       .le-grid td:nth-child(2) .zh { display: block; margin-top: 4px; font-size: 13px; color: #888; }
       .le-grid.hide-zh td:nth-child(2) .zh { display: none; }
-      .le-grid.hide-col2 td:nth-child(2) { color: transparent; background: repeating-linear-gradient(135deg,#f1f5f5,#f1f5f5 6px,#e6efee 6px,#e6efee 12px) !important; }
-      .le-grid.hide-col2 td:nth-child(2) * { color: transparent !important; }
+      .le-grid.hide-col2 th:nth-child(2), .le-grid.hide-col2 td:nth-child(2) { display: none; }
+      .le-grid.hide-col2 { table-layout: auto; }
+      .le-grid.hide-col2 th:nth-child(1), .le-grid.hide-col2 td:nth-child(1) { width: 34%; } .le-grid.hide-col2 th:nth-child(3), .le-grid.hide-col2 td:nth-child(3) { width: 66%; }
+      .le-grid td:nth-child(1) .kw { display: block; margin-top: 6px; font-size: 13.5px; color: #1d4f8a; font-weight: 600; line-height: 1.5; }
+      .le-grid td:nth-child(1) .kw::before { content: "🔑 "; }
+      .le-grid.hide-hints td:nth-child(1) .kw { display: none; }
       .le-grid td:nth-child(3) { padding: 6px; background: #fffdf5 !important; width: 38%; }
       .le-grid textarea { box-sizing: border-box; display: block; width: 100%; min-height: 84px; border: 1px dashed #c9b98a; border-radius: 6px; padding: 8px 10px; font: inherit; font-size: 15px; line-height: 1.55; resize: vertical; background: transparent; color: #222; margin: 0; }
       .le-grid textarea:focus { outline: 2px solid #6d2e5a; border-style: solid; background: #fff; }
@@ -88,7 +92,7 @@
         <div class="le-docs" id="docHost"></div>
         <div class="sw-prompt le-q" id="topicPrompt"></div>
         <p class="le-tw" id="themeWords"></p>
-        <p class="sw-sub" style="margin:10px 0 0">Step 1 — open the <b>teacher's analysis doc</b> and read the poem. Step 2 — study the <b>essay plan</b>. Step 3 — write row by row in column 3: use the <b>✎ idea</b> in column 1 and borrow the <b>bold sentence patterns</b> from the sample in column 2. Step 4 — join your rows into one essay and check it.</p>
+        <p class="sw-sub" style="margin:10px 0 0">Step 1 — open the <b>teacher's analysis doc</b> and read the poem. Step 2 — study the <b>essay plan</b>. Step 3 — write row by row in column 3: use the <b>🔑 key words</b> and <b>✎ idea</b> in column 1 and borrow the <b>bold sentence patterns</b> from the sample in column 2 (click <b>Hide sample</b> to write without it). Step 4 — join your rows into one essay and check it.</p>
 
         <section class="sw-section">
           <h3><span>Poem 原文與翻譯</span><span><button id="poemButton" class="small-button" type="button">Show</button></span></h3>
@@ -107,11 +111,11 @@
 
         <section class="sw-section">
           <h3><span>2. Writing Grid 寫作表</span>
-            <span><button id="hideHints" class="small-button" type="button">Hide ✎ ideas</button> <button id="hideZh" class="small-button" type="button">Show 中文</button> <button id="hideCol2" class="small-button" type="button">Hide Column 2</button></span></h3>
+            <span><button id="hideHints" class="small-button" type="button">Hide 🔑 ✎ hints</button> <button id="hideZh" class="small-button" type="button">Show 中文</button> <button id="hideCol2" class="small-button" type="button">Hide sample 隱藏範文</button></span></h3>
           <p class="le-legend">Column 2: <strong>bold = reusable sentence pattern 句型</strong> · <span class="th">red = theme word 主題字</span></p>
           <div class="sw-table-wrap">
             <table class="sw-grid le-grid hide-zh" id="grid">
-              <thead><tr><th>Mind map 心智圖 · ✎ idea</th><th>Sample essay 範文</th><th>My writing 我的寫作</th></tr></thead>
+              <thead><tr><th>Mind map 心智圖 · 🔑 key words · ✎ idea</th><th>Sample essay 範文</th><th>My writing 我的寫作</th></tr></thead>
               <tbody></tbody>
             </table>
           </div>

@@ -16,6 +16,15 @@ const rich = s => esc(String(s || "")).replace(/\^\^(.+?)\^\^/g, "<strong>$1</st
 const docUrl = id => `https://docs.google.com/document/d/${id}/edit`;
 const quotes = s => (plain(s).match(/“[^”]{3,}”(?:\s*\((?:lines?|l\.)[^)]*\))?/g) || []);
 const themes = s => [...String(s || "").matchAll(/!!(.+?)!!/g)].map(m => m[1]);
+const STOP = new Set("a an the this that these those it its he she they his her their them we our us you your i my me of to in on at by for with and or but as is are was were be been being not no so than then there here which who whom what when where how why also very more most such each every one".split(" "));
+// English key words = the content words of the sample sentence (everything outside the ^^sentence patterns^^)
+function keyWords(en, kind) {
+  if (kind === "evidence") { const q = quotes(en)[0]; if (q) return q; }
+  const chunks = String(en || "").split(/\^\^.*?\^\^/).map(c => plain(c).replace(/“[^”]*”/g, m => m.length > 40 ? "" : m)
+    .replace(/^[\s,.;:!?()—–-]+|[\s,.;:!?()—–-]+$/g, "").replace(/^(the|a|an|that|this|these|their|his|her|its)\s+/i, "").trim())
+    .filter(c => c && !c.split(/\s+/).every(w => STOP.has(w.toLowerCase().replace(/[^a-z’']/g, ""))));
+  return [...new Set(chunks)].join(" · ");
+}
 const cleanHead = h => String(h).replace(/^Body\s*\d+\s*[—-]\s*/, "");
 let poem = POEMS[0], spans = [], stopListen = null, timerApi = null;
 
@@ -90,7 +99,8 @@ function select(id) {
       const q = r[0] === "evidence" ? quotes(r[2])[0] : "";
       const idea = q ? `${q}  ·  ${r[3]}` : r[3];
       const k = i++;
-      return `<tr><td><b>${esc(en)}</b><small>${esc(zh)}</small><i>${esc(idea)}</i></td>
+      const kw = keyWords(r[2], r[0]);
+      return `<tr><td><b>${esc(en)}</b><small>${esc(zh)}</small>${kw && kw !== q ? `<span class="kw">${esc(kw)}</span>` : ""}<i>${esc(idea)}</i></td>
         <td>${rich(r[2])}<span class="zh">${esc(r[3])}</span></td>
         <td><textarea data-row="${k}" aria-label="${esc(en)} — my sentence" placeholder="Your ${esc(en.replace(/^[A-Z] – /, "").toLowerCase())}…">${esc(mine[k] || "")}</textarea></td></tr>`;
     }).join("");
@@ -135,9 +145,9 @@ $("reviewButton").addEventListener("click", () => W.renderReview($("feedback"), 
 const toggle = (btn, cls, on, off) => $(btn).addEventListener("click", () => {
   const g = $("grid"); g.classList.toggle(cls); $(btn).textContent = g.classList.contains(cls) ? on : off;
 });
-toggle("hideHints", "hide-hints", "Show ✎ ideas", "Hide ✎ ideas");
+toggle("hideHints", "hide-hints", "Show 🔑 ✎ hints", "Hide 🔑 ✎ hints");
 toggle("hideZh", "hide-zh", "Show 中文", "Hide 中文");  // starts hidden: column 1 already gives the Chinese idea
-toggle("hideCol2", "hide-col2", "Show Column 2", "Hide Column 2");
+toggle("hideCol2", "hide-col2", "Show sample 顯示範文", "Hide sample 隱藏範文");
 $("poemButton").addEventListener("click", () => { const h = $("poemHost"); h.hidden = !h.hidden; $("poemButton").textContent = h.hidden ? "Show" : "Hide"; });
 $("essayButton").addEventListener("click", () => { const h = $("essayHost"); h.hidden = !h.hidden; $("essayButton").textContent = h.hidden ? "Show" : "Hide"; });
 $("listenButton").addEventListener("click", () => {
