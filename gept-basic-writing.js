@@ -9,7 +9,7 @@ const BRANCHES = [
   { label: "圖三 + 結尾 Picture 3 & Ending", hint: "In the end … / learned a lesson" }
 ];
 const $ = id => document.getElementById(id);
-const GROUPS = ["睡過頭・上學遲到 Oversleeping & Being Late", "倒楣的一天 Bad-Luck Days", "校園生活與考試 School Life & Tests", "颱風天 Typhoon Days", "下雨天 Rainy Days", "購物 Shopping", "意外與安全 Accidents & Safety", "公德心與鄰居 Manners & Neighbors", "寵物狗狗 Dogs & Pets", "生日派對 Birthday Parties", "出遊旅行 Trips & Outings", "工作與日常作息 Work & Daily Routines"];
+const GROUPS = ["睡過頭・上學遲到 Oversleeping & Being Late", "倒楣的一天 Bad-Luck Days", "校園生活與考試 School Life & Tests", "颱風天 Typhoon Days", "下雨天 Rainy Days", "購物 Shopping", "意外與安全 Accidents & Safety", "公德心與鄰居 Manners & Neighbors", "寵物狗狗 Dogs & Pets", "生日派對 Birthday Parties", "出遊旅行 Trips & Outings", "工作與日常作息 Work & Daily Routines", "完全攻略本模擬測驗 Mock Tests 1–5"];
 const groupSize = g => STORIES.filter(s => s.group === g).length;
 const GROUP_LABEL = g => `主題 ${g}｜${GROUPS[g - 1]} (${groupSize(g)})`;
 const GROUP_META = g => `主題 ${g}｜${GROUPS[g - 1].split(" ")[0]}`;

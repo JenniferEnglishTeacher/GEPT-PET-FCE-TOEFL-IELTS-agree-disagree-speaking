@@ -1,4 +1,4 @@
-/* GEPT Basic (全民英檢初級) writing — 49 three-picture stories, grouped by situation into 12 主題 (same order as the Word handout).
+/* GEPT Basic (全民英檢初級) writing — 54 three-picture stories (49 + 5 from 完全攻略本模擬測驗第1–5回, keys 50–54), grouped by situation into 13 主題 (same order as the Word handout).
    no = display number; key = stable id for saved drafts/mind maps (original topic number; 49 = Typhoon Day Surprise).
    rows: [element, key words, sentence pattern, model sentence (**bold** = pattern)]; optional vocab/patterns/short (useful words, sentence patterns, 50-word version). */
 window.GEPT_BASIC_STORIES = [
@@ -10713,5 +10713,945 @@ window.GEPT_BASIC_STORIES = [
     "David thinks that dreams can come true if he works hard."
    ]
   ]
+ },
+ {
+  "no": 50,
+  "key": 50,
+  "group": 13,
+  "zh": "全家露營篇",
+  "en": "Family Camping Trip",
+  "prompt": "上週末你們全家一起去露營，這對你來說是一個新鮮而且難忘的經驗。請根據這些圖片，寫一篇約 50 字的短文。",
+  "img": "img/gept-basic-writing/mock5-test1.jpg",
+  "scenes": [
+   "Dad, Mom and the boy pack things into a big bag at home.",
+   "At the campsite, the boy looks out of the tent while Dad grills sausages and Mom watches.",
+   "At night, the boy sings happily by the campfire while his parents watch and smile."
+  ],
+  "rows": [
+   [
+    "人物介紹 Who",
+    "junior high school student 國中生",
+    "I am a + 身分, and I am + 年齡 + years old.",
+    "**I am a** junior high school student, **and I am** fourteen **years old.**"
+   ],
+   [
+    "背景 Background",
+    "went camping 去露營; for the first time 第一次",
+    "Last weekend, S + went + Ving + 地點 + for the first time.",
+    "**Last weekend,** my family **went** camping in the mountains **for the first time.**"
+   ],
+   [
+    "打包 Packing",
+    "packed 打包; sleeping bags 睡袋; flashlight 手電筒",
+    "S + packed + N + into + N.",
+    "On Friday night, my parents and I **packed** our sleeping bags, food, and a flashlight **into** a big bag."
+   ],
+   [
+    "心情 Feeling",
+    "so excited 好興奮; fall asleep 睡著",
+    "S was so + adj. + that + S couldn't + V.",
+    "**I was so** excited **that I couldn't** fall asleep that night."
+   ],
+   [
+    "搭帳篷 Tent",
+    "campsite 營地; put up the tent 搭帳篷",
+    "When S arrived at + 地點, S + Ved.",
+    "**When we arrived at** the campsite, my dad and I **put up** the tent together."
+   ],
+   [
+    "烤肉 BBQ",
+    "grilling 烤; sausages 香腸; corn 玉米",
+    "While S was Ving, S + Ved.",
+    "**While** I **was** looking out of the tent, my dad **grilled** sausages and corn."
+   ],
+   [
+    "味道 Taste",
+    "smelled great 聞起來很香; better than 比…好",
+    "N + smelled + adj., and it tasted + 比較級 + than + N.",
+    "The food **smelled** great, **and it tasted better than** the food at home."
+   ],
+   [
+    "營火 Campfire",
+    "sat around 圍坐; campfire 營火; stars 星星",
+    "At night, S + Ved + and + Ved.",
+    "**At night, we** sat around the campfire **and** looked at the stars."
+   ],
+   [
+    "唱歌 Singing",
+    "stood up 站起來; clapped 拍手; laughed 笑",
+    "S + Ved and Ved, and S + Ved and Ved.",
+    "I **stood up and** sang my favorite song, **and** my parents **clapped and** laughed."
+   ],
+   [
+    "第一次 First time",
+    "sleeping in a tent 睡帳篷; scared 害怕",
+    "It was my first time + Ving, but S + wasn't + adj. at all.",
+    "**It was my first time** sleeping in a tent, **but I wasn't** scared **at all.**"
+   ],
+   [
+    "難忘 Unforgettable",
+    "new 新鮮的; unforgettable 難忘的",
+    "This was a + adj. + and + adj. + experience for me.",
+    "**This was a** new **and** unforgettable **experience for me.**"
+   ],
+   [
+    "希望 Hope",
+    "go camping again 再去露營",
+    "I hope that S can + V + 時間.",
+    "**I hope that we can** go camping again next summer."
+   ]
+  ],
+  "essay": "I am a junior high school student, and I am fourteen years old. Last weekend, my family went camping in the mountains for the first time. On Friday night, my parents and I packed our sleeping bags, food, and a flashlight into a big bag. I was so excited that I couldn't fall asleep that night. When we arrived at the campsite, my dad and I put up the tent together. While I was looking out of the tent, my dad grilled sausages and corn. The food smelled great, and it tasted better than the food at home. At night, we sat around the campfire and looked at the stars. I stood up and sang my favorite song, and my parents clapped and laughed. It was my first time sleeping in a tent, but I wasn't scared at all. This was a new and unforgettable experience for me. I hope that we can go camping again next summer.",
+  "words": 158,
+  "src": "第1回",
+  "vocab": [
+   [
+    "went camping",
+    "去露營"
+   ],
+   [
+    "for the first time",
+    "第一次"
+   ],
+   [
+    "packed",
+    "打包"
+   ],
+   [
+    "sleeping bag",
+    "睡袋"
+   ],
+   [
+    "flashlight",
+    "手電筒"
+   ],
+   [
+    "fall asleep",
+    "睡著"
+   ],
+   [
+    "campsite",
+    "營地"
+   ],
+   [
+    "put up the tent",
+    "搭帳篷"
+   ],
+   [
+    "grilled",
+    "烤"
+   ],
+   [
+    "sausages",
+    "香腸"
+   ],
+   [
+    "smelled great",
+    "聞起來很香"
+   ],
+   [
+    "campfire",
+    "營火"
+   ],
+   [
+    "stars",
+    "星星"
+   ],
+   [
+    "clapped",
+    "拍手"
+   ],
+   [
+    "scared",
+    "害怕的"
+   ],
+   [
+    "unforgettable",
+    "難忘的"
+   ],
+   [
+    "experience",
+    "經驗"
+   ]
+  ],
+  "patterns": [
+   [
+    "Last weekend, S + went + Ving + for the first time.",
+    "Last weekend, my family went camping in the mountains for the first time."
+   ],
+   [
+    "S was so + adj. + that + S couldn't + V.",
+    "I was so excited that I couldn't fall asleep that night."
+   ],
+   [
+    "When S arrived at + 地點, S + Ved.",
+    "When we arrived at the campsite, my dad and I put up the tent together."
+   ],
+   [
+    "While S was Ving, S + Ved.",
+    "While I was looking out of the tent, my dad grilled sausages and corn."
+   ],
+   [
+    "It was my first time + Ving.",
+    "It was my first time sleeping in a tent, but I wasn't scared at all."
+   ],
+   [
+    "This was a + adj. + experience for me.",
+    "This was a new and unforgettable experience for me."
+   ]
+  ],
+  "short": "Last weekend, my family went camping for the first time. On Friday night, we packed our things into a big bag. At the campsite, my dad and I put up the tent, and he grilled sausages. At night, we sat around the campfire, and I sang a song. It was a new and unforgettable experience for me."
+ },
+ {
+  "no": 51,
+  "key": 51,
+  "group": 13,
+  "zh": "朋友鄰居辦生日派對篇（未來式）",
+  "en": "My Birthday Party Next Week",
+  "prompt": "下星期就是你的生日了，你的朋友和鄰居們打算要為你辦一個生日派對。請根據這些圖片，寫一篇約 50 字的短文。",
+  "img": "img/gept-basic-writing/mock5-test2.jpg",
+  "scenes": [
+   "The boy is thinking about his birthday on Friday the 23rd and a pile of presents.",
+   "Friends and neighbors under a “Happy Birthday” sign; a big cake is on the table.",
+   "The boy opens a big box and finds a teddy bear inside."
+  ],
+  "rows": [
+   [
+    "人物介紹 Who",
+    "junior high school student 國中生",
+    "I am + 名字. I am a + 身分.",
+    "**I am** Tom. **I am a** junior high school student."
+   ],
+   [
+    "時間 When",
+    "next Friday 下週五; turn fifteen 滿十五歲",
+    "My birthday is + 時間, and I will turn + 年齡.",
+    "**My birthday is** next Friday, the twenty-third, **and I will turn** fifteen."
+   ],
+   [
+    "期待 Can't wait",
+    "can't wait for 等不及; presents 禮物",
+    "I can't wait for + N because + S + am going to + V.",
+    "**I can't wait for** my birthday **because I am going to** get many presents."
+   ],
+   [
+    "計畫 Plan",
+    "neighbors 鄰居; hold a party 辦派對",
+    "S + are going to + V + for me + 地點.",
+    "My friends and neighbors **are going to** hold a birthday party **for me** at my home."
+   ],
+   [
+    "布置 Decorations",
+    "hang 掛; sign 標語; balloons 氣球",
+    "S + will + V + N + on + N.",
+    "They **will** hang a big “Happy Birthday” sign **on** the wall."
+   ],
+   [
+    "蛋糕 Cake",
+    "There will be ...; candles 蠟燭",
+    "There will be + N + with + N + on it.",
+    "**There will be** a big chocolate cake **with** fifteen candles **on it.**"
+   ],
+   [
+    "許願 Wish",
+    "make a wish 許願; blow out 吹熄",
+    "When S + Vs, I will + V and V.",
+    "**When** everyone sings “Happy Birthday” to me, **I will** make a wish **and** blow out the candles."
+   ],
+   [
+    "活動 Fun",
+    "play games 玩遊戲; soda 汽水",
+    "After that, we will + V, V, and V.",
+    "**After that, we will** eat cake, drink soda, **and** play games together."
+   ],
+   [
+    "拆禮物 Presents",
+    "open 打開; one by one 一個一個",
+    "At the end of the party, I will + V.",
+    "**At the end of the party, I will** open my presents one by one."
+   ],
+   [
+    "希望 Hope",
+    "teddy bear 泰迪熊; soft toys 絨毛玩具",
+    "I hope that + S + will + V + because + 句子.",
+    "**I hope that** someone **will** give me a big teddy bear **because** I love soft toys."
+   ],
+   [
+    "心情 Feeling",
+    "the happiest 最快樂的",
+    "I am sure that + S + will be + the 最高級 + N.",
+    "**I am sure that I will be the** happiest boy in the world on that day."
+   ],
+   [
+    "感謝 Thankful",
+    "lucky 幸運的; such good friends 這麼好的朋友",
+    "I am + adj. + to have + such + N.",
+    "**I am** very lucky **to have such** good friends and neighbors."
+   ]
+  ],
+  "essay": "I am Tom. I am a junior high school student. My birthday is next Friday, the twenty-third, and I will turn fifteen. I can't wait for my birthday because I am going to get many presents. My friends and neighbors are going to hold a birthday party for me at my home. They will hang a big “Happy Birthday” sign on the wall. There will be a big chocolate cake with fifteen candles on it. When everyone sings “Happy Birthday” to me, I will make a wish and blow out the candles. After that, we will eat cake, drink soda, and play games together. At the end of the party, I will open my presents one by one. I hope that someone will give me a big teddy bear because I love soft toys. I am sure that I will be the happiest boy in the world on that day. I am very lucky to have such good friends and neighbors.",
+  "words": 161,
+  "src": "第2回",
+  "vocab": [
+   [
+    "birthday",
+    "生日"
+   ],
+   [
+    "turn fifteen",
+    "滿十五歲"
+   ],
+   [
+    "can't wait for",
+    "等不及"
+   ],
+   [
+    "presents",
+    "禮物"
+   ],
+   [
+    "neighbors",
+    "鄰居"
+   ],
+   [
+    "hold a party",
+    "辦派對"
+   ],
+   [
+    "hang",
+    "掛"
+   ],
+   [
+    "sign",
+    "標語"
+   ],
+   [
+    "chocolate cake",
+    "巧克力蛋糕"
+   ],
+   [
+    "candles",
+    "蠟燭"
+   ],
+   [
+    "make a wish",
+    "許願"
+   ],
+   [
+    "blow out",
+    "吹熄"
+   ],
+   [
+    "soda",
+    "汽水"
+   ],
+   [
+    "one by one",
+    "一個一個地"
+   ],
+   [
+    "teddy bear",
+    "泰迪熊"
+   ],
+   [
+    "soft toys",
+    "絨毛玩具"
+   ],
+   [
+    "lucky",
+    "幸運的"
+   ]
+  ],
+  "patterns": [
+   [
+    "I can't wait for + N because + 句子.",
+    "I can't wait for my birthday because I am going to get many presents."
+   ],
+   [
+    "S + are going to + V + for + 人.",
+    "My friends and neighbors are going to hold a birthday party for me at my home."
+   ],
+   [
+    "There will be + N + with + N.",
+    "There will be a big chocolate cake with fifteen candles on it."
+   ],
+   [
+    "When + S + Vs, S + will + V.",
+    "When everyone sings “Happy Birthday” to me, I will make a wish and blow out the candles."
+   ],
+   [
+    "I hope that + S + will + V.",
+    "I hope that someone will give me a big teddy bear because I love soft toys."
+   ],
+   [
+    "I am + adj. + to have + such + N.",
+    "I am very lucky to have such good friends and neighbors."
+   ]
+  ],
+  "short": "My birthday is next Friday. My friends and neighbors are going to hold a party for me. There will be a big cake with candles on it. Everyone will sing “Happy Birthday” to me, and I will make a wish. Then I will open my presents. I hope I will get a big teddy bear!"
+ },
+ {
+  "no": 52,
+  "key": 52,
+  "group": 13,
+  "zh": "拿紅包逛街特賣篇",
+  "en": "Shopping with My Red Envelope Money",
+  "prompt": "剛拿到紅包 (red envelope) 的你，和最要好的朋友去逛街，你們各自都買到好多喜歡的東西而滿載而歸！請根據這些圖片，寫一篇約 50 字的短文。",
+  "img": "img/gept-basic-writing/mock5-test3.jpg",
+  "scenes": [
+   "Two girls meet in front of the mall and show each other their red envelopes.",
+   "They see “30% OFF” and “Sale” signs in a shop window and point at them.",
+   "They walk out of the mall smiling, carrying many shopping bags."
+  ],
+  "rows": [
+   [
+    "人物介紹 Who",
+    "junior high school student 國中生",
+    "I am + 名字, and I am a + 身分.",
+    "**I am** Amy, **and I am a** junior high school student."
+   ],
+   [
+    "背景 Red envelopes",
+    "Chinese New Year 農曆新年; relatives 親戚",
+    "During + 節日, I got + N + from + 人.",
+    "**During** Chinese New Year, **I got** a lot of red envelopes **from** my relatives."
+   ],
+   [
+    "邀約 Invite",
+    "asked ... to 邀請; best friend 最要好的朋友",
+    "Last + 時間, I asked + 人 + to V + with me.",
+    "**Last** Sunday, **I asked** my best friend Lisa **to** go shopping **with me** at the mall."
+   ],
+   [
+    "見面 Meet",
+    "in front of 在…前面; showed 給…看",
+    "When we met + 地點, we + Ved + and + Ved.",
+    "**When we met** in front of the mall, **we** showed each other our red envelopes **and** smiled."
+   ],
+   [
+    "特賣 Sale",
+    "on sale 特價; thirty percent off 打七折",
+    "There was + N + in + 地點.",
+    "**There was** a big sale **in** the department store."
+   ],
+   [
+    "興奮 Excited",
+    "so ... that 如此…以致於",
+    "Many + N + were + 折扣, so S + were + adj.",
+    "**Many** clothes **were** thirty percent off, **so we were** very excited."
+   ],
+   [
+    "對話 Dialogue",
+    "pointed at 指著; take a look 看一看",
+    "S + Ved + at + N + and said, “...”",
+    "Lisa **pointed at** the “Sale” sign **and said,** “Let's go in and take a look!”"
+   ],
+   [
+    "試穿 Try on",
+    "spent 花; trying on 試穿",
+    "S + spent + 時間 + Ving.",
+    "**We spent** the whole afternoon **trying on** clothes and shoes."
+   ],
+   [
+    "購買 Bought",
+    "a pair of shoes 一雙鞋; bag 包包",
+    "I bought + N, and + 人 + bought + N.",
+    "**I bought** a pink dress and a pair of shoes, **and** Lisa **bought** a new bag and some T-shirts."
+   ],
+   [
+    "離開 Leaving",
+    "shopping bags 購物袋; carrying 提著",
+    "When S + Ved, S + were + Ving.",
+    "**When we** left the mall, **we were carrying** many shopping bags."
+   ],
+   [
+    "心情 Feeling",
+    "tired 累的; at low prices 低價",
+    "S were + adj., but S were + adj. because + 句子.",
+    "**We were** tired, **but we were** very happy **because** we got many good things at low prices."
+   ],
+   [
+    "萬用結尾",
+    "wonderful day 美好的一天",
+    "It was a + adj. + day, and I can't wait to + V.",
+    "**It was a** wonderful day, **and I can't wait to** go shopping with Lisa again."
+   ]
+  ],
+  "essay": "I am Amy, and I am a junior high school student. During Chinese New Year, I got a lot of red envelopes from my relatives. Last Sunday, I asked my best friend Lisa to go shopping with me at the mall. When we met in front of the mall, we showed each other our red envelopes and smiled. There was a big sale in the department store. Many clothes were thirty percent off, so we were very excited. Lisa pointed at the “Sale” sign and said, “Let's go in and take a look!” We spent the whole afternoon trying on clothes and shoes. I bought a pink dress and a pair of shoes, and Lisa bought a new bag and some T-shirts. When we left the mall, we were carrying many shopping bags. We were tired, but we were very happy because we got many good things at low prices. It was a wonderful day, and I can't wait to go shopping with Lisa again.",
+  "words": 165,
+  "src": "第3回",
+  "vocab": [
+   [
+    "Chinese New Year",
+    "農曆新年"
+   ],
+   [
+    "red envelopes",
+    "紅包"
+   ],
+   [
+    "relatives",
+    "親戚"
+   ],
+   [
+    "best friend",
+    "最要好的朋友"
+   ],
+   [
+    "go shopping",
+    "去逛街"
+   ],
+   [
+    "mall",
+    "購物中心"
+   ],
+   [
+    "in front of",
+    "在…前面"
+   ],
+   [
+    "sale",
+    "特賣"
+   ],
+   [
+    "department store",
+    "百貨公司"
+   ],
+   [
+    "thirty percent off",
+    "打七折"
+   ],
+   [
+    "pointed at",
+    "指著"
+   ],
+   [
+    "take a look",
+    "看一看"
+   ],
+   [
+    "trying on",
+    "試穿"
+   ],
+   [
+    "a pair of shoes",
+    "一雙鞋"
+   ],
+   [
+    "shopping bags",
+    "購物袋"
+   ],
+   [
+    "at low prices",
+    "以低價"
+   ],
+   [
+    "wonderful",
+    "美好的"
+   ]
+  ],
+  "patterns": [
+   [
+    "During + 節日, I got + N + from + 人.",
+    "During Chinese New Year, I got a lot of red envelopes from my relatives."
+   ],
+   [
+    "I asked + 人 + to V + with me.",
+    "Last Sunday, I asked my best friend Lisa to go shopping with me at the mall."
+   ],
+   [
+    "There was + N + in + 地點.",
+    "There was a big sale in the department store."
+   ],
+   [
+    "S + spent + 時間 + Ving.",
+    "We spent the whole afternoon trying on clothes and shoes."
+   ],
+   [
+    "When S + Ved, S + were + Ving.",
+    "When we left the mall, we were carrying many shopping bags."
+   ],
+   [
+    "S were + adj., but S were + adj. because + 句子.",
+    "We were tired, but we were very happy because we got many good things at low prices."
+   ]
+  ],
+  "short": "During Chinese New Year, I got many red envelopes. Last Sunday, my best friend Lisa and I went shopping at the mall. Many clothes were thirty percent off. I bought a pink dress and shoes, and Lisa bought a new bag. When we left, we were carrying many shopping bags. We were tired but very happy."
+ },
+ {
+  "no": 53,
+  "key": 53,
+  "group": 13,
+  "zh": "星期天和媽媽上市場篇",
+  "en": "A Sunday at the Market with Mom",
+  "prompt": "星期天，你和媽媽去市場買菜。市場好熱鬧喔！請根據這些圖片，寫一篇約 50 字的短文。",
+  "img": "img/gept-basic-writing/mock5-test4.jpg",
+  "scenes": [
+   "Mom smiles and invites the girl to go to the market with her.",
+   "At the market, friendly sellers behind their stalls talk to Mom and the girl.",
+   "Mom and the girl walk home happily with full shopping bags."
+  ],
+  "rows": [
+   [
+    "人物介紹 Who",
+    "twelve years old 十二歲",
+    "I am + 名字. I am + 年齡 + years old.",
+    "**I am** Mia. **I am** twelve **years old.**"
+   ],
+   [
+    "邀約 Invite",
+    "asked me to 叫我; market 市場",
+    "Last + 時間, S + asked me to + V + with her.",
+    "**Last** Sunday morning, my mom **asked me to** go to the market **with her.**"
+   ],
+   [
+    "心情 Feeling",
+    "happy to help 樂意幫忙; busy 熱鬧的",
+    "I was happy to + V + because + 句子.",
+    "**I was happy to** help her **because** I like busy markets."
+   ],
+   [
+    "熱鬧 Crowded",
+    "crowded 擁擠的; noisy 吵雜的",
+    "When we got to + 地點, it was + adj. and adj.",
+    "**When we got to** the market, **it was** very crowded **and** noisy."
+   ],
+   [
+    "叫賣 Shouting",
+    "sellers 攤販; were shouting 正在叫賣",
+    "Many + N + were + Ving, “...”",
+    "**Many** sellers **were shouting,** “Fresh fish! Cheap vegetables!”"
+   ],
+   [
+    "攤位 Stalls",
+    "one ... another 一個…另一個",
+    "One + N + was + Ving, and another was + Ving.",
+    "**One** seller **was selling** fresh fish, **and another was selling** fruit."
+   ],
+   [
+    "買菜 Shopping",
+    "pork 豬肉; vegetables 蔬菜; for dinner 晚餐用",
+    "S + bought + N, N, and N + for + N.",
+    "Mom **bought** some fish, pork, **and** vegetables **for** dinner."
+   ],
+   [
+    "友善 Friendly",
+    "so friendly that 好友善以致於; for free 免費",
+    "S was so + adj. + that + S + Ved.",
+    "The fruit seller **was so** friendly **that** he gave me an apple for free."
+   ],
+   [
+    "回家 Going home",
+    "carried 提; bags 袋子",
+    "After + Ving, S + Ved + N + home.",
+    "**After shopping,** we **carried** many bags **home.**"
+   ],
+   [
+    "幫忙 Helping",
+    "heavy 重的; although 雖然",
+    "Although + 句子, S + Ved.",
+    "**Although** the bags were heavy, **I** helped my mom carry them."
+   ],
+   [
+    "稱讚 Praise",
+    "a big help 幫了大忙; proud 驕傲的",
+    "S said, “...” and I felt + adj.",
+    "Mom **said,** “Thank you, Mia. You are a big help!” **and I felt** proud."
+   ],
+   [
+    "萬用結尾",
+    "great time 很愉快",
+    "I had a great time + 地點, and I want to + V + again.",
+    "**I had a great time** at the market, **and I want to** go with Mom **again** next Sunday."
+   ]
+  ],
+  "essay": "I am Mia. I am twelve years old. Last Sunday morning, my mom asked me to go to the market with her. I was happy to help her because I like busy markets. When we got to the market, it was very crowded and noisy. Many sellers were shouting, “Fresh fish! Cheap vegetables!” One seller was selling fresh fish, and another was selling fruit. Mom bought some fish, pork, and vegetables for dinner. The fruit seller was so friendly that he gave me an apple for free. After shopping, we carried many bags home. Although the bags were heavy, I helped my mom carry them. Mom said, “Thank you, Mia. You are a big help!” and I felt proud. I had a great time at the market, and I want to go with Mom again next Sunday.",
+  "words": 137,
+  "src": "第4回",
+  "vocab": [
+   [
+    "market",
+    "市場"
+   ],
+   [
+    "asked me to",
+    "叫我"
+   ],
+   [
+    "busy",
+    "熱鬧的"
+   ],
+   [
+    "crowded",
+    "擁擠的"
+   ],
+   [
+    "noisy",
+    "吵雜的"
+   ],
+   [
+    "sellers",
+    "攤販"
+   ],
+   [
+    "shouting",
+    "叫賣"
+   ],
+   [
+    "fresh",
+    "新鮮的"
+   ],
+   [
+    "cheap",
+    "便宜的"
+   ],
+   [
+    "vegetables",
+    "蔬菜"
+   ],
+   [
+    "pork",
+    "豬肉"
+   ],
+   [
+    "for dinner",
+    "晚餐用"
+   ],
+   [
+    "friendly",
+    "友善的"
+   ],
+   [
+    "for free",
+    "免費"
+   ],
+   [
+    "heavy",
+    "重的"
+   ],
+   [
+    "a big help",
+    "幫了大忙"
+   ],
+   [
+    "proud",
+    "驕傲的"
+   ]
+  ],
+  "patterns": [
+   [
+    "S + asked me to + V + with her.",
+    "Last Sunday morning, my mom asked me to go to the market with her."
+   ],
+   [
+    "When we got to + 地點, it was + adj. and adj.",
+    "When we got to the market, it was very crowded and noisy."
+   ],
+   [
+    "One + N + was + Ving, and another was + Ving.",
+    "One seller was selling fresh fish, and another was selling fruit."
+   ],
+   [
+    "S was so + adj. + that + 句子.",
+    "The fruit seller was so friendly that he gave me an apple for free."
+   ],
+   [
+    "Although + 句子, S + Ved.",
+    "Although the bags were heavy, I helped my mom carry them."
+   ],
+   [
+    "I had a great time + 地點.",
+    "I had a great time at the market, and I want to go with Mom again next Sunday."
+   ]
+  ],
+  "short": "Last Sunday, my mom asked me to go to the market with her. The market was crowded and noisy. Many sellers were shouting, “Fresh fish!” Mom bought fish, pork, and vegetables, and a friendly seller gave me an apple. After shopping, I helped Mom carry the heavy bags home. I had a great time."
+ },
+ {
+  "no": 54,
+  "key": 54,
+  "group": 13,
+  "zh": "放學打籃球喝冰飲篇",
+  "en": "Basketball After School",
+  "prompt": "放學後，你和同校的同學約好去打籃球。打完球滿身大汗，買一罐冰的飲料來喝，暢快極了！請根據這些圖片，寫一篇約 50 字的短文。",
+  "img": "img/gept-basic-writing/mock5-test5.jpg",
+  "scenes": [
+   "After school, three boys with school bags and a basketball talk at the school gate.",
+   "They play basketball on the court; one boy jumps to shoot.",
+   "After the game, the sweaty boys drink cold drinks."
+  ],
+  "rows": [
+   [
+    "人物介紹 Who",
+    "junior high school student 國中生",
+    "I am + 名字, and I am a + 身分.",
+    "**I am** Kevin, **and I am a** junior high school student."
+   ],
+   [
+    "喜好 Hobby",
+    "playing basketball 打籃球; after school 放學後",
+    "I like + Ving + with + 人 + after school.",
+    "**I like** playing basketball **with** my classmates **after school.**"
+   ],
+   [
+    "見面 Meet",
+    "school gate 校門口; was over 結束",
+    "Yesterday, when + 句子, I met + 人 + at + 地點.",
+    "**Yesterday, when** school was over, **I met** two classmates **at** the school gate."
+   ],
+   [
+    "決定 Decide",
+    "decided to 決定; basketball court 籃球場",
+    "S + decided to + V + on + 地點.",
+    "**We decided to** play basketball **on** the basketball court."
+   ],
+   [
+    "時間 How long",
+    "for two hours 兩個小時",
+    "S + Ved + N + for + 時間.",
+    "**We played** basketball **for** two hours."
+   ],
+   [
+    "動作 Action",
+    "jumped high 跳得很高; shot 投籃; blocked 蓋火鍋",
+    "S + Ved + adv. + and Ved + N, but + S + Ved + it.",
+    "Ben **jumped** high **and** shot the ball, **but** David blocked it."
+   ],
+   [
+    "流汗 Sweating",
+    "sweated a lot 流很多汗",
+    "It was so + adj. + that + S + Ved.",
+    "**It was so** hot **that** we sweated a lot."
+   ],
+   [
+    "累渴 Thirsty",
+    "tired 累的; thirsty 口渴的",
+    "After + N, S + were + adj. and adj.",
+    "**After the game, we were** tired **and** thirsty."
+   ],
+   [
+    "買飲料 Drinks",
+    "convenience store 便利商店; cold drinks 冰飲料",
+    "So S + went to + 地點 + and bought + N.",
+    "**So we went to** a convenience store **and bought** some cold drinks."
+   ],
+   [
+    "暢快 Feeling great",
+    "ice-cold 冰涼的; cool and comfortable 涼快舒服",
+    "When I + Ved + N, I felt + adj. and adj.",
+    "**When I** drank the ice-cold soda, **I felt** cool **and** comfortable."
+   ],
+   [
+    "聊天 Chatting",
+    "under a tree 在樹下; talked and laughed 有說有笑",
+    "S + Ved + 地點, Ved, and Ved together.",
+    "**We sat** under a tree, talked, **and** laughed **together.**"
+   ],
+   [
+    "萬用結尾",
+    "promised 約定",
+    "It was a + adj. + afternoon, and we promised to + V + again.",
+    "**It was a** wonderful afternoon, **and we promised to** play **again** next week."
+   ]
+  ],
+  "essay": "I am Kevin, and I am a junior high school student. I like playing basketball with my classmates after school. Yesterday, when school was over, I met two classmates at the school gate. We decided to play basketball on the basketball court. We played basketball for two hours. Ben jumped high and shot the ball, but David blocked it. It was so hot that we sweated a lot. After the game, we were tired and thirsty. So we went to a convenience store and bought some cold drinks. When I drank the ice-cold soda, I felt cool and comfortable. We sat under a tree, talked, and laughed together. It was a wonderful afternoon, and we promised to play again next week.",
+  "words": 121,
+  "src": "第5回",
+  "vocab": [
+   [
+    "after school",
+    "放學後"
+   ],
+   [
+    "classmates",
+    "同學"
+   ],
+   [
+    "school gate",
+    "校門口"
+   ],
+   [
+    "decided to",
+    "決定"
+   ],
+   [
+    "basketball court",
+    "籃球場"
+   ],
+   [
+    "for two hours",
+    "兩個小時"
+   ],
+   [
+    "jumped high",
+    "跳得很高"
+   ],
+   [
+    "shot the ball",
+    "投籃"
+   ],
+   [
+    "blocked",
+    "擋下"
+   ],
+   [
+    "sweated a lot",
+    "流很多汗"
+   ],
+   [
+    "tired",
+    "累的"
+   ],
+   [
+    "thirsty",
+    "口渴的"
+   ],
+   [
+    "convenience store",
+    "便利商店"
+   ],
+   [
+    "cold drinks",
+    "冰飲料"
+   ],
+   [
+    "ice-cold",
+    "冰涼的"
+   ],
+   [
+    "comfortable",
+    "舒服的"
+   ],
+   [
+    "promised",
+    "約定"
+   ]
+  ],
+  "patterns": [
+   [
+    "I like + Ving + with + 人 + after school.",
+    "I like playing basketball with my classmates after school."
+   ],
+   [
+    "Yesterday, when + 句子, I met + 人 + at + 地點.",
+    "Yesterday, when school was over, I met two classmates at the school gate."
+   ],
+   [
+    "S + decided to + V.",
+    "We decided to play basketball on the basketball court."
+   ],
+   [
+    "It was so + adj. + that + 句子.",
+    "It was so hot that we sweated a lot."
+   ],
+   [
+    "When I + Ved, I felt + adj.",
+    "When I drank the ice-cold soda, I felt cool and comfortable."
+   ],
+   [
+    "It was a + adj. + afternoon, and we promised to + V.",
+    "It was a wonderful afternoon, and we promised to play again next week."
+   ]
+  ],
+  "short": "Yesterday after school, I met two classmates at the school gate. We played basketball on the court for two hours. It was so hot that we sweated a lot. After the game, we were tired and thirsty, so we bought some cold drinks. When I drank the ice-cold soda, I felt cool and comfortable."
  }
 ];
