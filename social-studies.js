@@ -40,9 +40,9 @@
     voice = vs.find(v => /Google US English/i.test(v.name)) || vs.find(v => /Samantha|Aria|Jenny|Guy|Natural/i.test(v.name)) || vs[0] || null;
   }
   if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-  function speak(sentence, factor = 1) {
+  function speak(sentence, factor = 1, queue = false) {
     if (!('speechSynthesis' in window)) { alert('This browser cannot play audio. 請改用 Chrome 或 Safari。'); return; }
-    speechSynthesis.cancel();
+    if (!queue) speechSynthesis.cancel();
     const t = sentence.replace(/\*\*/g, '').replace(/[Ѐ-ӿ]+(\s[Ѐ-ӿ]+)*/g, '').replace(/\(\s*\)/g, '').replace(/(\d)–(\d)/g, '$1 to $2').replace(/ – /g, ', ');
     const u = new SpeechSynthesisUtterance(t);
     u.lang = 'en-US'; if (voice) u.voice = voice;
@@ -163,7 +163,9 @@
       ['paste', 'drop'].forEach(ev => inp.addEventListener(ev, e => { e.preventDefault(); why.textContent = 'No pasting — please type. 請自己打字，不能貼上。'; }));
       inp.addEventListener('input', () => {
         if (/\s/.test(inp.value)) { inp.value = inp.value.replace(/\s+/g, ''); if (inputs[i + 1]) inputs[i + 1].focus(); }
-        paint(i, false); st.vals[i] = inp.value; store[key] = st; save(); refresh();
+        const was = inp.classList.contains('ok');
+        paint(i, false); st.vals[i] = inp.value;
+        if (copy && !was && isOK(i)) speak(answers[i]); store[key] = st; save(); refresh();
       });
       inp.addEventListener('blur', () => paint(i, true));
       inp.addEventListener('keydown', e => {
@@ -177,7 +179,7 @@
       inputs.forEach((inp, i) => { inp.readOnly = true; paint(i, true); });
       el.classList.add('done');
       refresh(); updateProg();
-      speak(sentence);
+      speak(sentence, 1, true);
       const nextInput = [...document.querySelectorAll('.sent:not(.done) input.w')].find(x => !x.value);
       if (nextInput) nextInput.focus();
     }
