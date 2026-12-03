@@ -40,29 +40,57 @@
   const total = c => c.tr.length + c.kwt.length;
   const doneN = c => c.tr.filter((_, k) => progress['t' + c.no + '-' + k]).length + c.kwt.filter((_, k) => progress['k' + c.no + '-' + k]).length;
 
+  const openGroups = new Set();
   function sidebar() {
     const term = $('#searchInput').value.trim().toLowerCase();
     const host = $('#catList');
     host.innerHTML = '';
-    let lastG = '';
+    const curG = cats[cur] && cats[cur].group;
+    const groups = [];
     cats.forEach((c, i) => {
       const text = (c.group + ' ' + c.pattern + ' ' + c.zh + ' ' + c.ex).toLowerCase();
       if (term && !text.includes(term)) return;
-      if (c.group !== lastG) { const h = document.createElement('div'); h.className = 'p4-group'; h.textContent = c.group; host.appendChild(h); lastG = c.group; }
-      const d = doneN(c);
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'p4-cat' + (i === cur ? ' active' : '');
-      b.innerHTML = `<span><b>${c.no}.</b> ${esc(c.pattern)}<em>${esc(c.zh)}</em></span><small class="${d === total(c) ? 'done' : ''}">${d}/${total(c)}</small>`;
-      b.addEventListener('click', () => { cur = i; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
-      host.appendChild(b);
+      let g = groups[groups.length - 1];
+      if (!g || g.name !== c.group) groups.push(g = { name: c.group, items: [] });
+      g.items.push([c, i]);
+    });
+    let activeBtn = null;
+    groups.forEach(g => {
+      const open = term || g.name === curG || openGroups.has(g.name);
+      const done = g.items.filter(([c]) => doneN(c) === total(c)).length;
+      const h = document.createElement('button');
+      h.type = 'button';
+      h.className = 'p4-group' + (open ? ' open' : '');
+      h.setAttribute('aria-expanded', open ? 'true' : 'false');
+      h.innerHTML = `<span>${esc(g.name)}</span><span class="gc">${done}/${g.items.length}</span>`;
+      h.addEventListener('click', () => {
+        if (term) return;
+        if (open) { openGroups.delete(g.name); if (g.name === curG) openGroups.add('!' + g.name); }
+        else { openGroups.add(g.name); openGroups.delete('!' + g.name); }
+        sidebar();
+      });
+      if (!term && g.name === curG && openGroups.has('!' + g.name)) { h.classList.remove('open'); h.setAttribute('aria-expanded', 'false'); host.appendChild(h); return; }
+      host.appendChild(h);
+      if (!open) return;
+      g.items.forEach(([c, i]) => {
+        const d = doneN(c);
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'p4-cat' + (i === cur ? ' active' : '');
+        b.innerHTML = `<span><b>${c.no}.</b> ${esc(c.pattern)}<em>${esc(c.zh)}</em></span><small class="${d === total(c) ? 'done' : ''}">${d}/${total(c)}</small>`;
+        b.addEventListener('click', () => { cur = i; openGroups.delete('!' + c.group); render(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+        if (i === cur) activeBtn = b;
+        host.appendChild(b);
+      });
     });
     $('#countPill').textContent = cats.length;
+    return activeBtn;
   }
 
   function render() {
     const c = cats[cur];
-    sidebar();
+    const act = sidebar();
+    if (act) { const list = $('#catList'); const top = act.offsetTop - list.offsetTop; if (top < list.scrollTop || top + act.offsetHeight > list.scrollTop + list.clientHeight) list.scrollTop = Math.max(0, top - 60); }
     if (!c) return;
     $('#catMeta').textContent = `學測作文句型 · ${c.group}`;
     $('#catTitle').textContent = `句型 ${c.no}`;

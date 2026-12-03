@@ -9,8 +9,15 @@
     <link rel="stylesheet" href="sw-pages.css">
     <link rel="stylesheet" href="fce-uoe.css">
     <style>
-      .p4-group { margin: 14px 4px 4px; font-size: 13px; font-weight: 800; color: #5b3f8c; }
+      .p4-group { display: flex; justify-content: space-between; align-items: center; gap: 6px; width: 100%; margin: 6px 0 2px; padding: 7px 8px; border: 0; border-radius: 6px; background: #f3eefa; font: inherit; font-size: 13px; font-weight: 800; color: #5b3f8c; text-align: left; cursor: pointer; }
+      .p4-group:hover { background: #e9e0f5; } .p4-group .gc { flex: 0 0 auto; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+      .p4-group::before { content: "▸"; flex: 0 0 auto; transition: transform .15s; } .p4-group.open::before { transform: rotate(90deg); }
+      .p4-group > span:first-of-type { flex: 1 1 auto; }
       .question-list .p4-group:first-child { margin-top: 0; }
+      .app-shell.sw-two { align-items: start; }
+      .app-shell.sw-two > .question-sidebar { position: sticky; top: 18px; height: calc(100vh - 36px); min-height: 0; }
+      .app-shell.sw-two > .question-sidebar .question-list { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+      @media (max-width: 900px) { .app-shell.sw-two > .question-sidebar { position: static; height: auto; } .app-shell.sw-two > .question-sidebar .question-list { max-height: 45vh; } }
       .p4-cat { display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 100%; text-align: left; border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 7px 10px; margin: 4px 0; font: inherit; font-size: 14px; cursor: pointer; color: var(--ink); }
       .p4-cat:hover { border-color: #5b3f8c; } .p4-cat.active { border-color: #5b3f8c; background: #f1ecf8; font-weight: 700; }
       .p4-cat em { display: block; font-style: normal; font-weight: 400; font-size: 12px; color: var(--muted); }
