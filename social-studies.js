@@ -43,7 +43,7 @@
   function speak(sentence, factor = 1) {
     if (!('speechSynthesis' in window)) { alert('This browser cannot play audio. 請改用 Chrome 或 Safari。'); return; }
     speechSynthesis.cancel();
-    const t = sentence.replace(/\*\*/g, '').replace(/[Ѐ-ӿ]+(\s[Ѐ-ӿ]+)*/g, '').replace(/\(\s*\)/g, '').replace(/–/g, ' to ');
+    const t = sentence.replace(/\*\*/g, '').replace(/[Ѐ-ӿ]+(\s[Ѐ-ӿ]+)*/g, '').replace(/\(\s*\)/g, '').replace(/(\d)–(\d)/g, '$1 to $2').replace(/ – /g, ', ');
     const u = new SpeechSynthesisUtterance(t);
     u.lang = 'en-US'; if (voice) u.voice = voice;
     u.rate = parseFloat($('#rate').value) * factor;
@@ -116,14 +116,15 @@
     const key = el.dataset.k;
     const st = store[key] || { vals: [], done: false };
     const toks = tokens(sentence);
-    let html = `<div class="sent-top"><span class="sent-no">${no}.</span><button class="play" type="button">▶ Play</button><button class="play slow" type="button">🐢 Slow</button><span class="stat"></span></div><div class="words">`;
+    const copy = unit.mode === 'copy';
+    let html = `<div class="sent-top"><span class="sent-no">${no}.</span><button class="play" type="button">▶ Play</button><button class="play slow" type="button">🐢 Slow</button><span class="stat"></span></div>${copy ? `<div class="model" aria-label="sentence to type">${bold(sentence)}</div>` : ''}<div class="words">`;
     let wi = 0;
     toks.forEach(tk => {
       if (tk.fixed != null) html += `<span class="fx">${esc(tk.fixed)}</span>`;
       else if (tk.given != null) html += `<span class="given">${esc(tk.given)}</span>`;
       else { html += `<input class="w" data-i="${wi}" style="width:${Math.max(2.4, tk.word.length * 0.72 + 1.2)}em" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" inputmode="text" aria-label="word ${wi + 1}">`; wi++; }
     });
-    html += `</div><div><button class="check" type="button" disabled>Check Answer 看答案</button><span class="why"></span></div><div class="ans" hidden>${bold(sentence)}</div>`;
+    html += copy ? `</div><div><button class="check" type="button" hidden></button><span class="why"></span></div><div class="ans" hidden></div>` : `</div><div><button class="check" type="button" disabled>Check Answer 看答案</button><span class="why"></span></div><div class="ans" hidden>${bold(sentence)}</div>`;
     el.innerHTML = html;
     const answers = toks.filter(t => t.word != null).map(t => t.word);
     const inputs = [...el.querySelectorAll('input.w')];
@@ -146,6 +147,11 @@
       const pct = Math.round(correct / total * 100);
       stat.textContent = st.done ? `✔ Done · ${pct}% correct` : `Filled 已填 ${filled}/${inputs.length} · Correct 正確 ${pct}%`;
       if (st.done) { btn.hidden = true; why.textContent = ''; return; }
+      if (copy) {
+        why.textContent = filled && correct < filled ? 'Fix the red words 修正紅色的字' : '';
+        if (correct === inputs.length) finish();
+        return;
+      }
       const allFilled = filled === inputs.length;
       const enough = correct / total >= PASS;
       btn.disabled = !(allFilled && enough);
@@ -165,20 +171,33 @@
         else if (e.key === 'Backspace' && !inp.value && inputs[i - 1]) { e.preventDefault(); inputs[i - 1].focus(); }
       });
     });
+    function finish() {
+      if (st.done) return;
+      st.done = true; store[key] = st; save();
+      inputs.forEach((inp, i) => { inp.readOnly = true; paint(i, true); });
+      el.classList.add('done');
+      refresh(); updateProg();
+      speak(sentence);
+      const nextInput = [...document.querySelectorAll('.sent:not(.done) input.w')].find(x => !x.value);
+      if (nextInput) nextInput.focus();
+    }
     btn.onclick = () => {
       if (btn.disabled) return;
       st.done = true; store[key] = st; save();
       inputs.forEach((inp, i) => { inp.readOnly = true; paint(i, true); });
       el.querySelector('.ans').hidden = false; el.classList.add('done');
       refresh(); updateProg();
-      const next = el.nextElementSibling || el.closest('tr').nextElementSibling;
       const nextInput = [...document.querySelectorAll('.sent:not(.done) input.w')].find(x => !x.value);
       if (nextInput) nextInput.focus({ preventScroll: false });
     };
-    if (st.done) { inputs.forEach(inp => inp.readOnly = true); el.querySelector('.ans').hidden = false; el.classList.add('done'); }
+    if (st.done) { inputs.forEach(inp => inp.readOnly = true); el.querySelector('.ans').hidden = copy; el.classList.add('done'); }
     refresh();
   }
 
+  // no copying of the model sentences (mouse, keyboard or long-press)
+  ['copy', 'cut', 'contextmenu', 'selectstart', 'dragstart'].forEach(ev => document.addEventListener(ev, e => {
+    if (e.target.closest && e.target.closest('.model, .ans') || (ev === 'copy' || ev === 'cut') && !(e.target.matches && e.target.matches('input'))) e.preventDefault();
+  }));
   renderUnits(); renderList();
   const tp = params.get('topic');
   if (tp) { const t = unit.topics.find(x => x.id === tp); if (t) openTopic(t); }
