@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Should Students Use AI to Complete Research Assignments?",
+ "zh": "學生該用AI完成研究作業嗎？",
+ "question": "Should high school students be allowed to use AI tools to complete research assignments?",
+ "questionZh": "應該允許高中生使用AI工具完成研究型作業嗎？",
+ "professor": "This week we are discussing how technology is changing research skills. In the past, students had to ask teachers, search libraries and compare websites to complete a research project. Today, an AI tool can produce a full report in seconds. Some educators believe students should learn to use these tools because they will rely on them at university and work. Others think AI should be banned from research assignments so students learn to find and judge information themselves. What is your view?",
+ "david": "Students should be allowed to use AI. It is a tool, just like a search engine or a calculator, and learning to use it well is a skill in itself. Banning it would only push students to use it secretly.",
+ "mary": "I think AI should not be allowed for research assignments. The whole point of research is learning to find, compare and judge information. If AI does that work, students will finish projects without learning anything.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "應允許學生用AI做研究",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David / be allowed to 被允許 / clear rules 明確規範",
+     "sample": "[[I agree with David that]] students should **be allowed to** use AI for research, as long as there are **clear rules**."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "In addition to …, I would add that 除了…之外，我想補充 / equal access 平等取得 / tutor 家教 / afford 負擔得起",
+     "sample": "[[In addition to]] the point about secret use, [[I would add that]] AI gives every student **equal access** to help. Students who cannot **afford** a private **tutor** can still get clear explanations at midnight, which makes education fairer."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example 例如 / chemical equilibrium 化學平衡 / quiz 測驗 / make sense 搞懂",
+     "sample": "[[For example,]] when I could not understand **chemical equilibrium**, I asked a chatbot to explain it and then to **quiz** me. Within an hour, the topic finally **made sense**. I then solved the practice problems on my own."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary raises a valid concern about …, but 雖然 Mary 的擔心有道理，但 / process 過程 / grade 評分 / drafts 草稿",
+     "sample": "[[Mary raises a valid concern about]] skipping the learning, [[but]] teachers can solve this by **grading** the **process**, such as notes and **drafts**. Students would then have to show their own thinking at every stage."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, I believe that 基於這些理由，我認為 / guided 有引導的 / responsible 負責任的",
+     "sample": "[[For these reasons, I believe that]] **guided** AI use produces more **responsible** researchers than a ban. Banning AI would only hide the problem."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "研究作業不應使用AI",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with Mary because 我站在 Mary 這邊，因為 / research skills 研究能力 / practice 練習",
+     "sample": "[[I side with Mary because]] **research skills** can only be built through **practice**, not by reading a machine's answer."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another point worth mentioning is that 另一個值得一提的是 / confidently wrong 自信地出錯 / invent sources 捏造來源 / verify 查證",
+     "sample": "[[Another point worth mentioning is that]] AI is often **confidently wrong**. It can **invent sources** that do not exist, and only students who have learned to **verify** information can notice such errors. Without practice, students simply trust whatever they read."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … as an example 以…為例 / paste 貼上 / follow-up question 追問 / mind went blank 腦袋空白",
+     "sample": "[[Take]] my own presentation [[as an example.]] I **pasted** an AI answer into my slides, but when my teacher asked a **follow-up question**, my **mind went blank**. I had finished the project without learning anything. My classmates noticed it immediately, and I felt ashamed."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that …, he overlooks the fact that 雖然 David 說得對…，但他忽略了 / calculator 計算機 / basic skills 基本能力",
+     "sample": "[[Although David is right that]] AI is a tool, [[he overlooks the fact that]] we learn arithmetic before using **calculators**. Research works the same way: the **basic skills** must come first."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, … should … 因此…應該 / independent thinkers 獨立思考者",
+     "sample": "[[Therefore,]] research assignments [[should]] remain AI-free so that students become **independent thinkers**. Tools can come later."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit X2 — 自編進階題｜雙圖古今對照＋因果＋經驗反思＋利弊＋問題解決｜取得知識的方式：自己找資料 vs. 一句話問AI"
+}

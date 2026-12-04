@@ -30481,5 +30481,347 @@ window.TOEFL_INTERVIEW_SETS = [
     ]
    }
   ]
+ },
+ {
+  "number": 298,
+  "title": "Teachers, Parents and Classroom Discipline",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about relationships between teachers, parents and students. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit X1 — 自編進階題｜雙圖古今對照＋因果＋經驗反思＋利弊＋問題解決｜師生與親師關係的轉變",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. How do teachers at your school usually communicate with parents?",
+    "structure": [
+     "Answer",
+     "Detail",
+     "Example",
+     "Feeling"
+    ],
+    "patterns": [
+     "At my school, teachers mostly ...",
+     "For example, ...",
+     "I think this is ..."
+    ],
+    "vocabulary": [
+     "contact book",
+     "LINE group",
+     "parent-teacher meeting",
+     "update"
+    ],
+    "modelAnswers": [
+     "At my school, teachers mostly use a class LINE group and our contact books. For example, my homeroom teacher posts homework and exam dates every evening, and parents can message her directly. I think this is convenient, but sometimes parents send too many messages, even late at night."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say teachers today have lost their authority in the classroom. Do you agree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I partly agree, because ...",
+     "For instance, ...",
+     "So I think ..."
+    ],
+    "vocabulary": [
+     "authority",
+     "complaint",
+     "discipline",
+     "disruptive"
+    ],
+    "modelAnswers": [
+     "I partly agree, because many teachers are afraid of complaints. For instance, when two classmates played music during our chemistry class, the teacher didn't punish them because they threatened to tell their parents. So I think teachers still want to discipline students, but they don't feel protected enough to do it."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "What could schools do to improve the relationship between teachers and parents?",
+    "structure": [
+     "Problem",
+     "Solution 1",
+     "Solution 2",
+     "Result"
+    ],
+    "patterns": [
+     "The main problem is ...",
+     "Schools could ...",
+     "Another idea is ..."
+    ],
+    "vocabulary": [
+     "three-way meeting",
+     "clear rules",
+     "trust",
+     "misunderstanding"
+    ],
+    "modelAnswers": [
+     "The main problem is a lack of trust. Schools could hold three-way meetings between teachers, parents and students at the start of each semester. Another idea is to give everyone a written set of classroom rules to sign. That way, there would be fewer misunderstandings and fewer angry complaints later."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Hypothetical",
+    "timing": "45 sec",
+    "prompt": "If you became a teacher in the future, how would you handle a student who keeps disrupting your class?",
+    "structure": [
+     "Action 1",
+     "Action 2",
+     "Reason",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "First, I would ...",
+     "If that didn't work, I would ...",
+     "because ..."
+    ],
+    "vocabulary": [
+     "talk privately",
+     "consequence",
+     "involve parents",
+     "respect"
+    ],
+    "modelAnswers": [
+     "First, I would talk to the student privately to find out why he was behaving that way, because there's often a reason behind it. If that didn't work, I would explain the consequences clearly and involve the parents in a calm meeting. I'd want the student to understand that respect is a two-way street."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 299,
+  "title": "Learning in the Age of AI",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how students find information. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit X2 — 自編進階題｜雙圖古今對照＋因果＋經驗反思＋利弊＋問題解決｜取得知識的方式：自己找資料 vs. 一句話問AI",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. When you need information for a school project, what do you usually do first?",
+    "structure": [
+     "Answer",
+     "Steps",
+     "Example",
+     "Reason"
+    ],
+    "patterns": [
+     "The first thing I usually do is ...",
+     "After that, ...",
+     "I do this because ..."
+    ],
+    "vocabulary": [
+     "textbook",
+     "notes",
+     "chatbot",
+     "check facts"
+    ],
+    "modelAnswers": [
+     "The first thing I usually do is read my textbook and take notes. After that, I use an AI chatbot to explain the parts I don't understand, and I check its facts against the textbook. I do this because I once pasted an AI answer into my slides and couldn't explain it."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe that AI makes students lazy thinkers. Do you agree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "It can, if ...",
+     "For example, ...",
+     "So it depends on ..."
+    ],
+    "vocabulary": [
+     "outsource",
+     "shortcut",
+     "critical thinking",
+     "habit"
+    ],
+    "modelAnswers": [
+     "It can, if students use it as a shortcut. For example, many classmates copy AI answers without reading them, so they skip the thinking process completely. But AI can also deepen understanding if you ask it to explain or quiz you. So it really depends on the user's habits."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "How could teachers make sure students actually learn when AI is available?",
+    "structure": [
+     "Problem",
+     "Solution 1",
+     "Solution 2",
+     "Result"
+    ],
+    "patterns": [
+     "The main challenge is ...",
+     "Teachers could ...",
+     "Another idea is ..."
+    ],
+    "vocabulary": [
+     "oral explanation",
+     "process",
+     "assignment",
+     "in class"
+    ],
+    "modelAnswers": [
+     "The main challenge is that AI can produce the final product instantly. Teachers could grade the process, for example by asking students to submit their notes and drafts. Another idea is short oral explanations in class. That way, students must understand their work, not just paste it."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Hypothetical",
+    "timing": "45 sec",
+    "prompt": "In ten years, how do you think students will learn differently from today?",
+    "structure": [
+     "Prediction",
+     "Detail",
+     "Concern",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I think students will ...",
+     "For example, ...",
+     "However, ..."
+    ],
+    "vocabulary": [
+     "personal AI tutor",
+     "customized",
+     "independent thinking",
+     "teacher's role"
+    ],
+    "modelAnswers": [
+     "I think students will have personal AI tutors that customize lessons to each learner. For example, a student weak in math might get extra practice automatically. However, teachers will become even more important as guides who teach students to question information and think independently."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 300,
+  "title": "Teenagers and Smartphone Habits",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about how young people use their phones. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit X3 — 自編進階題｜雙折線圖數據描述＋因果＋經驗反思＋利弊＋問題解決｜青少年手機活動十年變化",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. What do you usually do on your phone in your free time?",
+    "structure": [
+     "Answer",
+     "Detail",
+     "Example",
+     "Feeling"
+    ],
+    "patterns": [
+     "Most of the time, I ...",
+     "For instance, ...",
+     "I enjoy it because ..."
+    ],
+    "vocabulary": [
+     "short videos",
+     "post photos",
+     "scroll",
+     "check in"
+    ],
+    "modelAnswers": [
+     "Most of the time, I watch short videos on TikTok and post photos on Instagram. For instance, when I visit a new café with friends, I usually check in and share a picture. I enjoy it because it's relaxing and helps me stay connected, but sometimes I scroll for much longer than I planned."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say short videos are harmful to young people's ability to concentrate. What do you think?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I tend to agree, because ...",
+     "Personally, I've noticed that ...",
+     "So I think ..."
+    ],
+    "vocabulary": [
+     "attention span",
+     "concentrate",
+     "constant stimulation",
+     "long article"
+    ],
+    "modelAnswers": [
+     "I tend to agree, because short videos give you a new stimulus every few seconds. Personally, I've noticed that after watching clips for an hour, it's much harder to concentrate on a long article. So I think short videos are fine in small amounts, but heavy use can really weaken our attention span."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "What could help teenagers spend less time scrolling on their phones?",
+    "structure": [
+     "Problem",
+     "Solution 1",
+     "Solution 2",
+     "Result"
+    ],
+    "patterns": [
+     "The biggest issue is ...",
+     "One simple step is ...",
+     "Parents could also ..."
+    ],
+    "vocabulary": [
+     "screen-time limit",
+     "autoplay",
+     "notifications",
+     "phone-free"
+    ],
+    "modelAnswers": [
+     "The biggest issue is that apps are designed to keep us watching. One simple step is to set screen-time limits and turn off autoplay and notifications. Parents could also make dinner time phone-free. When I tried these steps, my screen time dropped by half in a month."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Hypothetical",
+    "timing": "45 sec",
+    "prompt": "How do you think teenagers will use their phones ten years from now?",
+    "structure": [
+     "Prediction",
+     "Detail",
+     "Concern",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I imagine that ...",
+     "For example, ...",
+     "My concern is that ..."
+    ],
+    "vocabulary": [
+     "AI assistant",
+     "personalized",
+     "voice",
+     "independent thinking"
+    ],
+    "modelAnswers": [
+     "I imagine that teenagers will talk to AI assistants for almost everything, from homework help to entertainment. For example, AI might create personalized dramas based on what you like. My concern is that young people may stop searching and thinking on their own, so learning to question AI will be very important."
+    ]
+   }
+  ]
  }
 ];

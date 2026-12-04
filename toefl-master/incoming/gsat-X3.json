@@ -1,0 +1,87 @@
+{
+ "category": "Technology",
+ "title": "Should Schools Limit Short-Video Apps?",
+ "zh": "學校該限制短影音App嗎？",
+ "question": "Should schools take action to limit students' use of short-video apps, or should this be left to students and their families?",
+ "questionZh": "學校應採取行動限制學生使用短影音App，還是交給學生和家庭自行決定？",
+ "professor": "Over the past ten years, teenagers' phone habits have changed dramatically. Fewer young people read long posts or search for information themselves, while short videos and instant AI answers have become their main activities. Some educators believe schools should actively limit students' use of short-video apps, for example by blocking them on school Wi-Fi or teaching strict screen-time rules. Others argue that this is a personal or family matter. What do you think, and why?",
+ "david": "Schools should take action. Short-video apps are designed to be addictive, and many students cannot control themselves. Blocking these apps on school Wi-Fi and teaching screen-time rules would protect students' concentration and grades.",
+ "mary": "I think this should be left to students and families. Schools cannot control what students do at home anyway, and banning apps may only make them more attractive. Students need to learn self-control on their own.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "學校應限制短影音",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David / take action 採取行動 / protect 保護",
+     "sample": "[[I agree with David that]] schools should **take action** to **protect** students from short-video apps. Leaving this problem to teenagers alone is unrealistic."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "In addition to …, I would add that 除了…之外，我想補充 / environment 環境 / distraction 干擾 / focus 專注",
+     "sample": "[[In addition to]] protecting grades, [[I would add that]] schools are responsible for creating a good learning **environment**. When classmates watch clips during breaks and even lessons, the constant **distraction** makes it hard for everyone to **focus**."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example 例如 / block 封鎖 / Wi-Fi 無線網路 / noticeably 明顯地",
+     "sample": "[[For example,]] after my school **blocked** TikTok on its **Wi-Fi** last year, students began chatting and reading during breaks, and our test scores improved **noticeably**. Many students said they felt calmer and less tired."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary raises a valid point about …, but 雖然 Mary 的觀點有道理，但 / self-control 自制力 / designed 設計來 / support 支持",
+     "sample": "[[Mary raises a valid point about]] **self-control**, [[but]] these apps are **designed** by experts to keep users hooked. Teenagers need **support** while they build that skill. Schools can provide that support during the day."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, I believe that 基於這些理由，我認為 / reasonable limits 合理限制 / healthy habits 健康習慣",
+     "sample": "[[For these reasons, I believe that]] **reasonable limits** at school help students develop **healthy habits**. Families can then continue the effort at home."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "交給學生與家庭決定",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with Mary because 我站在 Mary 這邊，因為 / responsibility 責任 / families 家庭",
+     "sample": "[[I side with Mary because]] managing phone use is mainly the **responsibility** of students and their **families**. Families know their children's needs best."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another point worth mentioning is that 另一個值得一提的是 / mobile data 行動數據 / workaround 繞過的方法 / ineffective 無效的",
+     "sample": "[[Another point worth mentioning is that]] school bans are often **ineffective**. Most students have **mobile data**, so blocking apps on Wi-Fi simply teaches them to find a **workaround** rather than to change their habits."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … as an example 以…為例 / screen-time limit 螢幕時間限制 / agree on 共同決定 / cut by half 減半",
+     "sample": "[[Take]] my own family [[as an example.]] My parents and I **agreed on** a thirty-minute **screen-time limit** and phone-free dinners, and my screen time was **cut by half** within a month. Because I helped set the rules, I actually followed them."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that …, he overlooks the fact that 雖然 David 說得對…，但他忽略了 / addictive 上癮的 / graduate 畢業",
+     "sample": "[[Although David is right that]] these apps are **addictive**, [[he overlooks the fact that]] students will **graduate** one day and must control themselves without school rules. Learning self-control now is better preparation."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, … should … 因此…應該 / teach 教導 / rather than 而非 / ban 禁止",
+     "sample": "[[Therefore,]] schools [[should]] **teach** media literacy **rather than** **ban** apps. Students will then make wiser choices on their own."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit X3 — 自編進階題｜雙折線圖數據描述＋因果＋經驗反思＋利弊＋問題解決｜青少年手機活動十年變化"
+}

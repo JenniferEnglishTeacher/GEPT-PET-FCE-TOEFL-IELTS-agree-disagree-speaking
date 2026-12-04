@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Have Teachers Lost Their Authority?",
+ "zh": "老師失去權威了嗎？",
+ "question": "Should parents always support teachers' decisions about discipline, or should they be free to challenge them?",
+ "questionZh": "家長應該一律支持老師的管教決定，還是可以自由地提出質疑？",
+ "professor": "This week we are discussing how the relationship between schools and families has changed. In the past, when a teacher reported a problem, most parents simply supported the teacher and corrected their child at home. Today, many parents question teachers' decisions, and some teachers say they are afraid to discipline students because of complaints or even lawsuits. Should parents always support teachers' decisions about discipline, or should they be free to challenge them? Why?",
+ "david": "Parents should support teachers. Teachers are trained professionals, and they see how a child behaves in a group, which parents never do. If parents keep challenging every decision, teachers will stop correcting bad behavior and the whole class will suffer.",
+ "mary": "Parents should be free to challenge teachers. Teachers can make mistakes or treat students unfairly, and children need someone to stand up for them. Protecting children's rights is more important than protecting a teacher's authority.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "家長應支持老師的管教",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David / support 支持 / discipline 管教 / in most cases 在多數情況下",
+     "sample": "[[I agree with David that]] parents should **support** teachers' **discipline** decisions [[in most cases.]]"
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "In addition to …, I would add that 除了…之外，我想補充 / mixed messages 矛盾的訊息 / take advantage of 利用 / consistent 一致的",
+     "sample": "[[In addition to]] the point about the whole class, [[I would add that]] children need **consistent** rules. When parents and teachers send **mixed messages**, students quickly learn to **take advantage of** the conflict and avoid responsibility for their actions. Clear and steady limits help young people develop self-control."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For example 例如 / blast music 大聲放音樂 / file a complaint 投訴 / lose the lesson 整堂課泡湯",
+     "sample": "[[For example,]] two classmates of mine **blasted music** during a chemistry lesson and warned our teacher that their parents would **file a complaint**. She gave up, and the other thirty of us **lost the whole lesson**."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary raises a valid point about …, but 雖然 Mary 的觀點有道理，但 / unfair treatment 不公平對待 / proper channels 正式管道 / meeting 會談",
+     "sample": "[[Mary raises a valid point about]] **unfair treatment**, [[but]] parents can raise concerns through **proper channels**, such as a calm **meeting**, rather than threatening teachers. Such conversations solve problems without damaging trust."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, I believe that 基於這些理由，我認為 / mutual trust 互信 / foundation 基礎",
+     "sample": "[[For these reasons, I believe that]] **mutual trust** between home and school is the **foundation** of good education."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "家長可以質疑老師的決定",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with Mary because 我站在 Mary 這邊，因為 / challenge 質疑 / protect 保護",
+     "sample": "[[I side with Mary because]] parents have both the right and the duty to **challenge** decisions that may **harm** their children."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another point worth mentioning is that 另一個值得一提的是 / accountability 問責 / improve 改進 / feedback 回饋",
+     "sample": "[[Another point worth mentioning is that]] **accountability** helps teachers **improve**. Just like doctors or engineers, teachers benefit from **feedback**, and honest questions from parents can lead to fairer and more effective classroom rules. Silence, on the other hand, allows poor practices to continue."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take … as an example 以…為例 / humiliate 羞辱 / in front of the class 在全班面前 / apologize 道歉",
+     "sample": "[[Take]] my cousin's experience [[as an example.]] A teacher **humiliated** him **in front of the class** for a mistake he did not make. Only after his mother questioned the teacher did the school investigate, and the teacher **apologized**."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that …, he overlooks the fact that 雖然 David 說得對…，但他忽略了 / professionals 專業人士 / mistakes 錯誤",
+     "sample": "[[Although David is right that]] teachers are **professionals**, [[he overlooks the fact that]] professionals also make **mistakes**. Children deserve an adult who checks the facts."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, … should … 因此，…應該 / respectful 尊重的 / dialogue 對話",
+     "sample": "[[Therefore,]] parents [[should]] feel free to ask questions, as long as they do so through **respectful dialogue**."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit X1 — 自編進階題｜雙圖古今對照＋因果＋經驗反思＋利弊＋問題解決｜師生與親師關係的轉變"
+}

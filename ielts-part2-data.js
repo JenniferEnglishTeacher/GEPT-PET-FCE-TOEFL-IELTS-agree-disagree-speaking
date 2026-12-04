@@ -18359,6 +18359,159 @@ window.IELTS_PART2 = [
     "a": "**I'd say** mainly governments **and** big companies, **because** they can make large-scale changes, **like** investing in renewable energy. **That said,** individuals still matter, **since** our choices put pressure on businesses to change."
    }
   ]
+ },
+ {
+  "id": "gsat9-1",
+  "theme": "GSAT Essay Topics 9",
+  "themeZh": "學測作文主題 9",
+  "setLabel": "Set 1",
+  "title": "Describe a teacher who had a great influence on you.",
+  "cues": [
+   "who the teacher was",
+   "what subject he or she taught",
+   "how he or she treated students",
+   "and explain why this teacher influenced you so much."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Ms. Chen – Grade 8 homeroom + English teacher; strict but fair"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "clear rules day 1; contact book notes every week; called my mum when grades dropped"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "I talked back once → she didn't shout, kept me after class → asked why → found out I was stressed; next day apologized"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "authority + kindness; learned respect is two-way; now want to be a teacher? / still use her study plan"
+   }
+  ],
+  "sample": [
+   "**Okay, so** the teacher I'd like to talk about is Ms. Chen, **who** was my homeroom and English teacher in the eighth grade. **To be honest,** she was famous for being strict, **but** every student would also tell you she was fair.",
+   "**From the very first day,** she set clear rules, **like** no phones in class and homework handed in by eight a.m. **Every week,** she wrote short notes in our contact books, **and** if someone's grades dropped, she would call their parents **straight away**.",
+   "**I remember one time** I talked back to her in front of the whole class, **because** I was stressed about a test. **Instead of** shouting, she calmly asked me to stay after class. **Then** she asked me what was wrong, **and** I ended up telling her about all the pressure I was under. **The next day,** I apologized, **and** she helped me make a study plan.",
+   "**The reason she influenced me so much** is that she showed me authority and kindness can go together. **Thanks to her,** I learned that respect is a two-way street. **Even now,** I still use the study plan she taught me."
+  ],
+  "followUps": [
+   {
+    "q": "Do students respect teachers less than they used to?",
+    "a": "**In some ways, yes.** **For example,** students today question teachers more openly. **However,** I don't think that's always disrespect; **sometimes** it shows curiosity. **The problem** is when questioning turns into rudeness."
+   },
+   {
+    "q": "Should parents always support the teacher's decisions?",
+    "a": "**Not always,** **but** they should listen to the teacher first. **For instance,** if a child complains, parents can ask for a meeting **instead of** sending an angry message. **That way,** both sides can understand the situation."
+   },
+   {
+    "q": "What makes a good teacher?",
+    "a": "**I think** a good teacher combines high standards with real care. **On the one hand,** they set clear rules. **On the other hand,** they notice when students are struggling **and** offer help."
+   }
+  ]
+ },
+ {
+  "id": "gsat9-2",
+  "theme": "GSAT Essay Topics 9",
+  "themeZh": "學測作文主題 9",
+  "setLabel": "Set 2",
+  "title": "Describe a time when you used technology to help you study.",
+  "cues": [
+   "what technology you used",
+   "what you were studying",
+   "how you used it",
+   "and explain whether it helped you learn."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "AI chatbot – presentation on renewable energy – last semester"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "tired after mock exams; typed 1 sentence → pasted answer into slides; felt proud"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "teacher's follow-up Q → mind went blank; couldn't explain my own chart; 30 pairs of eyes"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "lesson: think first, ask later; now read + notes first, AI only for hard parts, fact-check; much better grade next time"
+   }
+  ],
+  "sample": [
+   "**Okay, so** I'd like to talk about the time I used an AI chatbot for a presentation on renewable energy last semester, **which** taught me a lesson I'll never forget.",
+   "**At that time,** I was exhausted after a week of mock exams, **so** I typed a single sentence into the chatbot **and** pasted its answer straight into my slides. **To be honest,** the slides looked amazing, **and** I felt quite proud of myself.",
+   "**However,** during the presentation, my teacher asked me a simple follow-up question about one of my charts, **and** my mind went completely blank. I couldn't explain my own slide, **and** I could feel thirty pairs of eyes on me. **It was** one of the most embarrassing moments of my school life.",
+   "**So did it help me learn?** **Not that time,** **but** it changed my habits. **These days,** I follow one simple rule: think first, ask later. I read **and** take notes before I open the chatbot, **and** I only ask it about the parts I don't understand. **As a result,** my next presentation got a much better grade, **and** this time I could answer every question."
+  ],
+  "followUps": [
+   {
+    "q": "Do you think students rely too much on technology today?",
+    "a": "**In many cases, yes.** **For example,** some students can't do simple calculations without a phone. **That said,** technology itself isn't the problem; **it's more about** whether students still practise basic skills."
+   },
+   {
+    "q": "Should schools allow students to use AI for homework?",
+    "a": "**I think so,** **but** with clear rules. **For instance,** students could use AI to explain concepts **but** must write the answers themselves. **Teachers could also** ask students to explain their work orally."
+   },
+   {
+    "q": "Are libraries still important in the age of AI?",
+    "a": "**Definitely.** **For one thing,** libraries offer reliable, checked information. **For another,** they're quiet places to concentrate, **which** is hard to find at home."
+   }
+  ]
+ },
+ {
+  "id": "gsat9-3",
+  "theme": "GSAT Essay Topics 9",
+  "themeZh": "學測作文主題 9",
+  "setLabel": "Set 3",
+  "title": "Describe an app on your phone that you use too much.",
+  "cues": [
+   "what the app is",
+   "when you started using it",
+   "how often and how long you use it",
+   "and explain how you feel about using it so much."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "TikTok – short videos – since junior high"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "endless feed; dance, cooking hacks, AI dramas; open it 'for five minutes'"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "one night → 1 a.m.; homework undone; screen-time report: 5+ hours/day"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "guilty + tired; 30-min limit, autoplay off, phone outside bedroom; time cut by half; follow science accounts"
+   }
+  ],
+  "sample": [
+   "**Well,** the app I use far too much is TikTok, **which** I started using when I was in junior high, **mainly because** all my friends were talking about the videos they'd watched.",
+   "**Basically,** it shows you an endless feed of short clips, **like** dance challenges, cooking hacks **and,** recently, AI-generated short dramas. **The problem is** that I always tell myself I'll watch it for five minutes, **but** it never ends there.",
+   "**For example,** one night last winter, I opened it before doing my English homework, **and** the next thing I knew, it was almost one in the morning. **Then** I checked my screen-time report **and** found I was spending over five hours a day on it, **which** really shocked me.",
+   "**To be honest,** I felt guilty **and** exhausted. **So** I set a thirty-minute daily limit, turned off autoplay **and** started charging my phone outside my bedroom. **As a result,** my screen time dropped by half, **and** now I mostly follow science accounts, **so** I actually learn something."
+  ],
+  "followUps": [
+   {
+    "q": "Why are short videos so popular among young people?",
+    "a": "**Mainly because** they're quick and entertaining. **On top of that,** the algorithm learns what you like **and** keeps showing you similar clips, **so** it's really hard to stop."
+   },
+   {
+    "q": "Should schools teach students how to use social media?",
+    "a": "**Absolutely.** **For instance,** students could learn how algorithms work **and** how to check whether information is true. **That would help them** use apps more wisely."
+   },
+   {
+    "q": "Do you think people will still read long texts in the future?",
+    "a": "**I hope so.** **Admittedly,** fewer people read long articles now. **However,** deep reading is still essential for study **and** work, **so** I think schools and families need to protect it."
+   }
+  ]
  }
 ]
 ;
