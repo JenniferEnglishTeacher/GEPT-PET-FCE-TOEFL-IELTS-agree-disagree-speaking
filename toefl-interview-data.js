@@ -30025,5 +30025,461 @@ window.TOEFL_INTERVIEW_SETS = [
     ]
    }
   ]
+ },
+ {
+  "number": 294,
+  "title": "Automation in Daily Life",
+  "category": "Interview Practice · Technology & AI",
+  "intro": "You have agreed to take part in a research study about automation and jobs. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 116-2 — 116超模學測 第2回｜看圖舉例＋看法申論｜AI時代：人力會被科技完全取代嗎？",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, can you describe a self-service machine you use in your daily life?",
+    "structure": [
+     "Answer: the machine",
+     "Where / how often",
+     "How it works",
+     "Feeling"
+    ],
+    "patterns": [
+     "One machine I use almost every day is ...",
+     "You simply ...",
+     "It saves me ..."
+    ],
+    "vocabulary": [
+     "self-checkout",
+     "scan",
+     "barcode",
+     "queue"
+    ],
+    "modelAnswers": [
+     "One machine I use almost every day is the self-checkout at the convenience store near my school. You simply scan the barcode, tap your transit card and leave. It saves me a lot of time in the morning, because I don't have to queue behind people buying coffee."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people say self-service machines make shopping less friendly. Do you agree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Balance"
+    ],
+    "patterns": [
+     "To some extent, yes.",
+     "For example, ...",
+     "That said, ..."
+    ],
+    "vocabulary": [
+     "human touch",
+     "chat",
+     "efficient",
+     "elderly"
+    ],
+    "modelAnswers": [
+     "To some extent, yes. For example, the cashier at our old supermarket used to chat with my grandmother, and that small conversation made her day. Machines are efficient, but they can't offer that human touch. That said, for busy students like me, speed is often more important than conversation."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Do you think robots and AI will completely replace human workers one day?",
+    "structure": [
+     "Position",
+     "Reason 1",
+     "Reason 2",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I don't think they will completely ...",
+     "First, ...",
+     "Also, ..."
+    ],
+    "vocabulary": [
+     "empathy",
+     "judgment",
+     "creativity",
+     "unexpected"
+    ],
+    "modelAnswers": [
+     "I don't think they will completely replace us. First, many jobs, like nursing and teaching, depend on empathy. Also, machines struggle with unexpected situations; when my flight was canceled, only a human agent could rebook us. So I think AI will change most jobs, but not remove the need for people."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Advice / Future",
+    "timing": "45 sec",
+    "prompt": "What skills do you think young people should develop to prepare for a future with more automation?",
+    "structure": [
+     "Main skill",
+     "Why",
+     "Second skill",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "The most important skill is probably ...",
+     "because machines can't ...",
+     "Another useful skill is ..."
+    ],
+    "vocabulary": [
+     "communication",
+     "creativity",
+     "adapt",
+     "lifelong learning"
+    ],
+    "modelAnswers": [
+     "The most important skill is probably communication, because machines can't build trust with people the way humans can. Another useful skill is the ability to adapt and keep learning, since the jobs we'll do in twenty years may not even exist yet. Creativity matters too, so I try to take part in projects, not just exams."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 295,
+  "title": "Courtesy on Public Transportation",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about behavior on public transportation. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 116-3 — 116超模學測 第3回｜贊成／反對＋個人經驗佐證｜該不該廢除博愛座？",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. How often do you take public transportation, and what is it usually like?",
+    "structure": [
+     "Answer: how often",
+     "Route",
+     "What it's like",
+     "Feeling"
+    ],
+    "patterns": [
+     "I take the ... almost every day.",
+     "During the rush hour, ...",
+     "Most of the time, ..."
+    ],
+    "vocabulary": [
+     "MRT",
+     "packed",
+     "rush hour",
+     "commute"
+    ],
+    "modelAnswers": [
+     "I take the MRT almost every day to get to school. During the rush hour, the trains are packed and it's hard to find a seat, but they're always on time. Most of the time people are polite and quiet, so I usually use the commute to review vocabulary on my phone."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe priority seats should be removed because they cause arguments. What do you think?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I think they should be kept, because ...",
+     "For example, ...",
+     "The real problem is ..."
+    ],
+    "vocabulary": [
+     "vulnerable",
+     "attitude",
+     "elderly",
+     "guarantee"
+    ],
+    "modelAnswers": [
+     "I think they should be kept, because they guarantee a seat for elderly and pregnant passengers. For example, my grandfather uses a cane, and he always heads straight for the priority area. The real problem is people's attitudes, not the seats, so better education would solve more than removing them."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "People with invisible illnesses are sometimes criticized for using priority seats. How could this problem be solved?",
+    "structure": [
+     "Acknowledge",
+     "Solution",
+     "How it works",
+     "Result"
+    ],
+    "patterns": [
+     "That's a difficult situation.",
+     "One solution would be ...",
+     "That way, ..."
+    ],
+    "vocabulary": [
+     "badge",
+     "awareness",
+     "invisible illness",
+     "judge"
+    ],
+    "modelAnswers": [
+     "That's a difficult situation, because you can't see someone's illness. One solution would be a small badge that people with hidden conditions could wear, like the ones for pregnant women. Cities could also run awareness campaigns. That way, other passengers would understand instead of judging them."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Hypothetical",
+    "timing": "45 sec",
+    "prompt": "If you were in charge of the MRT, what is one change you would make to improve passengers' experience?",
+    "structure": [
+     "The change",
+     "Reason",
+     "Detail",
+     "Benefit"
+    ],
+    "patterns": [
+     "If I were in charge, I would ...",
+     "because ...",
+     "This would ..."
+    ],
+    "vocabulary": [
+     "announcement",
+     "courtesy",
+     "carriage",
+     "crowding"
+    ],
+    "modelAnswers": [
+     "If I were in charge, I would add more trains during the rush hour, because crowding is the root of most arguments. When people aren't squeezed together, they're more patient and willing to give up seats. This would make the whole journey calmer for everyone, especially elderly passengers."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 296,
+  "title": "Concerts and Fan Spending",
+  "category": "Interview Practice · Work & Money",
+  "intro": "You have agreed to take part in a research study about entertainment spending among young people. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 116-4 — 116超模學測 第4回｜雙圖描述＋贊成／反對｜粉絲演唱會消費與泰勒絲經濟學（Swiftonomics）",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. Have you ever been to a concert or another live event? Tell me about it.",
+    "structure": [
+     "Answer: the event",
+     "Detail",
+     "Highlight",
+     "Feeling"
+    ],
+    "patterns": [
+     "Yes, last year I went to ...",
+     "The best part was ...",
+     "It was worth it because ..."
+    ],
+    "vocabulary": [
+     "concert",
+     "atmosphere",
+     "encore",
+     "sold out"
+    ],
+    "modelAnswers": [
+     "Yes, last year I went to my favorite band's concert at the Taipei Dome. The tickets sold out in minutes, so I was really lucky. The best part was the encore, when everyone sang my favorite song together. It was worth it because the atmosphere was something you can't experience on a screen."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some young people spend months of savings on a single concert ticket. Is that a wise decision?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Condition",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "It depends on ...",
+     "If ..., then ...",
+     "But if ..., it's not wise."
+    ],
+    "vocabulary": [
+     "savings",
+     "budget",
+     "priorities",
+     "regret"
+    ],
+    "modelAnswers": [
+     "It depends on their situation. If they've saved the money themselves and still have enough for important things like school fees, then I think it's a reasonable choice, because experiences create lasting memories. But if they have to borrow money or skip necessities, it's not wise, and they'll probably regret it later."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Ticket scalpers and bots make it hard for real fans to buy tickets. What could be done about this?",
+    "structure": [
+     "Acknowledge",
+     "Solution 1",
+     "Solution 2",
+     "Result"
+    ],
+    "patterns": [
+     "That's a serious problem.",
+     "One solution is to ...",
+     "Another idea would be ..."
+    ],
+    "vocabulary": [
+     "real-name tickets",
+     "resale",
+     "lottery",
+     "verify"
+    ],
+    "modelAnswers": [
+     "That's a serious problem. One solution is to use real-name tickets, so buyers must show ID at the entrance. Another idea would be an official resale platform where tickets can only be resold at the original price. That way, scalpers couldn't make a profit, and real fans would have a fair chance."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Opinion / Future",
+    "timing": "45 sec",
+    "prompt": "Should cities spend public money to attract international superstars' tours?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Concern",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I think it can be worthwhile, because ...",
+     "However, cities should ...",
+     "Overall, ..."
+    ],
+    "vocabulary": [
+     "tourism",
+     "public money",
+     "revenue",
+     "infrastructure"
+    ],
+    "modelAnswers": [
+     "I think it can be worthwhile, because big tours bring tourists who spend money on hotels, food and transport, so the city earns back more than it spends. However, cities should also invest in better transport and crowd control, so residents aren't negatively affected. Overall, it's a good investment if it's well planned."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 297,
+  "title": "Young People's Worries About the Future",
+  "category": "Interview Practice · Society & Environment",
+  "intro": "You have agreed to take part in a research study about young people's hopes and worries for the future. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 116-6 — 116超模學測 第6回｜圓餅圖描述＋原因分析＋個人看法｜青少年最擔憂的未來問題",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. When you think about your future, what is one thing that worries you?",
+    "structure": [
+     "Answer: the worry",
+     "Why",
+     "Example",
+     "Feeling"
+    ],
+    "patterns": [
+     "One thing that worries me is ...",
+     "This is because ...",
+     "For example, ..."
+    ],
+    "vocabulary": [
+     "job security",
+     "AI",
+     "translator",
+     "competition"
+    ],
+    "modelAnswers": [
+     "One thing that worries me is job security. This is because I want to be a translator, and AI tools can already translate long articles in seconds. For example, my teacher said some companies have cut their translation staff in half. It makes me a little nervous about choosing my major."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "A survey found that nearly half of teenagers fear being replaced by robots. Do you think this fear is reasonable?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Balance",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "Partly, yes.",
+     "AI is developing fast, so ...",
+     "However, ..."
+    ],
+    "vocabulary": [
+     "reasonable",
+     "automation",
+     "new jobs",
+     "adapt"
+    ],
+    "modelAnswers": [
+     "Partly, yes. AI is developing so fast that many routine jobs really will disappear. However, technology has always created new jobs as well, like app developers and data analysts. So I think the fear is understandable, but young people who keep learning and adapting will still find good opportunities."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "What could schools do to help students feel less anxious about their future careers?",
+    "structure": [
+     "Acknowledge",
+     "Solution 1",
+     "Solution 2",
+     "Result"
+    ],
+    "patterns": [
+     "I think schools could ...",
+     "They could also ...",
+     "That would help students ..."
+    ],
+    "vocabulary": [
+     "career counseling",
+     "internship",
+     "workshop",
+     "skills"
+    ],
+    "modelAnswers": [
+     "I think schools could offer more career counseling, so students can talk about their worries with someone who knows the job market. They could also invite professionals to run workshops or arrange short internships. That would help students see what real jobs look like and feel more confident about their choices."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Hypothetical",
+    "timing": "45 sec",
+    "prompt": "If you could solve one global problem, which one would you choose and why?",
+    "structure": [
+     "Choice",
+     "Reason",
+     "How",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "If I could solve one problem, I would choose ...",
+     "because it is linked to ...",
+     "I would ..."
+    ],
+    "vocabulary": [
+     "climate change",
+     "renewable energy",
+     "food shortage",
+     "poverty"
+    ],
+    "modelAnswers": [
+     "If I could solve one problem, I would choose climate change, because it is linked to so many others, such as food shortages and poverty. I would invest heavily in renewable energy and better public transport. If the climate were stable, many other problems would become much easier to deal with."
+    ]
+   }
+  ]
  }
 ];

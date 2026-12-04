@@ -18155,6 +18155,210 @@ window.IELTS_PART2 = [
     "a": "**Generally speaking**, young people spend more time online, gaming or meeting friends in cafés. **Older people**, **on the other hand**, tend to do more outdoor activities, like hiking or gardening. **Interestingly**, though, more young people now join their parents on weekend trips, **as** travel has become a shared hobby."
    }
   ]
+ },
+ {
+  "id": "gsat8-1",
+  "theme": "GSAT Essay Topics 8",
+  "themeZh": "學測作文主題 8",
+  "setLabel": "Set 1",
+  "title": "Describe a piece of technology that has replaced a job people used to do.",
+  "cues": [
+   "what the technology is",
+   "where you have seen it",
+   "what job it has replaced",
+   "and explain how you feel about this change."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "self-checkout machines – supermarket + convenience store near home – replaced cashiers"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "scan barcode, bag it, pay by card/phone; 4 machines + 1 staff member watching"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "first time w/ mum → item wouldn't scan → beeping, queue behind us; staff came to help; now use it every week"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "mixed feelings: faster, no queue BUT miss friendly cashier who remembered us; worry about jobs; elderly struggle"
+   }
+  ],
+  "sample": [
+   "**Okay, so** a piece of technology I've noticed replacing human workers is the self-checkout machine, **which** you can now find in my local supermarket **and** in the convenience store near my home.",
+   "**Basically,** you scan each item's barcode yourself, put it in a bag **and** pay by card or with your phone. **In my supermarket,** there are four of these machines **and** just one staff member keeping an eye on all of them, **whereas** a few years ago there were four cashiers.",
+   "**I remember** the first time I used one with my mum. **One of our items** simply wouldn't scan, **so** the machine kept beeping **and** a queue started to form behind us, **which** was quite embarrassing. **Eventually,** the staff member came over **and** fixed it in seconds. **These days, though,** we use it every week without any problems.",
+   "**To be honest,** I have mixed feelings about it. **On the one hand,** it's faster **and** I hardly ever have to queue. **On the other hand,** I miss the friendly cashier who used to remember our names. **I also worry** about what happens to those workers, **and** older people like my grandmother still find the machines confusing."
+  ],
+  "followUps": [
+   {
+    "q": "Which jobs do you think are most likely to be replaced by machines?",
+    "a": "**I'd say** jobs that involve repetitive tasks. **For example,** cashiers, factory workers **and** some drivers. **On top of that,** basic office jobs such as data entry are already being done by software."
+   },
+   {
+    "q": "Which jobs will always need humans?",
+    "a": "**I think** jobs that depend on empathy and judgment. **For instance,** nurses, teachers **and** counselors need to understand people's feelings. **In addition,** creative jobs still rely heavily on human imagination."
+   },
+   {
+    "q": "How should governments help workers who lose their jobs to automation?",
+    "a": "**Well,** the most important thing is retraining. **For example,** governments could offer free courses in new skills. **They could also** support people financially while they're changing careers, **so** nobody is left behind."
+   }
+  ]
+ },
+ {
+  "id": "gsat8-2",
+  "theme": "GSAT Essay Topics 8",
+  "themeZh": "學測作文主題 8",
+  "setLabel": "Set 2",
+  "title": "Describe a time when you saw someone being kind to a stranger on public transportation.",
+  "cues": [
+   "when and where it happened",
+   "who was involved",
+   "what the person did",
+   "and explain how you felt about it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "MRT Red Line – last week, 7:30 a.m. – packed train"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "high school boy in priority seat, earphones in; old woman w/ 2 heavy shopping bags got on at Daan"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "he noticed at once → stood up, smiled, carried her bags; she tried to give him a candy; he refused politely"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "warm feeling; reminded me kindness is normal, not just viral fights; now I look up from my phone more"
+   }
+  ],
+  "sample": [
+   "**Okay, so** this happened just last week on the MRT Red Line, at about half past seven in the morning, **when** the train was absolutely packed with students and office workers.",
+   "**At one point,** I noticed a high school boy sitting in a priority seat with his earphones in. **Then,** at Daan Station, an elderly woman got on carrying two heavy shopping bags, **and** she was clearly struggling to keep her balance.",
+   "**What impressed me** was that the boy noticed her immediately. **Without any hesitation,** he stood up, gave her a big smile **and** even helped her put the bags under the seat. **After that,** she tried to give him a piece of candy to say thank you, **but** he politely refused **and** went back to his music.",
+   "**To be honest,** it gave me a really warm feeling. **These days,** we mostly hear about passengers arguing over priority seats online, **so** it reminded me that kindness is actually normal. **Since then,** I've been trying to look up from my phone more often, **just in case** someone near me needs help."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some people refuse to give up their seats on public transport?",
+    "a": "**I think** there are a few reasons. **For example,** some people are genuinely exhausted after work. **Others** simply don't notice, **because** they're staring at their phones. **In addition,** people with hidden illnesses may need the seat themselves."
+   },
+   {
+    "q": "Should rules on public transport be enforced with fines?",
+    "a": "**Personally,** I don't think fines are the answer for things like giving up seats. **Instead,** education works better, **like** announcements and posters. **However,** for dangerous behavior, such as eating near the doors or blocking exits, fines might be necessary."
+   },
+   {
+    "q": "How can cities make public transportation friendlier for elderly people?",
+    "a": "**Well,** one idea is to install more elevators **and** benches at stations. **Another** is to train staff to offer help. **On top of that,** clear signs with large letters would make it easier for older passengers to find their way."
+   }
+  ]
+ },
+ {
+  "id": "gsat8-3",
+  "theme": "GSAT Essay Topics 8",
+  "themeZh": "學測作文主題 8",
+  "setLabel": "Set 3",
+  "title": "Describe a live performance you enjoyed watching.",
+  "cues": [
+   "what the performance was",
+   "where and when you saw it",
+   "who you went with",
+   "and explain why you enjoyed it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "my favorite band's concert – Taipei Dome – last spring"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "w/ cousin; tickets sold out in 3 min → refreshed page 20 times; queued 4 hrs, swapped bracelets w/ strangers"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "lights went down → 40,000 people screamed; my favorite song as encore → cousin & I cried; sang till voice gone"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "paid 3 months of savings → worth it; memory > any gadget; listen to recording when feeling down"
+   }
+  ],
+  "sample": [
+   "**Okay, so** the performance I'd like to describe is my favorite band's concert at the Taipei Dome last spring, **which** I went to with my cousin.",
+   "**To be honest,** just getting the tickets was an adventure. **They sold out** in about three minutes, **and** I had to refresh the page more than twenty times. **On the day itself,** we queued for four hours, **but** it didn't feel long, **because** we were swapping handmade bracelets **and** chatting with strangers who loved the same songs.",
+   "**The moment the lights went down,** forty thousand people screamed at the same time, **which** gave me goosebumps. **The highlight** came at the very end, **when** the band played my favorite song as an encore. My cousin **and** I actually cried, **and** I sang so loudly that I lost my voice the next day.",
+   "**Looking back,** I paid for the ticket with three months of savings, **but** it was completely worth it. **Unlike** a new gadget, the memory hasn't faded at all. **Even now,** whenever I feel stressed about exams, I watch my shaky recording of that night **and** it instantly cheers me up."
+  ],
+  "followUps": [
+   {
+    "q": "Why are concert tickets so expensive nowadays?",
+    "a": "**I think** it's mainly supply and demand. **For example,** superstars play only a few shows in each city, **while** millions of fans want to go. **On top of that,** scalpers buy up tickets **and** resell them at much higher prices."
+   },
+   {
+    "q": "Do big concerts benefit a city?",
+    "a": "**Generally speaking, yes.** **For instance,** fans spend money on hotels, restaurants **and** transport, **which** creates jobs. **However,** residents also suffer from crowds and traffic, **so** cities need good planning."
+   },
+   {
+    "q": "Is it better to watch performances live or online?",
+    "a": "**Personally,** I prefer live shows, **because** the atmosphere can't be copied on a screen. **That said,** online streaming is much cheaper **and** lets people in other countries enjoy the show, **so** both have their place."
+   }
+  ]
+ },
+ {
+  "id": "gsat8-4",
+  "theme": "GSAT Essay Topics 8",
+  "themeZh": "學測作文主題 8",
+  "setLabel": "Set 4",
+  "title": "Describe a problem in the world that you are worried about.",
+  "cues": [
+   "what the problem is",
+   "how you learned about it",
+   "how it affects people",
+   "and explain why you are worried about it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "climate change → extreme heat & stronger typhoons; not top for most teens (7%) but #1 for me"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "learned from geography class + news; Taipei 39°C last summer; typhoon flooded grandma's village"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "elderly neighbor → heatstroke, ambulance; grandma's rice field flooded → lost half the harvest"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "behind other problems (food, poverty); worry for future kids; take MRT, no plastic straws, join beach clean-ups"
+   }
+  ],
+  "sample": [
+   "**Okay, so** the problem I'm most worried about is climate change, **especially** extreme heat and stronger typhoons. **Interestingly,** in a recent survey only seven percent of teenagers chose it as their biggest worry, **but** for me it's number one.",
+   "**I first learned** about it properly in geography class, **and** since then I've noticed it everywhere in the news. **Last summer,** for instance, the temperature in Taipei hit thirty-nine degrees, **and** a typhoon flooded part of my grandmother's village in Yunlin.",
+   "**What really affected me** was that an elderly neighbor of ours collapsed from heatstroke **and** had to be taken away by ambulance. **On top of that,** my grandmother's rice field was underwater for days, **so** she lost about half of her harvest, **which** was a big blow for her.",
+   "**The reason I'm so worried** is that climate change seems to be behind many other problems, **like** food shortages and poverty. **I also worry** about what kind of planet my own children will live on. **So these days,** I take the MRT instead of asking my parents for lifts, avoid plastic straws **and** sometimes join beach clean-ups."
+  ],
+  "followUps": [
+   {
+    "q": "Why do you think most teenagers worry more about jobs than about the environment?",
+    "a": "**I think** it's because jobs affect them directly **and** soon. **For example,** they're about to choose majors and careers, **and** they hear a lot about AI taking over. **In contrast,** environmental problems feel slower and more distant."
+   },
+   {
+    "q": "Should schools teach students how to deal with anxiety about the future?",
+    "a": "**Definitely.** **For one thing,** many students feel stressed but don't know how to talk about it. **For another,** practical lessons on career planning **and** mental health could help them feel more in control."
+   },
+   {
+    "q": "Who is mainly responsible for solving global problems: governments or individuals?",
+    "a": "**I'd say** mainly governments **and** big companies, **because** they can make large-scale changes, **like** investing in renewable energy. **That said,** individuals still matter, **since** our choices put pressure on businesses to change."
+   }
+  ]
  }
 ]
 ;
