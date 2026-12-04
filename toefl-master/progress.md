@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (205)
+## Discussion (209)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -283,6 +283,10 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 203 | Discussion | Education | Should students' evaluations of their teachers play a part in decisions about teachers' pay and promotion? Why or why not? 學生對教師的教學評鑑，應該成為決定教師薪資與升遷的依據之一嗎？為什麼？ | toefl-master/discussion-education.html
 204 | Discussion | Technology & AI | Should governments require technology companies to make their devices easy to repair? Why or why not? 政府應該立法要求科技公司讓電子產品容易維修嗎？為什麼？ | toefl-master/discussion-technology-ai.html
 205 | Discussion | Social media & influencers | Should people share their opinions on controversial issues publicly on social media, or is it wiser to discuss them only in private? Why? 人們應該在社群媒體上公開發表自己對爭議性議題的看法，還是只在私下討論比較明智？為什麼？ | toefl-master/discussion-social-media-influencers.html
+206 | Discussion | Technology & AI | Will human workers eventually be completely replaced by technology? 人力最終會被科技完全取代嗎？ (學測講義 Unit 116-2) | toefl-master/discussion-technology-ai.html
+207 | Discussion | Government & society | Should cities remove priority seats from public transportation? 城市是否應該取消大眾運輸上的博愛座？ (學測講義 Unit 116-3) | toefl-master/discussion-government-society.html
+208 | Discussion | Work & economy | Is it reasonable for young people to spend large amounts of money on concerts and similar experiences? 年輕人花大錢在演唱會等體驗上合理嗎？ (學測講義 Unit 116-4) | toefl-master/discussion-work-economy.html
+209 | Discussion | Technology & AI | Is young people's fear of being replaced by robots and AI justified? 年輕人害怕被機器人和AI取代的擔憂合理嗎？ (學測講義 Unit 116-6) | toefl-master/discussion-technology-ai.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
