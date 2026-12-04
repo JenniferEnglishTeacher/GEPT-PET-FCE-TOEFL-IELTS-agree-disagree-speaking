@@ -77,7 +77,7 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 71 | Email | Application / Job | Applying to Be a Volunteer at an International Film Festival 應徵國際影展志工 (to Ms. Delgado, volunteer manager of the Harbor City International Film Festival — student volunteers check tickets, help the audience find seats and welcome foreign directors and guests for ten days in October; why you want to volunteer (love foreign films, see a big event behind the scenes), a useful skill or experience (fluent English, information desk at the school open day), ask a question about the volunteers' schedule / shifts) | toefl-master/email-application-job.html
 72 | Email | Thanks / Follow-up | Thanking a Bookshop Owner for Donating Books 感謝書店老闆捐書給班級閱讀角 (to Mr. Reed, owner of Corner Bookshop — donated forty English novels and magazines to your class's English reading corner, you write as class representative; thank him + what the class thought of the books, how the books are being used (15-minute morning reading, 30+ books borrowed), invite him to visit the class next Friday) | toefl-master/email-thanks-follow-up.html
 
-## Discussion (209)
+## Discussion (212)
 01 | Discussion | Education | Should STEAM courses be mandatory for all university students? 大學應該把 STEAM 課程列為全體學生的必修嗎？ | toefl-master/discussion-education.html
 02 | Discussion | Technology & AI | Will AI-generated images and videos have a positive or a negative influence on society? AI 生成的圖片與影片對社會的影響是正面還是負面？ | toefl-master/discussion-technology-ai.html
 03 | Discussion | Social media & influencers | Do social media influencers have a mainly positive or a mainly negative influence on young people? 社群媒體網紅對年輕人的影響主要是正面還是負面？ | toefl-master/discussion-social-media-influencers.html
@@ -287,6 +287,9 @@ Category order — Email: Apology / Absence; Request; Complaint / Problem; Inqui
 207 | Discussion | Government & society | Should cities remove priority seats from public transportation? 城市是否應該取消大眾運輸上的博愛座？ (學測講義 Unit 116-3) | toefl-master/discussion-government-society.html
 208 | Discussion | Work & economy | Is it reasonable for young people to spend large amounts of money on concerts and similar experiences? 年輕人花大錢在演唱會等體驗上合理嗎？ (學測講義 Unit 116-4) | toefl-master/discussion-work-economy.html
 209 | Discussion | Technology & AI | Is young people's fear of being replaced by robots and AI justified? 年輕人害怕被機器人和AI取代的擔憂合理嗎？ (學測講義 Unit 116-6) | toefl-master/discussion-technology-ai.html
+210 | Discussion | Education | Should parents always support teachers' decisions about discipline, or should they be free to challenge them? 家長應該一律支持老師的管教決定，還是可以自由地提出質疑？ (學測講義 Unit X1) | toefl-master/discussion-education.html
+211 | Discussion | Education | Should high school students be allowed to use AI tools to complete research assignments? 應該允許高中生使用AI工具完成研究型作業嗎？ (學測講義 Unit X2) | toefl-master/discussion-education.html
+212 | Discussion | Technology & AI | Should schools take action to limit students' use of short-video apps, or should this be left to students and their families? 學校應採取行動限制學生使用短影音App，還是交給學生和家庭自行決定？ (學測講義 Unit X3) | toefl-master/discussion-technology-ai.html
 
 ## Notes for the next run
 - Sample markup in the HTML sources: `<span style="background-color:#fff2a8">` = universal pattern, `<b>` = theme word.
