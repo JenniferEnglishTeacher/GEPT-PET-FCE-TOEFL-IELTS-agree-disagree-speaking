@@ -4078,6 +4078,74 @@
                              "example":  "Knowledge without imagination is sterile; imagination without knowledge is impotent. Together, they are the engine of human progress."
                          }
                      ]
+    },
+    {
+        "id": 121,
+        "question": "Do you agree that minors should be punished under the same laws as adults?",
+        "answer": "Position: I partly disagree. Minors who commit serious violent crimes should face serious consequences, but they shouldn't automatically be treated exactly like adults. Reason: Teenagers' brains are still developing, especially the parts that control impulses and judge risk, so they are more easily influenced by friends and more likely to act without thinking. At the same time, young people are more able to change, so a system that focuses on education and rehabilitation gives society a better chance of turning them into law-abiding adults. Example: After a chef in New York died following an attack in late 2026, and three teenagers were arrested, many people demanded adult punishment, and that anger is understandable. However, a review for the US Centers for Disease Control and Prevention found that young people moved into the adult justice system were more likely to commit violent crimes again than similar teens who stayed in the juvenile system. Wrap-up: So overall, I think judges should look at serious cases one by one, allowing longer sentences for the most violent older teenagers, while still giving most young offenders a real chance to change.",
+        "tip": "AGREE / DISAGREE 同意題 ⏱ Target: 30–60 seconds",
+        "structured": {
+            "position": "I partly disagree. Minors who commit serious violent crimes should face serious consequences, but they shouldn't automatically be treated exactly like adults.",
+            "reason": "Teenagers' brains are still developing, especially the parts that control impulses and judge risk, so they are more easily influenced by friends and more likely to act without thinking. At the same time, young people are more able to change, so a system that focuses on education and rehabilitation gives society a better chance of turning them into law-abiding adults.",
+            "example": "After a chef in New York died following an attack in late 2026, and three teenagers were arrested, many people demanded adult punishment, and that anger is understandable. However, a review for the US Centers for Disease Control and Prevention found that young people moved into the adult justice system were more likely to commit violent crimes again than similar teens who stayed in the juvenile system.",
+            "wrapUp": "So overall, I think judges should look at serious cases one by one, allowing longer sentences for the most violent older teenagers, while still giving most young offenders a real chance to change."
+        },
+        "patterns": [
+            {
+                "pattern": "I partly _______. Minors who commit serious crimes should face serious _______, but they shouldn't automatically be treated exactly like _______.",
+                "example": "I partly disagree. Minors who commit serious crimes should face serious consequences, but they shouldn't automatically be treated exactly like adults."
+            },
+            {
+                "pattern": "Teenagers' brains are still _______, especially the parts that control _______ and judge _______.",
+                "example": "Teenagers' brains are still developing, especially the parts that control impulses and judge risk."
+            },
+            {
+                "pattern": "Young people are more able to _______, so a system that focuses on _______ gives society a better chance.",
+                "example": "Young people are more able to change, so a system that focuses on rehabilitation gives society a better chance."
+            },
+            {
+                "pattern": "Young people moved into the adult system were more likely to _______ again than similar teens who stayed in the _______ system.",
+                "example": "Young people moved into the adult system were more likely to commit violent crimes again than similar teens who stayed in the juvenile system."
+            },
+            {
+                "pattern": "So overall, judges should look at serious cases _______, while still giving most young offenders a real chance to _______.",
+                "example": "So overall, judges should look at serious cases one by one, while still giving most young offenders a real chance to change."
+            }
+        ]
+    },
+    {
+        "id": 122,
+        "question": "Do you think teenagers nowadays are much more mature than those in the past? In which ways? Why or why not?",
+        "answer": "Position: I think teenagers today are more mature in some ways, but less mature in others. Reason: On the one hand, thanks to the internet, they know much more about the world, they are more open-minded, and many of them can express their opinions confidently on issues like climate change or mental health. On the other hand, they are often less independent in daily life, because parents protect them more and they spend less time working, managing money or solving problems on their own. Example: For example, many teenagers I know can discuss global news in English and give impressive presentations, but some of them have never taken a long bus trip alone or cooked a simple meal. In contrast, when my parents were teenagers, they had part-time jobs and looked after their younger brothers and sisters. Wrap-up: So overall, teenagers today are more mature in knowledge and awareness, but they need more chances to build independence and take real responsibility.",
+        "tip": "AGREE / DISAGREE 同意題 ⏱ Target: 30–60 seconds",
+        "structured": {
+            "position": "I think teenagers today are more mature in some ways, but less mature in others.",
+            "reason": "On the one hand, thanks to the internet, they know much more about the world, they are more open-minded, and many of them can express their opinions confidently on issues like climate change or mental health. On the other hand, they are often less independent in daily life, because parents protect them more and they spend less time working, managing money or solving problems on their own.",
+            "example": "For example, many teenagers I know can discuss global news in English and give impressive presentations, but some of them have never taken a long bus trip alone or cooked a simple meal. In contrast, when my parents were teenagers, they had part-time jobs and looked after their younger brothers and sisters.",
+            "wrapUp": "So overall, teenagers today are more mature in knowledge and awareness, but they need more chances to build independence and take real responsibility."
+        },
+        "patterns": [
+            {
+                "pattern": "I think teenagers today are more mature in some _______, but less mature in _______.",
+                "example": "I think teenagers today are more mature in some ways, but less mature in others."
+            },
+            {
+                "pattern": "Thanks to the _______, they know much more about the world and can express their _______ confidently.",
+                "example": "Thanks to the internet, they know much more about the world and can express their opinions confidently."
+            },
+            {
+                "pattern": "They are often less _______ in daily life, because parents _______ them more.",
+                "example": "They are often less independent in daily life, because parents protect them more."
+            },
+            {
+                "pattern": "Many teenagers can _______, but some of them have never _______ alone.",
+                "example": "Many teenagers can give impressive presentations, but some of them have never taken a long bus trip alone."
+            },
+            {
+                "pattern": "So overall, teenagers today are more mature in _______, but they need more chances to build _______.",
+                "example": "So overall, teenagers today are more mature in knowledge and awareness, but they need more chances to build independence."
+            }
+        ]
     }
 ];
 

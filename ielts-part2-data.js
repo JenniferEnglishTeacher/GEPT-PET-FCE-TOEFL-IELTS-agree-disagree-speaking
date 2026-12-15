@@ -10711,6 +10711,57 @@ window.IELTS_PART2 = [
   ]
  },
  {
+  "id": "news-11",
+  "theme": "News & Media",
+  "themeZh": "新聞與媒體",
+  "setLabel": "Set 11",
+  "title": "Describe a news story that left a deep impression on you.",
+  "cues": [
+   "what the news story was",
+   "when and how you heard about it",
+   "how people reacted to it",
+   "and explain why it left a deep impression on you."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "late Nov 2026 → Chinese chef Jacky Liang (Liang Jie Cai, 42) attacked on a Brooklyn subway platform, New York; worked at a Chinese restaurant; a father"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "night before Thanksgiving; died about 9 days later; 3 teenagers aged 12–17 arrested; prosecutors want murder charges; motive still under investigation"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "read it on a news app → friend sent video of the protest; thousands marched across Brooklyn Bridge: “Stop Asian Hate”, “Protect Asian Lives”; rallies in other cities; online debate: punish young suspects like adults?"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "ordinary worker → could be anyone (relatives abroad); shocked by suspects’ age; communities look after each other + wait for the facts before jumping to conclusions"
+   }
+  ],
+  "sample": [
+   "**Okay, so** the news story that has left the deepest impression on me recently is the death of a Chinese chef in New York. His name was Liang Jie Cai, but people called him Jacky Liang. He was forty-two, he worked at a Chinese restaurant in Brooklyn, **and** he was a father.",
+   "**According to** the reports, he was attacked on a subway platform in Brooklyn on the night before Thanksgiving, **and sadly,** he died from his injuries about nine days later. **What shocked me most was that** the three people arrested were teenagers between twelve and seventeen years old. **At the moment,** the police are still investigating why it happened, **and** prosecutors have said they want to bring murder charges.",
+   "**I first read about it** on a news app, **and then** a friend sent me a video of the protest that followed. Thousands of people marched across the Brooklyn Bridge holding signs that said “Stop Asian Hate” and “Protect Asian Lives”, **and** there were rallies in several other cities too. **At the same time,** people online began arguing about whether such young suspects should be punished in the same way as adults.",
+   "**I think** this story stayed with me **for two reasons.** **First,** he was just an ordinary man doing an ordinary job, **so** it felt like it could have happened to anyone, including my own relatives who live abroad. **Second,** the age of the suspects made me wonder how young people can become so violent. **In the end,** it reminded me how important it is for communities to look after each other, **and** to wait for the facts before jumping to conclusions."
+  ],
+  "followUps": [
+   {
+    "q": "Why do some news stories affect people more than others?",
+    "a": "**I think** it’s mainly about how close we feel to the people involved. **For example,** when the victim is an ordinary worker or shares our background, we can easily imagine ourselves in the same situation. **In addition,** videos and photos make a story feel much more real than a short written report."
+   },
+   {
+    "q": "Should the media show violent news in detail?",
+    "a": "**On the one hand,** people have a right to know what is happening, **and** serious reporting can push governments to act. **On the other hand,** showing violent videos again and again can upset viewers and hurt the victim’s family. **So** I think the media should report the facts clearly but avoid shocking images."
+   },
+   {
+    "q": "How can a community respond when something like this happens?",
+    "a": "**First of all,** peaceful marches and vigils let people share their grief and show support for the family. **What’s more,** people can raise money for the family and ask the authorities to make public places safer. **Personally,** I believe the most important thing is to stay united instead of blaming whole groups of people."
+   }
+  ]
+ },
+ {
   "id": "science-1",
   "theme": "Science & Inventions",
   "themeZh": "科學與發明",
