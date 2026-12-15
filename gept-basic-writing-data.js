@@ -1,4 +1,4 @@
-/* GEPT Basic (全民英檢初級) writing — 54 three-picture stories (49 + 5 from 完全攻略本模擬測驗第1–5回, keys 50–54), grouped by situation into 13 主題 (same order as the Word handout).
+/* GEPT Basic (全民英檢初級) writing — 55 three-picture stories (49 + 5 from 完全攻略本模擬測驗第1–5回, keys 50–54, + key 55 Punch news story), grouped by situation into 14 主題 (same order as the Word handout).
    no = display number; key = stable id for saved drafts/mind maps (original topic number; 49 = Typhoon Day Surprise).
    rows: [element, key words, sentence pattern, model sentence (**bold** = pattern)]; optional vocab/patterns/short (useful words, sentence patterns, 50-word version). */
 window.GEPT_BASIC_STORIES = [
@@ -11653,5 +11653,209 @@ window.GEPT_BASIC_STORIES = [
    ]
   ],
   "short": "Yesterday after school, I met two classmates at the school gate. We played basketball on the court for two hours. It was so hot that we sweated a lot. After the game, we were tired and thirsty, so we bought some cold drinks. When I drank the ice-cold soda, I felt cool and comfortable."
+ },
+ {
+  "no": 55,
+  "key": 55,
+  "group": 14,
+  "zh": "小猴子 Punch 的故事篇",
+  "en": "Goodbye, Punch",
+  "prompt": "日本動物園的小猴子 Punch 一出生就被媽媽拋棄，每天抱著橘色玩偶走來走去，很多遊客來拍照。他的影片在社群媒體上爆紅，按讚數和點閱率都很高。後來 Punch 生病過世，看到新聞的人都很震驚，難過得哭了。請根據這些圖片，寫一篇約 50 字的短文。",
+  "img": "img/gept-basic-writing/punch.jpg",
+  "scenes": null,
+  "rows": [
+   [
+    "人物介紹 Who",
+    "baby monkey 小猴子; zoo 動物園",
+    "S + was a + N + at + 地點.",
+    "**Punch was a** baby monkey **at** a zoo in Japan."
+   ],
+   [
+    "身世 Background",
+    "took care of 照顧; zookeepers 動物園管理員",
+    "S + did not + V, so + S + Ved.",
+    "His mother **did not** take care of him, **so** the zookeepers took care of him."
+   ],
+   [
+    "玩偶 Toy",
+    "toy 玩偶",
+    "S + gave + 人 + N.",
+    "They **gave him** an orange toy."
+   ],
+   [
+    "圖一 動作",
+    "hugged 抱著; walked around 走來走去",
+    "S + Ved + N + and Ved + every day.",
+    "He **hugged** the toy **and walked** around with it **every day.**"
+   ],
+   [
+    "遊客 Visitors",
+    "interested in 對…有興趣; took photos 拍照",
+    "人 + were + interested in + N, so + S + Ved.",
+    "Many visitors **were interested in** him, **so** they took a lot of photos."
+   ],
+   [
+    "圖二 爆紅 Famous",
+    "social media 社群媒體; videos 影片",
+    "S + put + N + on + N.",
+    "People **put** his videos **on** social media."
+   ],
+   [
+    "按讚 Likes",
+    "likes 按讚數; views 點閱數",
+    "N + got + a lot of + N + and N.",
+    "The videos **got a lot of** likes **and** views."
+   ],
+   [
+    "感動 Touched",
+    "touched 使…感動; all over the world 全世界",
+    "N + touched + 人.",
+    "His story **touched** people all over the world."
+   ],
+   [
+    "圖三 過世 Sad news",
+    "got sick 生病; died 過世",
+    "Sadly, S + Ved and Ved in + 時間.",
+    "**Sadly,** Punch **got** sick **and died in** December 2026."
+   ],
+   [
+    "震驚 Shocked",
+    "shocked at 對…震驚",
+    "When + 人 + Ved + N, 人 + were + shocked at + N.",
+    "**When** people **saw** the news, **they were shocked at** it."
+   ],
+   [
+    "哭泣 Cried",
+    "sad 難過的; cried 哭",
+    "S + were so + adj. + that + S + Ved.",
+    "Many fans **were so** sad **that** they cried."
+   ],
+   [
+    "萬用結尾",
+    "remember 記得",
+    "S + will always remember + N.",
+    "People **will always remember** the brave little monkey."
+   ]
+  ],
+  "essay": "Punch was a baby monkey at a zoo in Japan. His mother did not take care of him, so the zookeepers took care of him. They gave him an orange toy. He hugged the toy and walked around with it every day. Many visitors were interested in him, so they took a lot of photos. People put his videos on social media. The videos got a lot of likes and views. His story touched people all over the world. Sadly, Punch got sick and died in December 2026. When people saw the news, they were shocked at it. Many fans were so sad that they cried. People will always remember the brave little monkey.",
+  "words": 114,
+  "src": "時事 2026",
+  "vocab": [
+   [
+    "baby monkey",
+    "小猴子"
+   ],
+   [
+    "zoo",
+    "動物園"
+   ],
+   [
+    "took care of",
+    "照顧"
+   ],
+   [
+    "zookeepers",
+    "動物園管理員"
+   ],
+   [
+    "toy",
+    "玩偶"
+   ],
+   [
+    "hugged",
+    "抱著"
+   ],
+   [
+    "walked around",
+    "走來走去"
+   ],
+   [
+    "visitors",
+    "遊客"
+   ],
+   [
+    "interested in",
+    "對…有興趣"
+   ],
+   [
+    "took photos",
+    "拍照"
+   ],
+   [
+    "social media",
+    "社群媒體"
+   ],
+   [
+    "videos",
+    "影片"
+   ],
+   [
+    "likes",
+    "按讚數"
+   ],
+   [
+    "views",
+    "點閱數"
+   ],
+   [
+    "touched",
+    "使…感動"
+   ],
+   [
+    "all over the world",
+    "全世界"
+   ],
+   [
+    "got sick",
+    "生病"
+   ],
+   [
+    "died",
+    "過世"
+   ],
+   [
+    "shocked at",
+    "對…震驚"
+   ],
+   [
+    "cried",
+    "哭"
+   ],
+   [
+    "sad",
+    "難過的"
+   ],
+   [
+    "remember",
+    "記得"
+   ]
+  ],
+  "patterns": [
+   [
+    "S + was a + N + at + 地點.",
+    "Punch was a baby monkey at a zoo in Japan."
+   ],
+   [
+    "S + did not + V, so + S + Ved.",
+    "His mother did not take care of him, so the zookeepers took care of him."
+   ],
+   [
+    "人 + were + interested in + N, so + S + Ved.",
+    "Many visitors were interested in him, so they took a lot of photos."
+   ],
+   [
+    "N + touched + 人.",
+    "His story touched people all over the world."
+   ],
+   [
+    "When + 人 + Ved + N, 人 + were + shocked at + N.",
+    "When people saw the news, they were shocked at it."
+   ],
+   [
+    "S + will always remember + N.",
+    "People will always remember the brave little monkey."
+   ]
+  ],
+  "short": "Punch was a baby monkey at a zoo in Japan. He hugged an orange toy every day, and many visitors took photos. His videos got a lot of likes, and his story touched many people. Sadly, he died in December 2026. People were shocked at the news, and some of them cried."
  }
 ];
