@@ -1,0 +1,87 @@
+{
+ "category": "Education",
+ "title": "Individual or Group Presentations",
+ "zh": "個人報告還是小組報告",
+ "question": "Should high school teachers assign group presentations more often than individual presentations?",
+ "questionZh": "高中老師應該多指派小組報告，而不是個人報告嗎？",
+ "professor": "Presentations are now a regular part of high school courses. Some teachers mainly assign group presentations, arguing that students need to learn teamwork and communication skills for college and the workplace. Others prefer individual presentations, believing that working alone makes each student fully responsible for the content and builds personal confidence. Should high school teachers assign group presentations more often than individual presentations? Why or why not?",
+ "david": "Yes, they should. In the real world, almost every job requires teamwork. Group presentations teach students how to share tasks, combine different ideas and solve conflicts. Also, presenting with teammates is less frightening for shy students, so more people actually participate.",
+ "mary": "I don't think so. In group presentations, one or two hard-working students often do most of the work while others simply read a few lines. Individual presentations make everyone research the whole topic and speak in public, which is the only way to really build these skills.",
+ "essays": [
+  {
+   "side": "David",
+   "label": "Essay A — Agree with David",
+   "zh": "應多指派小組報告",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I agree with David that 我同意 David / group presentations 小組報告 / assign 指派 / more often 更常",
+     "sample": "[[I agree with David that]] teachers should **assign** **group presentations** more often than individual ones."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "In addition to the point he made about …, I would add that 除了他提到…之外，我想補充 / diverse 多元的 / perspective 觀點 / creative 有創意的",
+     "sample": "[[In addition to the point he made about]] teamwork, [[I would add that]] groups produce more **creative** work. When four students with **diverse** strengths share their **perspectives**, the final presentation is usually richer than anything one person could make alone."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "For instance 例如 / plastic waste 塑膠垃圾 / survey 問卷調查 / video 影片",
+     "sample": "[[For instance,]] in my biology class, my group studied **plastic waste** at our school. One member designed a **survey**, another analyzed the results, and I filmed a short **video**. Our teacher said it was the most original project in the class, and none of us could have done it alone."
+    },
+    {
+     "role": "Respond to Mary",
+     "zh": "回應對方",
+     "hints": "Mary raises a valid concern about …, but 雖然 Mary 對…的擔心有道理，但 / free riders 不出力的組員 / grade individually 個別評分",
+     "sample": "[[Mary raises a valid concern about]] **free riders**, [[but]] teachers can solve this problem by asking each member to report on their own part and **grading** them **individually**."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "For these reasons, I believe that 基於這些理由，我認為 / prepare 使做好準備 / future 未來",
+     "sample": "[[For these reasons, I believe that]] group presentations **prepare** students better for their **future**."
+    }
+   ]
+  },
+  {
+   "side": "Mary",
+   "label": "Essay B — Agree with Mary",
+   "zh": "個人報告更有價值",
+   "rows": [
+    {
+     "role": "Position",
+     "zh": "表明立場",
+     "hints": "I side with Mary because 我站在 Mary 這邊，因為 / individual presentations 個人報告 / fair 公平的 / effective 有效的",
+     "sample": "[[I side with Mary because]] **individual presentations** are both fairer and more **effective** for learning."
+    },
+    {
+     "role": "New reason",
+     "zh": "補充新理由",
+     "hints": "Another point worth mentioning is that 另一個值得一提的是 / feedback 回饋 / weakness 弱點 / improve 進步",
+     "sample": "[[Another point worth mentioning is that]] individual presentations give teachers a clear picture of each student's ability. They can offer personal **feedback** on every **weakness**, so students know exactly how to **improve** next time."
+    },
+    {
+     "role": "Example",
+     "zh": "舉例",
+     "hints": "Take my own experience as an example 以我的經驗為例 / solo report 個人報告 / rehearse 排練 / confidence 自信",
+     "sample": "[[Take my own experience as an example.]] In group projects, I always let my outgoing classmates speak. When I finally had to give a **solo report**, I **rehearsed** for a week and discovered that I could speak clearly. That single experience gave me more **confidence** than five group projects."
+    },
+    {
+     "role": "Respond to David",
+     "zh": "回應對方",
+     "hints": "Although David is right that …, he overlooks the fact that 雖然 David 說得對…，但他忽略了 / clubs 社團 / teamwork 團隊合作",
+     "sample": "[[Although David is right that]] teamwork matters, [[he overlooks the fact that]] students already practice it in **clubs**, sports and class activities. Presentations, however, are one of the few chances for every student to speak alone in front of a real audience."
+    },
+    {
+     "role": "Conclusion",
+     "zh": "結論",
+     "hints": "Therefore, … should remain 因此，…應該仍是 / main 主要的 / format 形式",
+     "sample": "[[Therefore,]] individual presentations [[should remain]] the **main** **format** in high school classes."
+    }
+   ]
+  }
+ ],
+ "source": "學測英文作文講義 Unit 115-3N — 115年第三次北模｜雙圖比較＋二選一偏好｜報告形式：個人報告 vs. 小組報告"
+}

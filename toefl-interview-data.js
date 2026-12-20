@@ -30823,5 +30823,119 @@ window.TOEFL_INTERVIEW_SETS = [
     ]
    }
   ]
+ },
+ {
+  "number": 301,
+  "title": "Class Presentations",
+  "category": "Interview Practice · Education & Learning",
+  "intro": "You have agreed to take part in a research study about how high school students give presentations in class. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit 115-3N — 115年第三次北模｜雙圖比較＋二選一偏好｜報告形式：個人報告 vs. 小組報告",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thanks for joining us. To start, tell me about a presentation you gave recently. What was it about?",
+    "structure": [
+     "Answer: the presentation",
+     "Detail",
+     "Preparation",
+     "Feeling"
+    ],
+    "patterns": [
+     "Recently, I gave a presentation on ...",
+     "I prepared by ...",
+     "In the end, I felt ..."
+    ],
+    "vocabulary": [
+     "slides",
+     "rehearse",
+     "nervous",
+     "classmates"
+    ],
+    "modelAnswers": [
+     "Recently, I gave a presentation on plastic waste in my biology class. I worked with three classmates, and I was in charge of the script. I prepared by rehearsing it aloud every evening and timing myself. In the end, I felt relieved and quite proud, because our teacher said our slides were the clearest in the class."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe individual presentations teach students more than group presentations. Do you agree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I partly agree, because ...",
+     "For example, when I ...",
+     "So overall, I think ..."
+    ],
+    "vocabulary": [
+     "understand the whole topic",
+     "responsibility",
+     "teamwork",
+     "balance"
+    ],
+    "modelAnswers": [
+     "I partly agree, because when you present alone, you have to understand the whole topic, not just one part. For example, when I gave a solo report last year, I learned far more content than in any group project. However, group work teaches teamwork, which is also important. So overall, I think schools should give students a balance of both."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "In group projects, one member sometimes does very little work. How should teams deal with this?",
+    "structure": [
+     "Acknowledge",
+     "Solution 1",
+     "Solution 2",
+     "Result"
+    ],
+    "patterns": [
+     "That happens a lot.",
+     "First, the team should ...",
+     "If that doesn't work, ..."
+    ],
+    "vocabulary": [
+     "free rider",
+     "assign tasks",
+     "deadline",
+     "talk to the teacher"
+    ],
+    "modelAnswers": [
+     "That happens a lot. First, the team should assign clear tasks with deadlines at the very beginning, so everyone knows exactly what to do. If someone still doesn't do their part, the group can talk to that person politely. If that doesn't work, they should tell the teacher. That way, the grade is fair and the project still gets finished."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Hypothetical",
+    "timing": "45 sec",
+    "prompt": "If you were a teacher, how would you make class presentations more useful for students?",
+    "structure": [
+     "Main idea",
+     "Change 1",
+     "Change 2",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "If I were a teacher, I would ...",
+     "I would also ...",
+     "This would help students ..."
+    ],
+    "vocabulary": [
+     "feedback",
+     "Q&A session",
+     "peer review",
+     "real audience"
+    ],
+    "modelAnswers": [
+     "If I were a teacher, I would add a short Q&A session after every presentation, so students have to really understand their topic. I would also ask classmates to give written peer feedback, focusing on one strength and one thing to improve. This would help students listen more carefully and keep improving their speaking skills from one presentation to the next."
+    ]
+   }
+  ]
  }
 ];

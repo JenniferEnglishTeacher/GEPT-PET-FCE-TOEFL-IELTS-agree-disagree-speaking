@@ -18563,6 +18563,57 @@ window.IELTS_PART2 = [
     "a": "**I hope so.** **Admittedly,** fewer people read long articles now. **However,** deep reading is still essential for study **and** work, **so** I think schools and families need to protect it."
    }
   ]
+ },
+ {
+  "id": "gsat10-1",
+  "theme": "GSAT Essay Topics 10",
+  "themeZh": "學測作文主題 10",
+  "setLabel": "Set 1",
+  "title": "Describe a presentation you gave at school.",
+  "cues": [
+   "what it was about",
+   "whether you did it alone or with others",
+   "how you prepared for it",
+   "and explain how you felt about it."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "Grade 10 English class – 5-min solo talk – history of bubble tea"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "alone → no teammates; online articles + interview w/ tea-shop owner; 12 slides, mostly photos"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "rehearsed in front of mirror every night → day of talk: voice shaking → classmates nodding → relaxed, answered Qs"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "nervous → proud; learned I can stand on my own; now volunteer to speak first"
+   }
+  ],
+  "sample": [
+   "**Well,** the presentation I'd like to talk about is one I gave in my English class in tenth grade. It was a five-minute talk on the history of bubble tea, **and** I had to do it completely on my own.",
+   "**To prepare,** I read several online articles **and** even interviewed the owner of a tea shop near my house. **Then** I made about twelve slides, **mostly** photos, **because** I didn't want my classmates to read long sentences while I was talking.",
+   "**The hardest part** was the rehearsal. I practiced in front of a mirror every night for a week. **Even so,** when I stood up in front of the class, my voice was shaking. **Luckily,** I noticed a few classmates nodding and smiling, **and** that calmed me down. **By the end,** I was able to answer the teacher's questions quite easily.",
+   "**Looking back,** I felt really proud of myself. **Before that,** I always let others speak for me in group work, **but** this experience showed me that I can stand on my own. **These days,** I even volunteer to present first."
+  ],
+  "followUps": [
+   {
+    "q": "Why do many students feel nervous about speaking in public?",
+    "a": "**I think** it's mostly fear of being judged. **For example,** they worry that classmates will laugh if they make a mistake. **On top of that,** many students rarely get chances to practice, **so** speaking in front of a crowd feels unfamiliar."
+   },
+   {
+    "q": "Are group projects a fair way to assess students?",
+    "a": "**Not always, in my view.** **The main problem** is that some members do most of the work, **while** others contribute very little. **That said,** teachers can make it fairer by asking each member to report what they did **and** grading individuals separately."
+   },
+   {
+    "q": "How can schools help students become better speakers?",
+    "a": "**There are a few ways.** **First,** teachers could give short, low-pressure speaking tasks in every class. **Second,** schools could run speech clubs or debate teams. **Most importantly,** students should get specific feedback, **so that** they know exactly how to improve."
+   }
+  ]
  }
 ]
 ;
