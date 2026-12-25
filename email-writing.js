@@ -31,7 +31,7 @@ FCE.forEach(t => { t.type = "email"; t.level = 2; });
 ESSAYS.forEach(t => { t.type = "essay"; t.level = 3; });
 const LEVELS = [
   { id: "level-1", n: 1, kind: "note", en: "Short Notes", zh: "短信", words: "50–100 words", tasks: NOTES, group: "Level 1 · KET / PET Short Notes 短信 50–100 字",
-    sub: "iTEP Part 1 · 10 purposes (thank-you, apology, request, complaint…). One clear purpose, 5 minutes, match the tone to the reader. 一個目的、五分鐘、語氣要配合收件人。" },
+    sub: "iTEP Part 1 + PET · 11 purposes (thank-you, apology, request, complaint…). One clear purpose, 5 minutes, match the tone to the reader. 一個目的、五分鐘、語氣要配合收件人。" },
   { id: "level-2", n: 2, kind: "email", en: "FCE / TOEFL Emails", zh: "FCE / TOEFL 書信", words: "150–180 words", tasks: [...SET2, ...FCE], group: "Level 2 · FCE / TOEFL Emails 書信 150–180 字",
     sub: "17 emails: 10 school-life notes written at full length + 7 Cambridge B2 First Part 2 replies to a friend. Answer every point, use the bold B2 patterns, 150–180 words. 回答每一點、用粗體句型、150–180 字。" }
 ];
@@ -489,7 +489,9 @@ function viewTask(v, t) {
     head = `<p class="eyebrow">Level ${L.n} · ${esc(L.en)} ${i + 1} · ${esc(t.source || "iTEP Set 1")}</p>
       <h2>${esc(t.en)} <span style="color:var(--muted);font-weight:600">${esc(t.zh)}</span></h2>
       <div class="em-meta"><span>To 收件人: <b>${esc(t.to)}</b></span><span class="tone ${t.tone}">${TONE[t.tone]}</span><span>${esc(L.words)}</span></div>
-      <div class="sw-prompt">${esc(t.prompt)}</div>`;
+      <div class="sw-prompt">${esc(t.prompt)}</div>
+      ${t.points ? `<section class="sw-section" style="margin-top:12px"><h3><span>Points to answer 要回答的要點</span><span class="em-note">tick each one when it is in your email</span></h3>
+        <div class="em-points">${t.points.map((p, k) => `<label><input type="checkbox" data-pt="${k}"> <b>${k + 1}.</b> ${esc(p)}</label>`).join("")}</div></section>` : ""}`;
   }
   v.innerHTML = `${head}
     <section class="sw-section">
@@ -511,7 +513,7 @@ function viewTask(v, t) {
     ? `[Introduction: topic + your opinion]\n\n[Body 1: ${t.notes[0] || "note 1"} — topic sentence → explain → example → effect]\n\n[Body 2: ${t.notes[1] || "note 2"} — topic sentence → explain → example → effect]\n\n[Body 3: your own idea]\n\nIn conclusion, [restate your opinion]`
     : t.els.map(e => /greeting/i.test(e.el) ? "Dear …," : /sign-?off/i.test(e.el) && !/closing/i.test(e.el) ? "[Sign-off],\n[Your name]" : /closing \/ sign-?off/i.test(e.el) ? `[${e.el.split("/")[0].trim()}]\n\n[Sign-off],\n[Your name]` : `[${e.el}]`).join("\n\n");
   const box = writingArea(v, { key, type: t.type, tone: t.tone || "semi", to: t.to || "the examiner", prompt: isEssay ? t.topic : t.prompt, purpose: t.en, modelHtml, modelText: plain(modelHtml), modelWords: t.words,
-    defaultTarget: isEssay ? "essay" : t.type === "note" ? "note" : "fce", outline, points: t.points, task: t });
+    defaultTarget: isEssay ? "essay" : t.target || (t.type === "note" ? "note" : "fce"), outline, points: t.points, task: t });
   v.querySelectorAll(".pchip").forEach(b => b.addEventListener("click", () => insertAt(box, chipText(b.dataset.el, b.dataset.p))));
   $("colBtn").addEventListener("click", () => { const tb = $("planTable"); tb.classList.toggle("hide-col3"); $("colBtn").textContent = `${tb.classList.contains("hide-col3") ? "Show" : "Hide"} model ${isEssay ? "paragraphs" : "sentences"}`; });
   const nav = document.createElement("section"); nav.className = "sw-section";

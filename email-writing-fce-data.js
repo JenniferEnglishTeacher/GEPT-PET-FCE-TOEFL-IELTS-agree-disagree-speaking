@@ -672,6 +672,100 @@ window.EMAIL_NOTES = [
    "taiwan-places"
   ],
   "words": 108
+ },
+ {
+  "id": "note-11",
+  "n": 11,
+  "en": "Suggesting New Year Class Activities",
+  "els": [
+   {
+    "el": "Greeting",
+    "pats": [
+     "Dear Ms. [Name],",
+     "Dear Mr. [Name],",
+     "Hello Ms. [Name],"
+    ],
+    "html": "Dear Ms. Lin,"
+   },
+   {
+    "el": "Opening",
+    "pats": [
+     "Thank you for your email.",
+     "I'm really excited about…",
+     "It was great to hear about…",
+     "I have some ideas for…"
+    ],
+    "html": "Thank you for your email. <b>I'm really excited about</b> our New Year class party!"
+   },
+   {
+    "el": "Activities + why",
+    "pats": [
+     "I would like to suggest V-ing… because…",
+     "How about V-ing…?",
+     "It would be fun to…",
+     "Another idea is to…",
+     "It would help us (to)…"
+    ],
+    "html": "<b>I would like to suggest</b> having a gift exchange because everyone loves surprises. Each gift could cost less than NT$100, so nobody has to spend too much. <b>How about</b> playing a team quiz about the past year as well? It would help us remember our best moments together."
+   },
+   {
+    "el": "Food",
+    "pats": [
+     "As for food, why don't we…?",
+     "We could ask everyone to bring…",
+     "Maybe we could order…",
+     "That way, we can…"
+    ],
+    "html": "As for food, <b>why don't we</b> ask everyone to bring one snack to share? That way, we can try lots of different things."
+   },
+   {
+    "el": "Offer to help",
+    "pats": [
+     "I would be happy to…",
+     "I can help you (to)…",
+     "Would you like me to…?",
+     "If you like, I could…"
+    ],
+    "html": "<b>I would be happy to</b> decorate the classroom with some friends the day before the party."
+   },
+   {
+    "el": "Closing",
+    "pats": [
+     "I hope you like my ideas.",
+     "Let me know what you think.",
+     "I can't wait to…",
+     "I'm looking forward to…"
+    ],
+    "html": "<b>I hope you like my ideas.</b> I can't wait to celebrate with everyone!"
+   },
+   {
+    "el": "Sign-off",
+    "pats": [
+     "Best wishes,",
+     "Kind regards,",
+     "Yours sincerely,"
+    ],
+    "signoff": "Best wishes,",
+    "name": "Leo"
+   }
+  ],
+  "prompt": "Your class teacher, Ms. Lin, wrote: “Our class is going to have a New Year party on the last Friday afternoon of this month. I'd like to hear your ideas! What activities should we do? What food should we have? Can you help me prepare?” Write an email to Ms. Lin.",
+  "zh": "新年班級活動建議",
+  "tone": "semi",
+  "to": "your class teacher, Ms. Lin",
+  "source": "PET Part 1 style",
+  "target": "pet",
+  "points": [
+   "Suggest one or two activities and say why",
+   "Suggest some food",
+   "Offer to help"
+  ],
+  "links": [
+   "suggest",
+   "activity-ideas",
+   "offer-help"
+  ],
+  "words": 120
  }
 ];
 
