@@ -18614,6 +18614,108 @@ window.IELTS_PART2 = [
     "a": "**There are a few ways.** **First,** teachers could give short, low-pressure speaking tasks in every class. **Second,** schools could run speech clubs or debate teams. **Most importantly,** students should get specific feedback, **so that** they know exactly how to improve."
    }
   ]
+ },
+ {
+  "id": "gsat11-1",
+  "theme": "GSAT Essay Topics 11",
+  "themeZh": "學測作文主題 11",
+  "setLabel": "Set 1",
+  "title": "Describe a sport that you enjoy playing with other people.",
+  "cues": [
+   "what the sport is",
+   "where and how often you play it",
+   "who you play it with",
+   "and explain why you enjoy playing it with them."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "basketball – 3x/week – not tall, still love it"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "school court, 1 hr after class; 5–6 classmates; mix teams → free, just a ball"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "last month: failed math → friends dragged me → airball → laughing"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "friends ↑, fitness ↑, stress ↓ → keep playing at univ."
+   }
+  ],
+  "sample": [
+   "**Well,** the sport I'd like to talk about is basketball. I'm not particularly tall, **to be honest,** but it's the best part of my week.",
+   "**We usually play** on the outdoor court at school, about three times a week, right after our last class. There are five or six of us, **and** we mix up the teams every time. It doesn't cost anything, **so** anyone who's free can just show up.",
+   "**I remember** one afternoon last month when I'd done really badly on a math test. I just wanted to go home, **but** my friends wouldn't let me. **In the first five minutes,** I took a shot that didn't even touch the rim, **and** everybody burst out laughing, **including me**.",
+   "**What I love about it** is that it does three things at once. It's brought us closer, it keeps me fit, **and** it takes my mind off exams. **If I played alone,** I'd probably get bored after ten minutes. **So** even when we go to different universities, I hope we'll still meet up for a game."
+  ],
+  "followUps": [
+   {
+    "q": "Why do so many people take part in marathons these days?",
+    "a": "**I think** it's mainly about achievement. **Unlike** most things at work or school, a marathon has a clear finish line, **so** people feel proud when they reach it. **On top of that,** running clubs have turned it into a social activity, **and** sharing the experience online probably encourages others to try."
+   },
+   {
+    "q": "Is it better for children to do team sports or individual sports?",
+    "a": "**It depends on the child, really.** Team sports teach children to cooperate and to lose gracefully. **On the other hand,** sports like swimming or running build self-discipline, **because** there's nobody else to blame. **Ideally,** I'd let children try both and choose for themselves."
+   },
+   {
+    "q": "How can cities encourage people to exercise more?",
+    "a": "**The most important thing** is to make exercise convenient. **For example,** cities can build riverside paths with good lighting **so that** people feel safe at night. Big events help, **too,** **but** I'd say a free basketball court near home makes more difference than one marathon a year."
+   }
+  ]
+ },
+ {
+  "id": "gsat11-2",
+  "theme": "GSAT Essay Topics 11",
+  "themeZh": "學測作文主題 11",
+  "setLabel": "Set 2",
+  "title": "Describe a recent news story that made you think.",
+  "cues": [
+   "what the news story was about",
+   "when and how you heard about it",
+   "who was involved",
+   "and explain why it made you think."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "two protests, same day, Taipei Main Station – Dec 2026"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "saw on TV w/ family at dinner; migrant caregivers → days off + fair pay; employers across the road → “not ATMs”, no gap in care"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "Grandma's caregiver watching too → asked when she last had a full day off → 3 months ago! → silence"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "both sides have a point; changed our habits → Sundays off, family takes turns; govt should help"
+   }
+  ],
+  "sample": [
+   "**Well,** I'd like to talk about a news story I saw in December, when two groups of people protested at Taipei Main Station on the very same day.",
+   "**I was having dinner** with my family when it came on TV. **On one side,** there were migrant caregivers asking for regular days off and fair pay. **On the other side** of the station, there were the families who hire them. They were holding signs saying they weren't ATMs, **and** they were worried about having no one to look after their parents.",
+   "**What made it personal was that** my grandmother has a caregiver, **and** she was watching with us. My mom turned to her **and** asked when she'd last had a full day off. She thought for a while and said, “About three months ago.” **Honestly,** nobody knew what to say.",
+   "**It really made me think, because** I could see that both sides had a point. Families are exhausted, **but** so are the workers. **Since then,** she's had every Sunday off, **and** we take turns looking after Grandma. **Looking back,** I think a small change at home is a start, **but** the government needs to step in as well."
+  ],
+  "followUps": [
+   {
+    "q": "Why do people choose to protest in public?",
+    "a": "**I think** the main reason is that they feel nobody is listening. **If** they've already written letters or made phone calls and nothing has changed, a protest is a way to get attention. **On top of that,** when the media reports it, the government is under more pressure to respond."
+   },
+   {
+    "q": "Do you think migrant workers are treated fairly in your country?",
+    "a": "**It depends.** Many families treat their caregivers like relatives. **However,** the law doesn't protect them as well as it protects local workers, **so** a lot depends on luck. **For that reason,** I'd say clear rules about rest and pay would be better for everyone, employers included."
+   },
+   {
+    "q": "How will care for the elderly change in the future?",
+    "a": "**I'd imagine** it will become a much bigger issue, **since** people are living longer and having fewer children. **On the one hand,** technology such as robots may help with lifting patients. **On the other hand,** old people still need company, **so** human caregivers won't disappear."
+   }
+  ]
  }
 ]
 ;

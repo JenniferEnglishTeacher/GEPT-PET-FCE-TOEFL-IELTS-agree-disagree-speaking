@@ -30937,5 +30937,233 @@ window.TOEFL_INTERVIEW_SETS = [
     ]
    }
   ]
+ },
+ {
+  "number": 302,
+  "title": "Sports Events and Exercise Habits",
+  "category": "Interview Practice · Health & Lifestyle",
+  "intro": "You have agreed to take part in a research study about sports events and exercise habits. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit X4 — 自編進階題4｜圖片描述＋雙圖數據＋個人經驗｜台北馬拉松與運動習慣",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for joining me today. First, how often do you exercise, and what do you usually do?",
+    "structure": [
+     "Answer",
+     "How often",
+     "Detail",
+     "Feeling"
+    ],
+    "patterns": [
+     "I usually ..., about ... times a week.",
+     "What I like most is ...",
+     "By the time I get home, ..."
+    ],
+    "vocabulary": [
+     "classmates",
+     "joke around",
+     "sweaty",
+     "clear my head"
+    ],
+    "modelAnswers": [
+     "I usually play basketball with my classmates, about three times a week. We meet on the school court right after our last class and play for around an hour. We're not very serious about the score. What I like most is that we joke around the whole time. By the time I get home, I'm sweaty and tired, but my head feels much clearer."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Personal Preference",
+    "timing": "45 sec",
+    "prompt": "Would you rather take part in a big sports event, such as a marathon, or watch one? Why?",
+    "structure": [
+     "Choice",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "If I had to choose, I'd rather ...",
+     "For instance, ...",
+     "I don't think I'd ..., if ..."
+    ],
+    "vocabulary": [
+     "take part",
+     "sense of achievement",
+     "fun run",
+     "clap for"
+    ],
+    "modelAnswers": [
+     "If I had to choose, I'd rather take part. Watching is fun for a while, but you don't get the same sense of achievement. For instance, I once joined a three-kilometer fun run at school. I came in almost last, but strangers were clapping for me, and I still remember that feeling. I don't think I'd remember it if I'd only been standing on the sidewalk."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people believe that schools should require students to exercise every day. Do you agree or disagree?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Example",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "I agree, as long as ...",
+     "The main reason is that ...",
+     "For example, some of my classmates ..."
+    ],
+    "vocabulary": [
+     "require",
+     "badminton",
+     "run laps",
+     "dislike"
+    ],
+    "modelAnswers": [
+     "I agree, as long as students can choose the activity. The main reason is that most of us sit for eight hours a day, and we won't exercise unless there's time for it. For example, some of my classmates hate running, but they're happy to dance or play badminton. So thirty minutes a day would be great, but forcing everyone to run laps would only make them dislike exercise."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Large marathons often cause traffic problems. What could a city do to reduce them?",
+    "structure": [
+     "Acknowledge",
+     "Solution 1",
+     "Solution 2",
+     "Result"
+    ],
+    "patterns": [
+     "It's a real problem, but ...",
+     "Another idea is to ...",
+     "If people can ..., they'll ..."
+    ],
+    "vocabulary": [
+     "reopen",
+     "announce",
+     "in advance",
+     "patient"
+    ],
+    "modelAnswers": [
+     "It's a real problem, but it can be managed. First, the city could start the race very early on a Sunday, when there are fewer cars, and reopen each road as soon as the last runner has passed. Another idea is to add extra subway trains and announce the closed roads two weeks ahead. If people can plan in advance, they'll be much more patient about it."
+    ]
+   }
+  ]
+ },
+ {
+  "number": 303,
+  "title": "Work, Rest, and Fairness",
+  "category": "Interview Practice · Work & Money",
+  "intro": "You have agreed to take part in a research study about work and fairness. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "source": "學測英文作文講義 Unit X5 — 自編時事題｜雙圖描述＋折衷看法｜移工與雇主上街抗議",
+  "sourceUrl": "",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "Personal Experience",
+    "timing": "45 sec",
+    "prompt": "Thank you for speaking with me today. First, can you tell me about a time when you or someone you know had to work or study without enough rest?",
+    "structure": [
+     "Who & when",
+     "What happened",
+     "Effect",
+     "Lesson"
+    ],
+    "patterns": [
+     "The person who comes to mind is ...",
+     "As a result, ...",
+     "It taught me that ..."
+    ],
+    "vocabulary": [
+     "exhausted",
+     "night shift",
+     "make mistakes",
+     "take a break"
+    ],
+    "modelAnswers": [
+     "The person who comes to mind is my aunt, who works as a nurse. Last winter, she worked night shifts for almost two weeks because several of her coworkers were sick. She was so exhausted that she fell asleep at the dinner table. As a result, she caught a bad cold herself and had to take a week off. It taught me that rest isn't a luxury, especially for people who take care of others."
+    ]
+   },
+   {
+    "id": "Q2",
+    "type": "Opinion",
+    "timing": "45 sec",
+    "prompt": "Some people think that workers should be allowed to change jobs whenever they want. Others think they should finish their contracts first. What do you think?",
+    "structure": [
+     "Position",
+     "Reason",
+     "Exception",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "In general, I think ...",
+     "The exception is when ...",
+     "So for me, ..."
+    ],
+    "vocabulary": [
+     "contract",
+     "advance notice",
+     "mistreat",
+     "replacement"
+    ],
+    "modelAnswers": [
+     "In general, I think workers should finish their contracts, because the other side has made plans based on that promise. If a caregiver leaves overnight, for example, a sick person may be in danger. The exception is when the worker is being mistreated or isn't getting paid. In that case, he or she should be free to leave right away. So for me, giving advance notice is the fairest rule, since it leaves time to find a replacement."
+    ]
+   },
+   {
+    "id": "Q3",
+    "type": "Problem & Solution",
+    "timing": "45 sec",
+    "prompt": "Many families cannot find anyone to look after an elderly relative when their caregiver takes a day off. What could be done about this?",
+    "structure": [
+     "Acknowledge",
+     "Solution 1",
+     "Solution 2",
+     "Result"
+    ],
+    "patterns": [
+     "This is a real problem for ...",
+     "One solution would be to ...",
+     "Families could also ..."
+    ],
+    "vocabulary": [
+     "day-care center",
+     "substitute",
+     "take turns",
+     "community"
+    ],
+    "modelAnswers": [
+     "This is a real problem for small families in particular. One solution would be to set up more day-care centers in each community, where older people could spend Sundays safely and make friends. The government could also train substitutes who visit homes for a few hours. Families could also take turns, so that one person doesn't do everything. With this kind of help, caregivers could rest without anyone feeling worried or guilty."
+    ]
+   },
+   {
+    "id": "Q4",
+    "type": "Future / Hypothetical",
+    "timing": "45 sec",
+    "prompt": "If you were the Minister of Labor, what is the first thing you would do to improve the relationship between workers and employers?",
+    "structure": [
+     "Main idea",
+     "Reason",
+     "Detail",
+     "Wrap-up"
+    ],
+    "patterns": [
+     "If I were the minister, the first thing I'd do is ...",
+     "That way, ...",
+     "I believe this would ..."
+    ],
+    "vocabulary": [
+     "meeting",
+     "listen to",
+     "agreement",
+     "trust"
+    ],
+    "modelAnswers": [
+     "If I were the minister, the first thing I'd do is invite both sides to the same table. Right now they protest on opposite sides of the street, so they never really hear each other. I'd hold a meeting every month, with interpreters, and ask each group to list its three most urgent problems. That way, we could reach an agreement step by step. I believe this would build trust, which no law can create on its own."
+    ]
+   }
+  ]
  }
 ];
