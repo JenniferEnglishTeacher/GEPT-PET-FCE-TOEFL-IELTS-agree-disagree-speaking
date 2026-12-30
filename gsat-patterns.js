@@ -87,6 +87,13 @@
     return activeBtn;
   }
 
+  // English phrases under the Chinese sentence (verbs in base form; students add the pattern)
+  function phrases(no, k) {
+    const rows = ((window.GSAT_PHRASES || {})[no] || [])[k];
+    if (!rows) return '';
+    return `<div class="tr-ph" lang="en"><span class="tr-ph-h">Phrases 英文提示</span>${rows.map(r => `<div class="tr-ph-row">${r.map(x => /^\(.*\)$/.test(x) ? `<i>${esc(x)}</i>` : `<span>${esc(x)}</span>`).join('')}</div>`).join('')}</div>`;
+  }
+
   function render() {
     const c = cats[cur];
     const act = sidebar();
@@ -98,6 +105,7 @@
     $('#patCard').innerHTML = `<div class="pt">${esc(c.pattern)}</div><div class="ex">${esc(c.ex)}</div><div class="exzh">${esc(c.exZh)}</div>`;
     $('#trCount').textContent = `中翻英 Translation (${c.tr.length})`;
     $('#translate').innerHTML = c.tr.map((t, k) => `<div class="tr-q"><div class="tr-zh"><b>${k + 1}</b><span class="tr-type">${esc(TYPE[t[0]] || t[0])}</span>${esc(t[1])}</div>
+        ${phrases(c.no, k)}
         <div class="tr-hint" id="th-${k}" hidden>💡 ${esc(t[2])}</div>
         <textarea class="tr-input" id="ti-${k}" rows="2" autocomplete="off" spellcheck="false" aria-label="Translation ${k + 1}"></textarea>
         <div class="p4-actions"><button class="small-button" type="button" data-hint="${k}">Hint 提示</button>
