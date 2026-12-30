@@ -34,6 +34,9 @@ Files here: `queue.json` (what to build, in order), `prep.py`, `asr.js`, `align.
    English "Question N." (next segment), then the question. Grouped questions (21–22, 33–36 …) have ~12–15 s
    of answer time between them. Fix the numbers in `enc.txt` (tenths of a second) and rebuild. A line that is
    off by a second or two is acceptable; a line that is off by more, or a whole unit that is wrong, is not.
+   Then run `node tools/gsat-listening/lexicon/build-lexicon.js` so the word lookup (hover / tap a subtitle word)
+   covers the new page. It prints `UN` words without an entry: add the useful ones to `lexicon/supplement.txt`,
+   run it again, and raise the `?v=` on `lexicon.js` in the pages and `template.html`.
 8. **Publish.** Commit `gsat-listening/` and `dashboard.html` to `main`, push. Wait ~1 min, open
    `https://jenniferenglishteacher.github.io/GEPT-PET-FCE-TOEFL-IELTS-agree-disagree-speaking/gsat-listening/<out>`
    in the tab, click one unit's `.play` button with JS, wait 4 s, confirm `aud.currentTime` is inside that
