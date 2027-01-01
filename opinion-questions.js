@@ -4146,6 +4146,107 @@
                 "example": "So overall, teenagers today are more mature in knowledge and awareness, but they need more chances to build independence."
             }
         ]
+    },
+    {
+        "id": 123,
+        "question": "Should governments spend public money on New Year fireworks?",
+        "answer": "Position: I think public spending on New Year fireworks can be justified, but only within limits. Reason: On the one hand, a major display attracts tourists and boosts hotels and restaurants. On the other hand, fireworks cause air pollution and leave a great deal of litter. Example: For example, a city could put on a shorter show and combine it with drones or lights, which would preserve the excitement while reducing the damage. Wrap-up: So overall, governments don't have to cancel the fireworks, but they should look for a sensible compromise.",
+        "tip": "AGREE / DISAGREE 同意題 ⏱ Target: 30–60 seconds",
+        "structured": {
+            "position": "I think public spending on New Year fireworks can be justified, but only within limits.",
+            "reason": "On the one hand, a major display attracts tourists and boosts hotels and restaurants. On the other hand, fireworks cause air pollution and leave a great deal of litter.",
+            "example": "For example, a city could put on a shorter show and combine it with drones or lights, which would preserve the excitement while reducing the damage.",
+            "wrapUp": "So overall, governments don't have to cancel the fireworks, but they should look for a sensible compromise."
+        },
+        "patterns": [
+            {
+                "pattern": "I think _______ can be justified, but only within _______.",
+                "example": "I think public spending on New Year fireworks can be justified, but only within limits."
+            },
+            {
+                "pattern": "On the one hand, a major _______ attracts _______ and boosts _______.",
+                "example": "On the one hand, a major display attracts tourists and boosts hotels and restaurants."
+            },
+            {
+                "pattern": "On the other hand, _______ cause _______ and leave a great deal of _______.",
+                "example": "On the other hand, fireworks cause air pollution and leave a great deal of litter."
+            },
+            {
+                "pattern": "A city could _______, which would preserve _______ while reducing _______.",
+                "example": "A city could put on a shorter show, which would preserve the excitement while reducing the damage."
+            },
+            {
+                "pattern": "So overall, governments don't have to _______, but they should look for a sensible _______.",
+                "example": "So overall, governments don't have to cancel the fireworks, but they should look for a sensible compromise."
+            }
+        ]
+    },
+    {
+        "id": 124,
+        "question": "Some people say New Year has become too commercial. Do you agree?",
+        "answer": "Position: To a large extent, yes, I agree that New Year has become too commercial. Reason: Shops start promoting sales weeks in advance, so people can feel pressured to spend. That said, families still choose how they celebrate, and a simple meal together costs very little. Example: For instance, many people now associate the holiday with discounts rather than reflection. Wrap-up: So overall, commercialisation is a distraction, but it hasn't destroyed the meaning of the occasion.",
+        "tip": "AGREE / DISAGREE 同意題 ⏱ Target: 30–60 seconds",
+        "structured": {
+            "position": "To a large extent, yes, I agree that New Year has become too commercial.",
+            "reason": "Shops start promoting sales weeks in advance, so people can feel pressured to spend. That said, families still choose how they celebrate, and a simple meal together costs very little.",
+            "example": "For instance, many people now associate the holiday with discounts rather than reflection.",
+            "wrapUp": "So overall, commercialisation is a distraction, but it hasn't destroyed the meaning of the occasion."
+        },
+        "patterns": [
+            {
+                "pattern": "To a large extent, yes, I agree that _______ has become too _______.",
+                "example": "To a large extent, yes, I agree that New Year has become too commercial."
+            },
+            {
+                "pattern": "Shops start _______ weeks in advance, so people can feel pressured to _______.",
+                "example": "Shops start promoting sales weeks in advance, so people can feel pressured to spend."
+            },
+            {
+                "pattern": "Many people now associate _______ with _______ rather than _______.",
+                "example": "Many people now associate the holiday with discounts rather than reflection."
+            },
+            {
+                "pattern": "That said, families still choose how they _______, and _______ costs very little.",
+                "example": "That said, families still choose how they celebrate, and a simple meal together costs very little."
+            },
+            {
+                "pattern": "So overall, _______ is a distraction, but it hasn't destroyed the meaning of _______.",
+                "example": "So overall, commercialisation is a distraction, but it hasn't destroyed the meaning of the occasion."
+            }
+        ]
+    },
+    {
+        "id": 125,
+        "question": "Are traditional festivals such as Lunar New Year more important than international ones such as 1 January?",
+        "answer": "Position: In my view, traditional festivals carry more weight than international ones. Reason: The main reason is that they pass on customs and bring generations together. However, international celebrations have their own value, since they give people worldwide a shared moment. Example: For example, at Lunar New Year, people travel across Taiwan for a reunion dinner, which rarely happens on 1 January. Wrap-up: So overall, we should enjoy both, but make a greater effort to protect our own traditions.",
+        "tip": "AGREE / DISAGREE 同意題 ⏱ Target: 30–60 seconds",
+        "structured": {
+            "position": "In my view, traditional festivals carry more weight than international ones.",
+            "reason": "The main reason is that they pass on customs and bring generations together. However, international celebrations have their own value, since they give people worldwide a shared moment.",
+            "example": "For example, at Lunar New Year, people travel across Taiwan for a reunion dinner, which rarely happens on 1 January.",
+            "wrapUp": "So overall, we should enjoy both, but make a greater effort to protect our own traditions."
+        },
+        "patterns": [
+            {
+                "pattern": "In my view, _______ carry more weight than _______.",
+                "example": "In my view, traditional festivals carry more weight than international ones."
+            },
+            {
+                "pattern": "The main reason is that they pass on _______ and bring _______ together.",
+                "example": "The main reason is that they pass on customs and bring generations together."
+            },
+            {
+                "pattern": "However, _______ have their own value, since they give people _______.",
+                "example": "However, international celebrations have their own value, since they give people worldwide a shared moment."
+            },
+            {
+                "pattern": "At _______, people travel across _______ for _______, which rarely happens on _______.",
+                "example": "At Lunar New Year, people travel across Taiwan for a reunion dinner, which rarely happens on 1 January."
+            },
+            {
+                "pattern": "So overall, we should enjoy both, but make a greater effort to protect _______.",
+                "example": "So overall, we should enjoy both, but make a greater effort to protect our own traditions."
+            }
+        ]
     }
 ];
-

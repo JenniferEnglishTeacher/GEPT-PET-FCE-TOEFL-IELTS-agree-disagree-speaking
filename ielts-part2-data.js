@@ -7651,6 +7651,57 @@ window.IELTS_PART2 = [
   ]
  },
  {
+  "id": "festivals-11",
+  "theme": "Festivals & Traditions",
+  "themeZh": "節慶與傳統",
+  "setLabel": "Set 11",
+  "title": "Describe a New Year celebration you remember well.",
+  "cues": [
+   "when and where it was",
+   "who you were with",
+   "what you did",
+   "and explain why it was memorable."
+  ],
+  "notes": [
+   {
+    "label": "Intro (0–15 s)",
+    "text": "New Year’s Eve – Taipei – couple of yrs ago – 3 closest friends from school"
+   },
+   {
+    "label": "Context & description (15–45 s)",
+    "text": "always watched on TV → see it in person; not Taipei 101 crowds → hiked Elephant Mountain, afternoon; snacks, hot tea, blanket (freezing!)"
+   },
+   {
+    "label": "Story (45–75 s)",
+    "text": "long wait = best part: cards, shared food w/ strangers, hopes for the year; midnight → countdown → skyline lit up; few mins, electric"
+   },
+   {
+    "label": "Reflection (75–120 s)",
+    "text": "1) first New Year away from family → grown-up; 2) friends gone separate ways; people > fireworks; if I’d stayed home → missed it"
+   }
+  ],
+  "sample": [
+   "**I'd like to talk about** a New Year's Eve I spent in Taipei **a couple of years ago** with three of my closest friends from school.",
+   "**We had always watched** the fireworks on television, **so** that year we decided to see them in person. **Instead of** fighting our way through the crowds around Taipei 101, we hiked up Elephant Mountain in the afternoon to claim a good spot. We brought snacks, a flask of hot tea and a blanket, **because** it was freezing once the sun went down.",
+   "The wait was long, **but it turned out to be** the best part. We played cards, shared our food with the strangers next to us, **and** talked about what we hoped to achieve in the coming year. **At midnight,** everybody counted down together, **and** the whole skyline lit up. The fireworks only lasted a few minutes, **but** the atmosphere was electric.",
+   "**It was memorable for two reasons. Firstly,** it was the first time I had welcomed the New Year away from my family, **so** I felt rather grown-up. **Secondly,** we have since gone our separate ways and rarely get together. **Looking back,** I realise that **what mattered wasn't** the fireworks **but** the people I was with. **If I had stayed** at home that night, **I would have missed** one of my happiest memories."
+  ],
+  "followUps": [
+   {
+    "q": "Should governments spend public money on New Year fireworks?",
+    "a": "**I think** they can be justified, **but only within limits.** **On the one hand,** a major display attracts tourists and boosts hotels and restaurants. **On the other hand,** fireworks cause air pollution and leave a great deal of litter. **A sensible compromise would be** shorter shows combined with drones or lights, **which would** preserve the excitement while reducing the damage."
+   },
+   {
+    "q": "Some people say New Year has become too commercial. Do you agree?",
+    "a": "**To a large extent, yes.** Shops start promoting sales weeks in advance, **so** people can feel pressured to spend. **For instance,** many now associate the holiday with discounts rather than reflection. **That said,** families still choose how they celebrate, **and** a simple meal together costs very little. **So** commercialisation is a distraction, **but** it hasn't destroyed the meaning of the occasion."
+   },
+   {
+    "q": "Are traditional festivals such as Lunar New Year more important than international ones such as 1 January?",
+    "a": "**In my view,** traditional festivals carry more weight **because** they pass on customs and bring generations together. **At Lunar New Year, for example,** people travel across Taiwan for a reunion dinner, **which** rarely happens on 1 January. **However,** international celebrations have their own value, **since** they give people worldwide a shared moment. **Ideally,** we should enjoy both, **but** make a greater effort to protect our own traditions."
+   }
+  ]
+ },
+ {
   "id": "childhood-1",
   "theme": "Childhood & Memories",
   "themeZh": "童年與回憶",
