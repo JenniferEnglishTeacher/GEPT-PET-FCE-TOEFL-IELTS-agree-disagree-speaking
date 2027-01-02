@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PET Speaking Part 3: Picture Discussion | Jennifer Chen's Speaking &amp; Writing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="speaking-extra.css">
+    <link rel="stylesheet" href="mindmap.css">
+    <link rel="stylesheet" href="sw-pages.css?v=20261108b">
+    <link rel="stylesheet" href="pet-part3.css?v=20270102">
+  </head>
+  <body>
+    <div class="app-shell gi-layout">
+      <aside class="question-sidebar" aria-label="Topic list">
+        <div class="sidebar-head">
+          <div>
+            <p class="eyebrow">PET · B1 Preliminary</p>
+            <h1>Speaking Part 3</h1>
+            <a class="dash-link" href="dashboard.html" style="margin-top:8px">&larr; Dashboard</a>
+          </div>
+          <span class="count-pill" id="countPill">27</span>
+        </div>
+        <label class="search-box">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="topic or word, e.g. AI" autocomplete="off">
+        </label>
+        <div id="questionList" class="question-list"></div>
+      </aside>
+
+      <main class="practice-pane">
+        <section class="question-panel">
+          <div class="question-meta">
+            <span id="topicNumber"></span>
+            <span>
+              <button id="readTaskButton" class="icon-button" type="button" title="Listen to the examiner">&#128264; Examiner</button>
+              <button id="randomButton" class="icon-button" type="button" title="Random topic">Random</button>
+            </span>
+          </div>
+          <h2 id="questionText"></h2>
+          <div class="p3-task"><p id="situation"></p><p id="here"></p><p><strong id="task"></strong></p></div>
+          <div class="sw-picture"><img id="pictureImg" alt=""></div>
+          <div class="p3-names">
+            <button id="namesButton" class="small-button" type="button" aria-expanded="false">Show picture words 看單字</button>
+            <span id="pictureNames" hidden></span>
+          </div>
+        </section>
+
+        <div class="gi-work">
+          <section class="gi-mind" aria-label="Mind map">
+            <div class="gi-step"><p class="eyebrow">Step 1 · Plan</p><h2>&#129504; Your Ideas</h2></div>
+            <div id="mindMap"></div>
+          </section>
+          <section class="feedback-pane gi-record" aria-label="Record your discussion">
+            <div class="feedback-head"><div><p class="eyebrow">Step 2 · Talk together</p><h2>&#127908; Discuss with a Partner</h2></div></div>
+            <section class="speaking-panel">
+              <div class="timer-row">
+                <div><p class="eyebrow">Timer</p><div class="timer-display" id="timerDisplay">120</div></div>
+                <div class="timer-controls" id="timerControls" role="group" aria-label="Discussion length"></div>
+              </div>
+              <div class="record-row">
+                <button id="recordButton" class="record-button" type="button"><span class="record-dot"></span>Start Recording</button>
+                <button id="resetButton" class="secondary-button" type="button">Reset</button>
+              </div>
+              <div class="status-line" id="statusLine" aria-live="polite">Talk about all five pictures with a partner, then decide together.</div>
+            </section>
+            <div class="sw-label">Transcription 逐字稿 <span id="wordCount" class="sw-count">0 words</span></div>
+            <textarea id="transcriptBox" aria-label="Transcription" placeholder="Your spoken English will appear here… (you can also type)"></textarea>
+            <div class="transcript-actions">
+              <button id="cleanButton" class="small-button primary-action" type="button">&#10024; Clean Transcription</button>
+              <button id="restoreButton" class="small-button" type="button" hidden>&#8634; Show Original</button>
+              <button id="phraseCheckButton" class="small-button" type="button">&#9989; Check my phrases</button>
+              <button id="copyTranscriptButton" class="small-button" type="button">&#128203; Copy</button>
+            </div>
+            <div id="phraseResult" class="p3-phrase-result" hidden></div>
+            <button id="aiFeedbackButton" class="submit-answer-button" type="button">&#129302; Copy for AI Feedback</button>
+          </section>
+        </div>
+
+        <section class="question-panel" aria-label="Model conversation">
+          <div class="p3-head">
+            <div class="gi-step"><p class="eyebrow">Step 3 · Learn from a model</p><h2>&#128172; Model Conversation 範例對話</h2></div>
+            <button id="toggleModelButton" class="small-button" type="button" aria-expanded="false">Show 打開</button>
+          </div>
+          <p class="gi-hint p3-first">Try your own discussion first. 先自己討論，再看範例。</p>
+          <div id="modelBlock" hidden>
+            <div class="p3-controls">
+              <button id="listenAllButton" class="small-button primary-action" type="button">&#128264; Listen to all</button>
+              <button id="roleAButton" class="small-button" type="button">&#127917; I am Student A</button>
+              <button id="roleBButton" class="small-button" type="button">&#127917; I am Student B</button>
+              <label><input id="hideMine" type="checkbox"> Hide my lines 遮住我的台詞</label>
+            </div>
+            <p id="roleStatus" class="accuracy-text" aria-live="polite">Role-play: the computer reads your partner's lines. Say yours, then press Next.</p>
+            <div id="turns" class="p3-turns"></div>
+          </div>
+        </section>
+
+        <section class="question-panel" aria-label="Useful phrases">
+          <div class="p3-head">
+            <div class="gi-step"><p class="eyebrow">Phrase bank</p><h2>&#128161; Useful Phrases 實用句型</h2></div>
+            <button id="togglePhrasesButton" class="small-button" type="button" aria-expanded="false">Show 打開</button>
+          </div>
+          <div id="phraseBank" class="p3-bank" hidden></div>
+          <div class="tips-box">
+            <strong>In the exam 考試時</strong>
+            <p>Talk to your partner, not the examiner. Discuss every picture before you decide. Answer your partner first, then add your own idea. There is no correct answer. 和夥伴對話、每張圖都討論、先回應再說自己的想法，沒有標準答案。</p>
+            <p><a href="downloads/PET-Speaking-Part-3-real-conversations.docx" download>&#11015; Word file 列印講義</a></p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="pet-part3-data.js?v=20270102"></script>
+    <script src="speaking-kit.js?v=20261125ot"></script>
+    <script src="mindmap-kit.js"></script>
+    <script src="pet-part3.js?v=20270102"></script>
+  <script>window.RewardGamesConfig=Object.assign({quietBadge:true},window.RewardGamesConfig||{})</script>
+<script src="/high-school-blank-translation-quiz/reward-games.js?v=20261129-2" defer></script>
+</body>
+</html>

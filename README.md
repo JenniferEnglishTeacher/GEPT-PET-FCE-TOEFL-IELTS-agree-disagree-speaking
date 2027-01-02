@@ -5,6 +5,7 @@ Live site: https://jenniferenglishteacher.github.io/GEPT-PET-FCE-TOEFL-IELTS-agr
 ## Speaking (every page: mind map typing box · timer · live transcription · clean transcription)
 - `index.html` — GEPT Basic Speaking (200 questions)
 - `gept-int-speaking.html` — GEPT Intermediate Speaking (100 Q&A + 45 picture descriptions: 10 test-style + 35 original illustrations)
+- `pet-part3.html` — PET (B1 Preliminary) Speaking Part 3 picture discussion: 27 original five-picture situations (`#m1`, `#m2`, `#p1`–`#p25`), 2/3/4-minute recorder, phrase check, hidden model conversation with listening and A/B role-play (recording is never required), phrase bank. Data `pet-part3-data.js`, engine `pet-part3.js`, styles `pet-part3.css`, pictures `img/pet-part3/`, Word file `downloads/PET-Speaking-Part-3-real-conversations.docx`.
 - `opinion.html` — Opinion & Topic Speaking
 - `descriptive.html` — Descriptive Speaking
 - `ielts-part2.html` — IELTS Speaking Part 2

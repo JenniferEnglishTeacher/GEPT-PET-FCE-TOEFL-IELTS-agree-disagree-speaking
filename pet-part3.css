@@ -1,0 +1,45 @@
+/* pet-part3.css — PET Speaking Part 3 picture discussion page */
+.p3-task { margin-top: 14px; background: #fff8e6; border: 1px solid #f0dcaa; border-left: 5px solid #c07a12; border-radius: 8px; padding: 12px 16px; font-size: 18px; line-height: 1.6; }
+.p3-task p { margin: 0 0 6px; } .p3-task p:last-child { margin: 0; }
+.gi-layout .sw-picture img { width: 100%; max-width: 980px; height: auto; }
+.p3-names { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 10px; }
+#pictureNames { color: var(--muted); font-size: 16px; }
+.p3-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.p3-head .small-button { flex: 0 0 auto; }
+.p3-first { margin: 8px 0 0; font-size: 14px; }
+.p3-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; }
+.p3-controls .primary-action { background: var(--good); color: #fff; }
+.p3-controls label { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; min-height: 38px; }
+.p3-controls .small-button.live { background: var(--danger); color: #fff; }
+.p3-turns { margin-top: 12px; display: grid; gap: 8px; }
+.p3-turn { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 4px 12px; align-items: start; padding: 10px 12px; border: 1px solid var(--line); border-left: 5px solid var(--c); border-radius: 8px; background: #fff; }
+.p3-turn.a { --c: #1f5fbf; } .p3-turn.b { --c: #b8480a; }
+.p3-who { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--c); color: #fff; font-weight: 800; }
+.p3-line { margin: 0; font-size: 18px; line-height: 1.65; }
+.p3-line strong { color: var(--c); }
+.p3-skill { display: block; color: var(--muted); font-size: 13px; }
+.p3-acc { display: block; margin-top: 4px; font-size: 13px; color: #475569; }
+.p3-btns { display: flex; gap: 4px; }
+.p3-btns button { min-width: 40px; min-height: 40px; border-radius: 6px; background: var(--soft); font-size: 16px; }
+.p3-btns button.live { background: #ffe0df; }
+.p3-turn.now { box-shadow: 0 0 0 3px #f4b942; }
+.p3-turn.masked .p3-line { color: transparent; background: repeating-linear-gradient(135deg, #f1f5f5, #f1f5f5 6px, #e6efee 6px, #e6efee 12px); border-radius: 4px; user-select: none; }
+.p3-turn.masked .p3-line * { color: transparent; background: transparent; text-decoration: none; }
+.p3-next { grid-column: 2 / -1; justify-self: start; background: var(--good); color: #fff; }
+.p3-bank { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.p3-bank[hidden] { display: none; }
+.p3-bank section { border: 1px solid var(--line); border-radius: 8px; background: #fff; padding: 10px 12px; }
+.p3-bank h3 { margin: 0 0 6px; font-size: 15px; color: var(--accent-strong); }
+.p3-bank button { display: inline-block; margin: 0 5px 6px 0; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--soft); color: var(--ink); font-size: 15px; text-align: left; }
+.p3-bank button:hover { border-color: var(--accent); }
+.p3-phrase-result { margin: 0 18px 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font-size: 14px; line-height: 1.6; }
+.p3-phrase-result .ok { color: #1a7f37; font-weight: 700; }
+@media (max-width: 760px) {
+  .p3-bank { grid-template-columns: 1fr; }
+  .p3-turn { grid-template-columns: 36px minmax(0, 1fr); gap: 4px 8px; padding: 10px; }
+  .p3-who { width: 32px; height: 32px; }
+  .p3-btns { grid-column: 2; }
+  .p3-next { grid-column: 2; }
+  .p3-task { font-size: 16px; }
+  .p3-line { font-size: 17px; }
+}
